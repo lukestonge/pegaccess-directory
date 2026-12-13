@@ -1,9 +1,9 @@
 {
-  "latestVersion": "7.9.0",
+  "latestVersion": "7.10.1",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.9.0",
-  "asarSha256": "1e77a06283de39e991e4d3eab9f09e8703d46a17c6a4682c09f18d95dd3355bd",
-  "asarSignature": "96J18BV3epGzLOj20SNXXZpjh+5nUah/JOZncCGLuK+n4Uk1EHZLEnj2QXCzDM8ocuFreeVX+ZQ5qmWknULfCw==",
-  "updatedAt": "2026-12-13T02:43:52Z",
-  "notes": "v7.9.0"
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=7.10.1",
+  "asarSha256": "5d164e0ae1c32ca2da84de08337133330e4294cc2d82416b0a678bd8659e13f9",
+  "asarSignature": "33YQTkJZjaVLDOrez1TTu+BS/Nt3tedyk7j4trp42dDxIzbmWr8K+mKldsIk6NsqcyFovwgwc4yndgO22573AA==",
+  "updatedAt": "2026-12-13T02:53:53Z",
+  "notes": "v7.10.1"
 }
