@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "savedAt": "2026-12-13T17:30:43.897Z",
+  "stationId": "wakefield-nh-clearview",
+  "layoutStyle": "classic",
+  "backdropKey": "golden-hour",
+  "transitionStyle": "push",
+  "broadcastMode": "full",
+  "durationSec": 60,
+  "useCustomTiming": false,
+  "enabledScenes": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": false,
+    "9": false
+  },
+  "sceneDurations": {
+    "1": 12,
+    "2": 10,
+    "3": 11,
+    "4": 10,
+    "5": 9,
+    "6": 9,
+    "7": 10,
+    "8": 9,
+    "9": 10
+  },
+  "rundownOrder": [
+    1,
+    2,
+    3,
+    9,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "regularBoards": [
+    {
+      "board": "Wakefield Selectmen",
+      "schedule": "2nd Wednesday • 7:00 PM",
+      "color": "sky",
+      "auto": true
+    },
+    {
+      "board": "Wakefield Planning",
+      "schedule": "1st & 3rd Thursdays • 7:00 PM",
+      "color": "amber",
+      "auto": true
+    },
+    {
+      "board": "Wakefield School",
+      "schedule": "3rd Tuesday • 5:30 PM",
+      "color": "emerald",
+      "auto": true
+    },
+    {
+      "board": "Wakefield Budget",
+      "schedule": "2nd Thursday • 6:30 PM",
+      "color": "rose",
+      "auto": true
+    },
+    {
+      "board": "Wakefield Zoning",
+      "schedule": "1st Saturday • 9:00 AM",
+      "color": "violet",
+      "auto": true
+    }
+  ],
+  "townServices": {
+    "townHallTitle": "WAKEFIELD TOWN HALL & MUNICIPAL OFFICES",
+    "townHallHours1": "Mon – Fri: Check Municipal Website for Hours",
+    "townHallHours2": "Online Services: WAKEFIELDNH.GOV",
+    "townHallContact": "Wakefield, NH  •  WAKEFIELDNH.GOV",
+    "transferTitle": "WAKEFIELD PUBLIC WORKS & SERVICES",
+    "transferHours": "See WAKEFIELDNH.GOV for Hours",
+    "transferOpenDays": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "transferNote": "Visit WAKEFIELDNH.GOV for holiday schedules and community notices."
+  },
+  "communityNotices": [
+    "Wakefield Transfer Station Winter Hours: Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required."
+  ],
+  "winterCorridors": [
+    {
+      "badge": "CENTER",
+      "name": "Wakefield Downtown & Main St",
+      "note": "Primary Municipal Corridor"
+    },
+    {
+      "badge": "HWY",
+      "name": "Wakefield Regional Highway",
+      "note": "Watch Bridges & Elevated Grades"
+    },
+    {
+      "badge": "SCHOOL",
+      "name": "Wakefield School & Bus Routes",
+      "note": "Check Delays & Early Releases"
+    },
+    {
+      "badge": "LOCAL",
+      "name": "Wakefield Neighborhood Roads",
+      "note": "Allow Plow Trucks Extra Room"
+    }
+  ],
+  "closingPresets": [
+    {
+      "label": "+ Wakefield Schools Closed",
+      "org": "Wakefield Public Schools",
+      "status": "CLOSED"
+    },
+    {
+      "label": "+ Wakefield Schools 2-Hr Delay",
+      "org": "Wakefield Public Schools",
+      "status": "2-HR DELAY"
+    },
+    {
+      "label": "+ Wakefield Town Hall",
+      "org": "Wakefield Town Hall",
+      "status": "CLOSED"
+    },
+    {
+      "label": "+ Wakefield Library",
+      "org": "Wakefield Public Library",
+      "status": "CLOSED"
+    },
+    {
+      "label": "+ Transfer Station",
+      "org": "Wakefield Transfer Station",
+      "status": "CLOSED"
+    }
+  ],
+  "autoSyncPegAccessLive": false,
+  "vmix": {
+    "host": "127.0.0.1",
+    "port": 8088,
+    "inputName": "ClearViewTV",
+    "overlayChannel": 1,
+    "pollEnabled": false
+  }
+}
