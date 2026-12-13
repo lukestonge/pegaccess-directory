@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T14:53:05Z",
+  "updatedAt": "2026-12-13T23:26:50Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -1224,6 +1224,168 @@
         {
           "type": "rss",
           "url": "https://www.biddefordmaine.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "augusta-me-ctv-7-augusta-community-t",
+      "stationName": "CTV-7 — Augusta Community TV",
+      "shortBrandName": "CTV-7 — Augusta Community TV",
+      "municipality": "Augusta",
+      "state": "ME",
+      "zipCode": "04330",
+      "groupType": "municipal",
+      "tagline": "Augusta, ME Community Media",
+      "websiteURL": "https://www.augustamaine.gov",
+      "municipalWebsiteURL": "https://www.augustamaine.gov",
+      "agendaCenterURL": "https://www.augustamaine.gov/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#3B82F6",
+        "secondaryHex": "#2563EB",
+        "ambientTopHex": "#1F4079",
+        "ambientMidHex": "#0F2045",
+        "ambientBottomHex": "#0E192C"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "none"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.augustamaine.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.augustamaine.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Augusta, ME",
+        "latitude": 44.3106,
+        "longitude": -69.7795,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "mayor",
+          "aldermen",
+          "council"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "accounts"
+        ],
+        "School": [
+          "school",
+          "education"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.augustamaine.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "lewiston-me-great-falls-tv-lewiston-",
+      "stationName": "Great Falls TV (Lewiston-Auburn)",
+      "shortBrandName": "Great Falls TV (Lewiston-Auburn)",
+      "municipality": "Lewiston",
+      "state": "ME",
+      "zipCode": "04240",
+      "groupType": "municipal",
+      "tagline": "Lewiston, ME Community Media",
+      "websiteURL": "https://www.greatfallstv.net",
+      "municipalWebsiteURL": "https://www.lewistonmaine.gov",
+      "agendaCenterURL": "https://www.lewistonmaine.gov/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#3B82F6",
+        "secondaryHex": "#2563EB",
+        "ambientTopHex": "#1F4079",
+        "ambientMidHex": "#0F2045",
+        "ambientBottomHex": "#0E192C"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "youtube",
+        "archiveWebURL": "https://www.youtube.com/channel/UCprFi23oI7DclYQ8kxx_mmQ",
+        "channelID": "UCprFi23oI7DclYQ8kxx_mmQ"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.lewistonmaine.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.lewistonmaine.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Lewiston, ME",
+        "latitude": 44.1003,
+        "longitude": -70.2148,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "mayor",
+          "aldermen",
+          "council"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "accounts"
+        ],
+        "School": [
+          "school",
+          "education"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.lewistonmaine.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
           "defaultCategory": "Town News"
         }
       ]
