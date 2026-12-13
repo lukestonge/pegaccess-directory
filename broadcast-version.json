@@ -1,9 +1,9 @@
 {
-  "latestVersion": "8.0.0",
+  "latestVersion": "8.1.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=8.0.0",
-  "asarSha256": "6671767ca9412b9f66cbec3e62b400ea2f0a116a796acbdf6b9a188a75cda63b",
-  "asarSignature": "UqJDTUxaJhATExZTgI8cS2BAyx0JDyNEmqsLofMEgzEe2nnFpQ+bziDjsQhnSpNdVnhQTcLrWMUvTAWjQNfnAg==",
-  "updatedAt": "2026-12-13T17:30:08Z",
-  "notes": "v8.0.0: Hybrid studio overhaul, 4K commercial network graphics & Windows x64 CI release"
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=8.1.0",
+  "asarSha256": "eba2a575440c3062aec1c31632608632577412dfbb3750e1f734bfc963278757",
+  "asarSignature": "j8+cfVSp7DK4ysssIPqOzJXdk7JA1LwhOci+L9ZwsRK7KosOGUX41LxDRlU9Woqe0NkwCewhJngxVjb+BUKdAQ==",
+  "updatedAt": "2026-12-13T17:56:53Z",
+  "notes": "v8.1.0: PEGAccess Deck branding, unified header masthead, Titles tab & remove Cloud profiles"
 }
