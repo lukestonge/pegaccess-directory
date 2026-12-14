@@ -8,6 +8,7 @@
  * Usage:
  *   node scripts/expand-directory.mjs --seeds=scripts/us-station-seeds.json [--min-score=4] [--enrich-existing] [--dry-run] [--concurrency=5]
  */
+import { makeAppSafe, directoryProblems } from './app-contract.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -449,7 +450,12 @@ async function main() {
   function saveDoc() {
     if (dryRun) return;
     doc.updatedAt = new Date().toISOString();
-    doc.stations = stations;
+    // The iPhone app skips any town it can't decode: apply the safe fixes, then refuse to save a broken town.
+    doc.stations = stations.map(makeAppSafe);
+    const broken = directoryProblems(doc);
+    if (broken.length) {
+      throw new Error(`Not saving: ${broken.length} town(s) would be hidden in the app:\n` + broken.map((b) => `- ${b.id}: ${b.problems.join('; ')}`).join('\n'));
+    }
     fs.writeFileSync(STATIONS_PATH, JSON.stringify(doc, null, 2) + '\n');
   }
 
