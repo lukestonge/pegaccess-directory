@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T23:26:50Z",
+  "updatedAt": "2026-12-14T02:18:40Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -184,7 +184,8 @@
         "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/recent",
         "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/lrpatv/home/featured",
         "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
-        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME"
+        "archiveWebURL": "https://cloud.castus.tv/vod/lrpatv?page=HOME",
+        "archiveFeedURL": "https://lukestonge.github.io/pegaccess-directory/vods/laconia-nh-lrpa.json"
       },
       "calendarSources": [
         {
@@ -323,9 +324,10 @@
         }
       ],
       "vodProvider": {
-        "type": "telvue",
+        "type": "genericJSON",
         "tenantSlug": "Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe",
-        "archiveWebURL": "https://videoplayer.telvue.com/player/Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe/home"
+        "archiveWebURL": "https://videoplayer.telvue.com/player/Xr8MIp6iGKk9kd2-nGV5XvtU7qurHzBe/home",
+        "recentFeedURL": "https://lukestonge.github.io/pegaccess-directory/vods/concord-nh-concordtv.json"
       },
       "calendarSources": [
         {
@@ -440,9 +442,10 @@
         }
       ],
       "vodProvider": {
-        "type": "telvue",
+        "type": "genericJSON",
         "tenantSlug": "dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu",
-        "archiveWebURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/home"
+        "archiveWebURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/home",
+        "recentFeedURL": "https://lukestonge.github.io/pegaccess-directory/vods/rochester-nh-govtv.json"
       },
       "calendarSources": [
         {
@@ -698,7 +701,8 @@
         "requestHeaders": {
           "Referer": "https://cloud.castus.tv/",
           "Origin": "https://cloud.castus.tv"
-        }
+        },
+        "archiveFeedURL": "https://lukestonge.github.io/pegaccess-directory/vods/manchester-nh-manchester-public-tv-m.json"
       },
       "calendarSources": [
         {
@@ -895,7 +899,8 @@
         "requestHeaders": {
           "Referer": "https://cloud.castus.tv/",
           "Origin": "https://cloud.castus.tv"
-        }
+        },
+        "archiveFeedURL": "https://lukestonge.github.io/pegaccess-directory/vods/andover-ma-andovertv.json"
       },
       "calendarSources": [
         {
@@ -984,7 +989,8 @@
       ],
       "vodProvider": {
         "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ"
+        "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ",
+        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ"
       },
       "calendarSources": [],
       "weather": {
@@ -1057,7 +1063,8 @@
       "liveChannels": [],
       "vodProvider": {
         "type": "youtube",
-        "archiveWebURL": "https://www.youtube.com/@WACM-Wolfeboro"
+        "archiveWebURL": "https://www.youtube.com/@WACM-Wolfeboro",
+        "channelID": "UC5N_32r0_-c2UU1e_wUOfqw"
       },
       "calendarSources": [
         {
