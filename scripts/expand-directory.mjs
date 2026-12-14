@@ -115,14 +115,20 @@ async function verifyVOD(vp) {
       }
     }
   }
-  if (vp.type === 'youtube' && vp.channelID) {
-    const recentFeedURL = `https://www.youtube.com/feeds/videos.xml?channel_id=${vp.channelID}`;
-    const res = await fetchQuick(recentFeedURL, {}, 10000);
-    if (res && res.ok) {
-      const text = await res.text().catch(() => '');
-      if (countVideos('youtube', text) > 0) {
-        vp.recentFeedURL = recentFeedURL;
-        return true;
+  if (vp.type === 'youtube') {
+    if (!vp.channelID && vp.archiveWebURL) {
+      const m = vp.archiveWebURL.match(/\/channel\/(UC[A-Za-z0-9_-]+)/);
+      if (m) vp.channelID = m[1];
+    }
+    if (vp.channelID) {
+      const recentFeedURL = `https://www.youtube.com/feeds/videos.xml?channel_id=${vp.channelID}`;
+      const res = await fetchQuick(recentFeedURL, {}, 10000);
+      if (res && res.ok) {
+        const text = await res.text().catch(() => '');
+        if (countVideos('youtube', text) > 0) {
+          vp.recentFeedURL = recentFeedURL;
+          return true;
+        }
       }
     }
   }
@@ -168,6 +174,31 @@ async function verifyLogo(url) {
   if (!res || !res.ok) return false;
   const ct = (res.headers.get('content-type') || '').toLowerCase();
   return ct.startsWith('image/') && !ct.includes('svg+xml');
+}
+
+async function findFallbackLogo(urls) {
+  for (const pageUrl of urls.filter(Boolean)) {
+    const res = await fetchQuick(pageUrl, {}, 7000);
+    if (!res || !res.ok) continue;
+    const html = (await res.text().catch(() => '')).slice(0, 120000);
+    const candidates = [];
+    for (const re of [
+      /<link[^>]+rel=["'][^"']*apple-touch-icon[^"']*["'][^>]+href=["']([^"']+)["']/i,
+      /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i,
+      /<link[^>]+rel=["'][^"']*icon[^"']*["'][^>]+href=["']([^"']+\.(?:png|webp|jpg|jpeg)(?:\?[^"']*)?)["']/i,
+    ]) {
+      const m = html.match(re);
+      if (m?.[1]) {
+        try {
+          candidates.push(new URL(m[1], res.url).href);
+        } catch {}
+      }
+    }
+    for (const c of candidates) {
+      if (await verifyLogo(c)) return c;
+    }
+  }
+  return '';
 }
 
 async function geocodeUS(municipality, state) {
@@ -332,10 +363,13 @@ async function probeAndBuild(seed) {
     if (await verifyBulletin(bul)) verifiedBuls.push(bul);
   }
 
-  // Verify logo
+  // Verify logo (with apple-touch-icon / og:image fallback)
   let logoURL = disc?.logoURL || '';
   if (logoURL && !(await verifyLogo(logoURL))) {
     logoURL = '';
+  }
+  if (!logoURL) {
+    logoURL = await findFallbackLogo([seed.stationURL, disc?.discoveredStationURL, seed.municipalURL, disc?.discoveredMunicipalURL]);
   }
 
   // Geocode weather + ZIP
@@ -361,9 +395,9 @@ async function probeAndBuild(seed) {
     ...(zipCode ? { zipCode } : {}),
     groupType: 'municipal',
     tagline: `${seed.municipality}, ${seed.state.toUpperCase()} Community Media`,
-    websiteURL: seed.stationURL || disc.discoveredStationURL || seed.municipalURL || '',
-    municipalWebsiteURL: seed.municipalURL || disc.discoveredMunicipalURL || '',
-    ...(disc.agendaCenterURL ? { agendaCenterURL: disc.agendaCenterURL } : {}),
+    websiteURL: seed.stationURL || disc?.discoveredStationURL || seed.municipalURL || '',
+    municipalWebsiteURL: seed.municipalURL || disc?.discoveredMunicipalURL || '',
+    ...(disc?.agendaCenterURL ? { agendaCenterURL: disc.agendaCenterURL } : {}),
     branding: {
       ...(logoURL ? { remoteLogoURL: logoURL, logoURL } : {}),
       symbolName: 'tv',
@@ -403,12 +437,21 @@ async function main() {
   const seedsArg = (args.find((a) => a.startsWith('--seeds=')) || '').slice(8);
   const minScore = Number((args.find((a) => a.startsWith('--min-score=')) || '--min-score=4').slice(12));
   const concurrency = Number((args.find((a) => a.startsWith('--concurrency=')) || '--concurrency=5').slice(14));
+  const maxPerState = Number((args.find((a) => a.startsWith('--max-per-state=')) || '--max-per-state=0').slice(16));
+  const missingStatesOnly = args.includes('--missing-states');
   const enrichExisting = args.includes('--enrich-existing');
   const dryRun = args.includes('--dry-run');
 
   const doc = JSON.parse(fs.readFileSync(STATIONS_PATH, 'utf8'));
   const stations = doc.stations || [];
   let changed = 0;
+
+  function saveDoc() {
+    if (dryRun) return;
+    doc.updatedAt = new Date().toISOString();
+    doc.stations = stations;
+    fs.writeFileSync(STATIONS_PATH, JSON.stringify(doc, null, 2) + '\n');
+  }
 
   if (enrichExisting) {
     console.log(`\n=== Enriching incomplete existing stations (${stations.length} total) ===`);
@@ -467,6 +510,7 @@ async function main() {
       }
       if (updated.length > 0) {
         changed++;
+        saveDoc();
         console.log(`  ✓ Enriched ${s.id}: ${updated.join(', ')}`);
       } else {
         console.log(`  - No new verified feeds for ${s.id}`);
@@ -477,10 +521,22 @@ async function main() {
   if (seedsArg) {
     const seeds = JSON.parse(fs.readFileSync(path.resolve(DIR, seedsArg), 'utf8'));
     const existingKeys = new Set(stations.map((s) => `${s.municipality.toLowerCase()}|${s.state.toUpperCase()}`));
-    const pending = seeds.filter((s) => !existingKeys.has(`${s.municipality.toLowerCase()}|${s.state.toUpperCase()}`));
+    const existingStates = new Set(stations.map((s) => s.state.toUpperCase()));
+    let pending = seeds.filter((s) => !existingKeys.has(`${s.municipality.toLowerCase()}|${s.state.toUpperCase()}`));
+    if (missingStatesOnly) {
+      pending = pending.filter((s) => !existingStates.has(s.state.toUpperCase()));
+    }
+    if (maxPerState > 0) {
+      const perState = {};
+      pending = pending.filter((s) => {
+        const st = s.state.toUpperCase();
+        perState[st] = (perState[st] || 0) + 1;
+        return perState[st] <= maxPerState;
+      });
+    }
     console.log(`\n=== Discovering ${pending.length} new US station candidates (concurrency=${concurrency}, minScore=${minScore}) ===`);
 
-    const results = await runPool(pending, concurrency, async (seed) => {
+    await runPool(pending, concurrency, async (seed) => {
       const res = await probeAndBuild(seed);
       if (!res) {
         console.log(`  ✗ ${seed.municipality}, ${seed.state} (${seed.stationName}) — discovery failed`);
@@ -491,26 +547,31 @@ async function main() {
       const hasMedia = p.live || p.vod;
       const ok = res.score >= minScore && hasMedia && Boolean(res.station.weather);
       console.log(`  ${ok ? '✓' : '·'} [${res.score}/5] ${seed.municipality}, ${seed.state} — ${seed.stationName} (${summary})`);
+      if (ok && !stations.some((x) => x.id === res.station.id)) {
+        stations.push(res.station);
+        changed++;
+        saveDoc();
+      }
       return ok ? res.station : null;
     });
-
-    for (const st of results) {
-      if (!st) continue;
-      if (stations.some((x) => x.id === st.id)) continue;
-      stations.push(st);
-      changed++;
-    }
   }
 
   if (changed > 0 && !dryRun) {
-    doc.updatedAt = new Date().toISOString();
-    doc.stations = stations;
-    fs.writeFileSync(STATIONS_PATH, JSON.stringify(doc, null, 2) + '\n');
+    saveDoc();
     console.log(`\nSaved ${stations.length} total stations (${changed} added/enriched) to stations.json`);
   } else {
     console.log(`\nDone (${changed} changes${dryRun ? ', dry-run' : ''}). Total stations: ${stations.length}`);
   }
 }
+
+process.on('uncaughtException', (err) => {
+  if (err && err.code === 'ERR_ASSERTION' && String(err.stack || '').includes('undici')) {
+    console.warn('  ! Ignored transient undici socket assertion');
+    return;
+  }
+  console.error(err);
+  process.exit(1);
+});
 
 main().catch((err) => {
   console.error(err);
