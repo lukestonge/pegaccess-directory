@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:58:26Z",
+  "updatedAt": "2026-12-14T22:39:14Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -1265,6 +1265,87 @@
         {
           "type": "rss",
           "url": "https://www.sanfordmaine.org/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "rutland-vt-pegtv-rutland-county",
+      "stationName": "PEGTV — Rutland County",
+      "shortBrandName": "PEGTV — Rutland County",
+      "municipality": "Rutland",
+      "state": "VT",
+      "zipCode": "05701",
+      "groupType": "municipal",
+      "tagline": "Rutland, VT Community Media",
+      "websiteURL": "https://www.pegtv.com",
+      "municipalWebsiteURL": "https://www.rutlandcity.org",
+      "branding": {
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/rutland-vt-pegtv-rutland-county.jpg",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/rutland-vt-pegtv-rutland-county.jpg",
+        "symbolName": "tv",
+        "primaryHex": "#478BE3",
+        "secondaryHex": "#192737",
+        "ambientTopHex": "#244470",
+        "ambientMidHex": "#0D131D",
+        "ambientBottomHex": "#0F1A2B"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://livestream.telvue.com/rutlandcmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
+        }
+      ],
+      "vodProvider": {
+        "type": "telvue",
+        "tenantSlug": "MFXsvSYzjQOlecorW3Sq8GyBkhIm0OQN",
+        "archiveWebURL": "https://videoplayer.telvue.com/player/MFXsvSYzjQOlecorW3Sq8GyBkhIm0OQN"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Rutland, VT",
+        "latitude": 43.6106,
+        "longitude": -72.9726,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Budget": [
+          "budget",
+          "finance"
+        ],
+        "School": [
+          "school",
+          "sau"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.rutlandcity.org/feed/",
           "defaultCategory": "Town News"
         }
       ]
