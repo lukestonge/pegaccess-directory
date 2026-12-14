@@ -1419,7 +1419,9 @@
         {
           "id": "champds-sacome-5",
           "name": "SacoME LIVE",
-          "hlsURL": "https://securestream9.champds.com/LIVE/SacoMELIVE/SacoMELIVE.m3u8"
+          "hlsURL": "https://securestream9.champds.com/LIVE/SacoMELIVE/SacoMELIVE.m3u8",
+          "shortLabel": "SacoME LIVE",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -1509,12 +1511,16 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "New Stream",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "champds-falmouthme-5",
           "name": "FalmouthME LIVE",
-          "hlsURL": "https://securestream9.champds.com/LIVE/FalmouthMELIVE/FalmouthMELIVE.m3u8"
+          "hlsURL": "https://securestream9.champds.com/LIVE/FalmouthMELIVE/FalmouthMELIVE.m3u8",
+          "shortLabel": "FalmouthME LIVE",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -1809,7 +1815,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://livestream.telvue.com/lexmedia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+          "hlsURL": "https://livestream.telvue.com/lexmedia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -1908,7 +1916,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://livestream.telvue.com/cnet72/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+          "hlsURL": "https://livestream.telvue.com/cnet72/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -2369,7 +2379,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Main Event Chl",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-5fb4338c44daaa651967657f",
@@ -2378,7 +2390,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Government 1",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-5fb4338c44daaa6519676580",
@@ -2387,7 +2401,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Government 2",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -2758,7 +2774,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://stream.mux.com/3uSm1lbb00hDWde00bKEzMbp2pIgWNeTB6IwzCSwYwP7k.m3u8"
+          "hlsURL": "https://stream.mux.com/3uSm1lbb00hDWde00bKEzMbp2pIgWNeTB6IwzCSwYwP7k.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -2843,7 +2861,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "LCTV Public Channe",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-64025b373e11cd0008700758",
@@ -2852,7 +2872,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "LCTV Education Cha",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-64025b44da2b8f000879dbaf",
@@ -2861,7 +2883,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "LCTV Government Ch",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -2966,7 +2990,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "WCTV Main (Comcast",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-620bfc524da4cf00081fe0d7",
@@ -2975,7 +3001,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "WCTV Meetings (Com",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-620bfc5e321f890008259bc2",
@@ -2984,7 +3012,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "WCTV Access (Comca",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -3083,7 +3113,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Channel 1",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-6579d3762dfd54c596c32898",
@@ -3092,7 +3124,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Channel 2",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -3285,7 +3319,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://stream.mux.com/3uSm1lbb00hDWde00bKEzMbp2pIgWNeTB6IwzCSwYwP7k.m3u8"
+          "hlsURL": "https://stream.mux.com/3uSm1lbb00hDWde00bKEzMbp2pIgWNeTB6IwzCSwYwP7k.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -3375,7 +3411,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://livestream.telvue.com/metroeast6/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+          "hlsURL": "https://livestream.telvue.com/metroeast6/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -3822,7 +3860,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "City of Marathon T",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -4169,7 +4209,6 @@
       "zipCode": "25301",
       "groupType": "municipal",
       "tagline": "Charleston, WV Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.charlestonwv.gov",
       "agendaCenterURL": "https://charlestonwv.portal.civicclerk.com/",
       "branding": {
@@ -4260,7 +4299,6 @@
       "zipCode": "45201",
       "groupType": "municipal",
       "tagline": "Cincinnati, OH Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.cincinnati-oh.gov",
       "agendaCenterURL": "https://cincinnatioh.granicus.com/ViewPublisher.php?view_id=1",
       "branding": {
@@ -4277,7 +4315,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://citicable.cincinnati-oh.gov/live/CitiCable_720p/playlist.m3u8"
+          "hlsURL": "https://citicable.cincinnati-oh.gov/live/CitiCable_720p/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -4346,7 +4386,6 @@
       "zipCode": "39200",
       "groupType": "municipal",
       "tagline": "Jackson, MS Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://jacksonms.gov",
       "agendaCenterURL": "https://jacksonms.granicus.com/ViewPublisher.php?view_id=1",
       "branding": {
@@ -4449,7 +4488,6 @@
       "zipCode": "88061",
       "groupType": "municipal",
       "tagline": "Silver City, NM Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.silvercitynm.org",
       "agendaCenterURL": "https://www.silvercitynm.org/AgendaCenter",
       "branding": {
@@ -4541,7 +4579,6 @@
       "zipCode": "59101",
       "groupType": "municipal",
       "tagline": "Billings, MT Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.billingsmt.gov",
       "agendaCenterURL": "https://www.billingsmt.gov/AgendaCenter",
       "branding": {
@@ -4560,7 +4597,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Watch Community Se",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -4646,7 +4685,6 @@
       "zipCode": "58501",
       "groupType": "municipal",
       "tagline": "Bismarck, ND Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.bismarcknd.gov",
       "agendaCenterURL": "https://bismarcknd.portal.civicclerk.com/",
       "branding": {
@@ -4747,7 +4785,6 @@
       "zipCode": "72701",
       "groupType": "municipal",
       "tagline": "Fayetteville, AR Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.traveleurekasprings.com",
       "agendaCenterURL": "https://fayettevillear.portal.civicclerk.com/",
       "branding": {
@@ -4850,7 +4887,6 @@
       "zipCode": "29501",
       "groupType": "municipal",
       "tagline": "Florence, SC Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://plccommercial.com",
       "agendaCenterURL": "https://florencesc.portal.civicclerk.com/",
       "branding": {
@@ -4946,7 +4982,6 @@
       "zipCode": "99801",
       "groupType": "municipal",
       "tagline": "Juneau, AK Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://juneau.org",
       "agendaCenterURL": "https://juneauak.portal.civicclerk.com/",
       "branding": {
@@ -5049,7 +5084,6 @@
       "zipCode": "29601",
       "groupType": "municipal",
       "tagline": "Greenville, SC Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.greenvillesc.gov",
       "agendaCenterURL": "https://greenvillesc.portal.civicclerk.com/",
       "branding": {
@@ -5134,7 +5168,6 @@
       "zipCode": "68501",
       "groupType": "municipal",
       "tagline": "Lincoln, NE Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.lincolnne.org",
       "agendaCenterURL": "https://www.lincolnne.org/AgendaCenter",
       "branding": {
@@ -5155,7 +5188,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Channel 1",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-637d7c575a394000082e51a9",
@@ -5164,7 +5199,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Channel 2",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -5244,7 +5281,6 @@
       "zipCode": "37501",
       "groupType": "municipal",
       "tagline": "Memphis, TN Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://memphistn.gov",
       "agendaCenterURL": "https://memphis.granicus.com/ViewPublisher.php?view_id=6",
       "branding": {
@@ -5353,7 +5389,6 @@
       "zipCode": "58701",
       "groupType": "municipal",
       "tagline": "Minot, ND Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.minotnd.gov",
       "agendaCenterURL": "https://minotnd.portal.civicclerk.com/",
       "branding": {
@@ -5449,7 +5484,6 @@
       "zipCode": "59801",
       "groupType": "municipal",
       "tagline": "Missoula, MT Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.missoula.gov",
       "agendaCenterURL": "https://pub-missoula.escribemeetings.com/",
       "branding": {
@@ -5468,7 +5502,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Channel 189-Public",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-610bffe456f2ea0009a3ed01",
@@ -5477,7 +5513,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "Channel 190 - Civi",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -5554,7 +5592,6 @@
       "zipCode": "29169",
       "groupType": "municipal",
       "tagline": "Columbia, SC Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.onecolumbia.com",
       "agendaCenterURL": "https://columbiasc.primegov.com/public/portal",
       "branding": {
@@ -5639,7 +5676,6 @@
       "zipCode": "84321",
       "groupType": "municipal",
       "tagline": "Logan, UT Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.loganutah.gov",
       "branding": {
         "remoteLogoURL": "https://www.loganutah.gov/_assets_/images/logo.png",
