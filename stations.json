@@ -5758,7 +5758,6 @@
       "zipCode": "28633",
       "groupType": "municipal",
       "tagline": "Lenoir, NC Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.cityoflenoir.com",
       "agendaCenterURL": "https://lenoirnc.portal.civicclerk.com/",
       "branding": {
@@ -5847,7 +5846,6 @@
       "zipCode": "27701",
       "groupType": "municipal",
       "tagline": "Durham, NC Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.durhamnorthcarolina.org",
       "agendaCenterURL": "https://www.durhamnorthcarolina.org/AgendaCenter",
       "branding": {
@@ -5868,7 +5866,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "DCAT Media LIVE St",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -5948,7 +5948,6 @@
       "zipCode": "98501",
       "groupType": "municipal",
       "tagline": "Olympia, WA Community Media",
-      "websiteURL": "",
       "municipalWebsiteURL": "https://www.olympiawa.gov",
       "branding": {
         "remoteLogoURL": "https://www.olympiawa.gov/_assets_/images/touch-icon-iphone.png",
@@ -5968,7 +5967,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "OLYTV3",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -6556,7 +6557,9 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://livestream.telvue.com/savannah1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+          "hlsURL": "https://livestream.telvue.com/savannah1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -6661,7 +6664,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "ACTV Live Broadcas",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -6858,17 +6863,23 @@
         {
           "id": "ch-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/akaku/live/ch3/video.m3u8"
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/akaku/live/ch3/video.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "ch-2",
           "name": "Live Channel 2",
-          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/akaku/live/ch2/video.m3u8"
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/akaku/live/ch2/video.m3u8",
+          "shortLabel": "Live Channel 2",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "ch-3",
           "name": "Live Channel 3",
-          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/akaku/live/ch1/video.m3u8"
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/akaku/live/ch1/video.m3u8",
+          "shortLabel": "Live Channel 3",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
@@ -7540,7 +7551,9 @@
         {
           "id": "viebit-1",
           "name": "Live Channel 1",
-          "hlsURL": "https://vbfast-c.viebit.com/explive/1797510727_9c22d8a59140342f4b44046f137a93e1b75fa7a9/68071394-9f97-4e2f-8f14-a453bdb3eaf3/playlist.m3u8"
+          "hlsURL": "https://vbfast-c.viebit.com/explive/1797510727_9c22d8a59140342f4b44046f137a93e1b75fa7a9/68071394-9f97-4e2f-8f14-a453bdb3eaf3/playlist.m3u8",
+          "shortLabel": "Live Channel 1",
+          "subtitle": "Live Broadcast"
         },
         {
           "id": "castus-6a7dc87559e4b9c218a5e925",
@@ -7549,7 +7562,9 @@
           "requestHeaders": {
             "Referer": "https://cloud.castus.tv/",
             "Origin": "https://cloud.castus.tv"
-          }
+          },
+          "shortLabel": "City of Alexandria",
+          "subtitle": "Live Broadcast"
         }
       ],
       "vodProvider": {
