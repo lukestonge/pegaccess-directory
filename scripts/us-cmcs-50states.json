@@ -1,0 +1,3355 @@
+[
+  {
+    "municipality": "Abington",
+    "state": "MA",
+    "stationName": "Abington Community Access & Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mayville",
+    "state": "NY",
+    "stationName": "Access Channel 5",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fort Wayne",
+    "state": "IN",
+    "stationName": "Access Fort Wayne",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Framingham",
+    "state": "MA",
+    "stationName": "Access Framingham",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Eureka",
+    "state": "CA",
+    "stationName": "Access Humboldt",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Nashua",
+    "state": "NH",
+    "stationName": "Access Nashua / Nashua Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sacramento",
+    "state": "CA",
+    "stationName": "Access Sacramento",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Acton",
+    "state": "MA",
+    "stationName": "ActonTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Kahului",
+    "state": "HI",
+    "stationName": "Akaku Maui Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Birmingham",
+    "state": "AL",
+    "stationName": "Alabama Public Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Albuquerque",
+    "state": "NM",
+    "stationName": "Albuquerque Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Amesbury",
+    "state": "MA",
+    "stationName": "Amesbury Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Amherst",
+    "state": "MA",
+    "stationName": "Amherst Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Anderson Township",
+    "state": "OH",
+    "stationName": "Anderson Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Andover",
+    "state": "MA",
+    "stationName": "Andover Community Access & Media / Andover TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Jenkins / Whitesburg",
+    "state": "KY",
+    "stationName": "Appalshop",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Arlington",
+    "state": "VA",
+    "stationName": "Arlington Independent Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Ashland",
+    "state": "MA",
+    "stationName": "Ashland Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Athol",
+    "state": "MA",
+    "stationName": "Athol Orange Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Atlanta",
+    "state": "GA",
+    "stationName": "Atlanta Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Atlanta",
+    "state": "GA",
+    "stationName": "Atlanta Community Media / People TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Austin",
+    "state": "TX",
+    "stationName": "Austin Public",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Austintown",
+    "state": "OH",
+    "stationName": "Austintown Community Television / Falcon Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Avon",
+    "state": "MA",
+    "stationName": "Avon Community Access & Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "San Francisco",
+    "state": "CA",
+    "stationName": "BAVC Media / SF Commons",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bedford",
+    "state": "MA",
+    "stationName": "Bedford TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bellevue",
+    "state": "WA",
+    "stationName": "Bellevue Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Belmont",
+    "state": "MA",
+    "stationName": "Belmont Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Beloit",
+    "state": "WI",
+    "stationName": "Beloit TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Berkeley",
+    "state": "CA",
+    "stationName": "Berkeley Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Martinsburg",
+    "state": "WV",
+    "stationName": "Berkeley County Council Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Reading",
+    "state": "PA",
+    "stationName": "Berks Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Beverly",
+    "state": "MA",
+    "stationName": "Beverly Community Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Biddeford",
+    "state": "ME",
+    "stationName": "Biddeford Public Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Billerica",
+    "state": "MA",
+    "stationName": "Billerica Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bloomington",
+    "state": "MN",
+    "stationName": "Bloomington Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Boston",
+    "state": "MA",
+    "stationName": "BNN / Boston Community Access and Programming Foundation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bourne",
+    "state": "MA",
+    "stationName": "Bourne Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Boxborough",
+    "state": "MA",
+    "stationName": "Boxborough Cable TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Boxford",
+    "state": "MA",
+    "stationName": "Boxford Cable Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Boylston",
+    "state": "MA",
+    "stationName": "Boylston Access Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Braintree",
+    "state": "MA",
+    "stationName": "Braintree Community Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brattleboro",
+    "state": "VT",
+    "stationName": "Brattleboro Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brooklyn",
+    "state": "NY",
+    "stationName": "BRIC Brooklyn Free Speech",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bridgewater",
+    "state": "MA",
+    "stationName": "Bridgewater Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brimfield",
+    "state": "MA",
+    "stationName": "Brimfield Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brockton",
+    "state": "MA",
+    "stationName": "Brockton Community Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bronx",
+    "state": "NY",
+    "stationName": "BronxNet",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brookings",
+    "state": "SD",
+    "stationName": "Brookings City LiveTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brookline",
+    "state": "MA",
+    "stationName": "Brookline Interactive Group",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brunswick",
+    "state": "OH",
+    "stationName": "Brunswick Area Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Buckland",
+    "state": "MA",
+    "stationName": "Buckland Shelburne Public Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Buffalo",
+    "state": "NY",
+    "stationName": "Buffalo Public Access Channel 1301",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lenoir",
+    "state": "NC",
+    "stationName": "Caldwell County Government Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cambridge",
+    "state": "MA",
+    "stationName": "Cambridge Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Alexandria",
+    "state": "KY",
+    "stationName": "Campbell Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Canton",
+    "state": "MI",
+    "stationName": "Canton Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gloucester",
+    "state": "MA",
+    "stationName": "Cape Ann’s Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dennis",
+    "state": "MA",
+    "stationName": "Cape Cod Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Salem",
+    "state": "OR",
+    "stationName": "Capital Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Carson City",
+    "state": "NV",
+    "stationName": "Carson City Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Carson City",
+    "state": "NV",
+    "stationName": "CarsonTV Channel 191",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cary",
+    "state": "NC",
+    "stationName": "Cary TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Burlington",
+    "state": "VT",
+    "stationName": "CCTV Center for Media & Democracy / Town Meeting TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brooklyn Park",
+    "state": "MN",
+    "stationName": "CCX Media / Northwest Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Chandler",
+    "state": "AZ",
+    "stationName": "Chandler Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Kansas City",
+    "state": "MO",
+    "stationName": "Channel 2 / Kansas City Government Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pocatello",
+    "state": "ID",
+    "stationName": "Channel 12 Community Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Springfield",
+    "state": "MO",
+    "stationName": "Channel 80 / CityView Springfield",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Charleston",
+    "state": "WV",
+    "stationName": "Charleston WV Government Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Charlotte",
+    "state": "NC",
+    "stationName": "Charlotte Mecklenburg Public Access Corporation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Chattanooga",
+    "state": "TN",
+    "stationName": "Chattanooga City Council Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Chelmsford",
+    "state": "MA",
+    "stationName": "Chelmsford TeleMedia",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cheshire",
+    "state": "MA",
+    "stationName": "Cheshire Community Television / Northern Berkshire Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cheyenne",
+    "state": "WY",
+    "stationName": "Cheyenne City Council Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Chicago",
+    "state": "IL",
+    "stationName": "Chicago Access Network Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cincinnati",
+    "state": "OH",
+    "stationName": "CitiCable Cincinnati",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Charleston",
+    "state": "SC",
+    "stationName": "City of Charleston Meeting Videos",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dearborn",
+    "state": "MI",
+    "stationName": "City of Dearborn Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Detroit",
+    "state": "MI",
+    "stationName": "City of Detroit Media Services",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Henderson",
+    "state": "NV",
+    "stationName": "City of Henderson Meeting Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Jackson",
+    "state": "MS",
+    "stationName": "City of Jackson PEG Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rye",
+    "state": "NY",
+    "stationName": "City of Rye Cable Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tampa",
+    "state": "FL",
+    "stationName": "City of Tampa Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tulsa",
+    "state": "OK",
+    "stationName": "City of Tulsa TGOV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wichita",
+    "state": "KS",
+    "stationName": "City7 / Wichita",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rochester",
+    "state": "NY",
+    "stationName": "City12 TV / Rochester Government Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Spokane",
+    "state": "WA",
+    "stationName": "CityCable 5",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "West Bloomfield",
+    "state": "MI",
+    "stationName": "Civic Center TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Las Vegas",
+    "state": "NV",
+    "stationName": "Clark County Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Vancouver",
+    "state": "WA",
+    "stationName": "Clark/Vancouver Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Clarksburg",
+    "state": "MA",
+    "stationName": "Clarksburg Community Television / Northern Berkshire Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cleveland",
+    "state": "OH",
+    "stationName": "Cleveland TV20",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New Orleans",
+    "state": "LA",
+    "stationName": "CNO TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Marietta",
+    "state": "GA",
+    "stationName": "CobbTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cohasset",
+    "state": "MA",
+    "stationName": "Cohasset Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Columbia",
+    "state": "MO",
+    "stationName": "Columbia Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Erie",
+    "state": "PA",
+    "stationName": "Community Access Media Erie",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Silver City",
+    "state": "NM",
+    "stationName": "Community Access Television of Silver",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bloomington",
+    "state": "IN",
+    "stationName": "Community Access Television Services",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Macedonia",
+    "state": "OH",
+    "stationName": "Community Focus / Western Reserve Cable Television Consortium",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fresno",
+    "state": "CA",
+    "stationName": "Community Media Access Collaborative (CMAC)",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gilroy",
+    "state": "CA",
+    "stationName": "Community Media Access Partnership",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Westminster",
+    "state": "MD",
+    "stationName": "Community Media Center of Carroll County",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "San Rafael",
+    "state": "CA",
+    "stationName": "Community Media Center of Marin",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Troy",
+    "state": "MI",
+    "stationName": "Community Media Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Staten Island",
+    "state": "NY",
+    "stationName": "Community Media of Staten Island",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Monrovia",
+    "state": "CA",
+    "stationName": "Community Media of the Foothills",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Billings",
+    "state": "MT",
+    "stationName": "Community Seven Television / Billings Community Cable Corporation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Ann Arbor",
+    "state": "MI",
+    "stationName": "Community Television Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Santa Cruz",
+    "state": "CA",
+    "stationName": "Community Television of Santa Cruz County",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Concord",
+    "state": "NH",
+    "stationName": "ConcordTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Martinez",
+    "state": "CA",
+    "stationName": "Contra Costa Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Eau Claire",
+    "state": "WI",
+    "stationName": "Converge Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Corvallis",
+    "state": "OR",
+    "stationName": "Corvallis Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rockville",
+    "state": "MD",
+    "stationName": "County Cable Montgomery",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "San Jose",
+    "state": "CA",
+    "stationName": "CreaTV San Jose",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Las Cruces",
+    "state": "NM",
+    "stationName": "Cruces Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sandy",
+    "state": "UT",
+    "stationName": "CSDtv / Canyons School District",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Columbus",
+    "state": "OH",
+    "stationName": "CTV Columbus Government Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fayetteville",
+    "state": "NC",
+    "stationName": "Cumberland County NC TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Manteo",
+    "state": "NC",
+    "stationName": "CURRENTtv",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Bismarck",
+    "state": "ND",
+    "stationName": "Dakota Media Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dalton",
+    "state": "MA",
+    "stationName": "Dalton Community Cable Association",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Danvers",
+    "state": "MA",
+    "stationName": "Danvers Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dartmouth",
+    "state": "MA",
+    "stationName": "Dartmouth Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Davis",
+    "state": "CA",
+    "stationName": "Davis Media Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dayton",
+    "state": "OH",
+    "stationName": "Dayton Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Washington",
+    "state": "DC",
+    "stationName": "DC Office of Cable Television, Film, Music and Entertainment",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New York",
+    "state": "NY",
+    "stationName": "DCTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Washington",
+    "state": "DC",
+    "stationName": "DCTV / Public Access Corporation of the District of Columbia",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "De Pere",
+    "state": "WI",
+    "stationName": "De Pere TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dedham",
+    "state": "MA",
+    "stationName": "Dedham TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Defiance",
+    "state": "OH",
+    "stationName": "Defiance Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dover",
+    "state": "DE",
+    "stationName": "Delaware Legislative Hall",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dover",
+    "state": "DE",
+    "stationName": "Delaware Public Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Denver",
+    "state": "CO",
+    "stationName": "Denver Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Derry",
+    "state": "NH",
+    "stationName": "Derry Community Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wilmington",
+    "state": "DE",
+    "stationName": "DETV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Douglas",
+    "state": "MA",
+    "stationName": "Douglas Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dover",
+    "state": "DE",
+    "stationName": "Dover City Council Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dover",
+    "state": "MA",
+    "stationName": "Dover Sherborn Cable Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dracut",
+    "state": "MA",
+    "stationName": "Dracut Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dubuque",
+    "state": "IA",
+    "stationName": "Dubuque Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Dudley",
+    "state": "MA",
+    "stationName": "Dudley Cable Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Durham",
+    "state": "NC",
+    "stationName": "Durham Television Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "East Bridgewater",
+    "state": "MA",
+    "stationName": "East Bridgewater Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "East Longmeadow",
+    "state": "MA",
+    "stationName": "East Longmeadow Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "East Rochester",
+    "state": "NY",
+    "stationName": "East Rochester Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Easthampton",
+    "state": "MA",
+    "stationName": "Easthampton Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Easton",
+    "state": "MA",
+    "stationName": "Easton Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Edmond",
+    "state": "OK",
+    "stationName": "Edmond Life TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Edmonds",
+    "state": "WA",
+    "stationName": "Edmonds Government Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New York",
+    "state": "NY",
+    "stationName": "El Barrio Firehouse Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Elk Grove Village",
+    "state": "IL",
+    "stationName": "Elk Grove Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Everett",
+    "state": "WA",
+    "stationName": "Everett City Council Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Everett",
+    "state": "MA",
+    "stationName": "Everett Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Exeter",
+    "state": "NH",
+    "stationName": "Exeter TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fairfax",
+    "state": "VA",
+    "stationName": "Fairfax Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fairfield",
+    "state": "IA",
+    "stationName": "Fairfield Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fairfield",
+    "state": "CT",
+    "stationName": "FairTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fall River",
+    "state": "MA",
+    "stationName": "Fall River Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Falmouth",
+    "state": "MA",
+    "stationName": "Falmouth Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fargo",
+    "state": "ND",
+    "stationName": "Fargo Access 68",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fayetteville",
+    "state": "AR",
+    "stationName": "Fayetteville Public Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fayetteville",
+    "state": "NC",
+    "stationName": "FayTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fitchburg",
+    "state": "WI",
+    "stationName": "Fitchburg Access Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Florence",
+    "state": "SC",
+    "stationName": "Florence Public Access Channel 1301",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Foxborough",
+    "state": "MA",
+    "stationName": "Foxboro Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Franklin",
+    "state": "MA",
+    "stationName": "Franklin TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "South Deerfield",
+    "state": "MA",
+    "stationName": "Frontier Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gardner",
+    "state": "MA",
+    "stationName": "Gardner Community Action Committee Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Juneau",
+    "state": "AK",
+    "stationName": "Gavel Alaska",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gillette",
+    "state": "WY",
+    "stationName": "Gillette Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Glendale",
+    "state": "AZ",
+    "stationName": "Glendale 11",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gloucester",
+    "state": "MA",
+    "stationName": "Gloucester Meetinghouse TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Grafton",
+    "state": "MA",
+    "stationName": "Grafton Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Grand Island",
+    "state": "NE",
+    "stationName": "Grand Island Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Grand Rapids",
+    "state": "MI",
+    "stationName": "Grand Rapids Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Aspen",
+    "state": "CO",
+    "stationName": "GrassRoots Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Ossining",
+    "state": "NY",
+    "stationName": "Greater Ossining Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Greenfield",
+    "state": "MA",
+    "stationName": "Greenfield Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Greenville",
+    "state": "SC",
+    "stationName": "Greenville City Council Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Groton",
+    "state": "MA",
+    "stationName": "Groton Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hadley",
+    "state": "MA",
+    "stationName": "Hadley Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hamilton",
+    "state": "MA",
+    "stationName": "Hamilton Wenham Community Access & Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hanover",
+    "state": "MA",
+    "stationName": "Hanover Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hanson",
+    "state": "MA",
+    "stationName": "Hanson Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Harwich",
+    "state": "MA",
+    "stationName": "Harwich Channel 18",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Haverhill",
+    "state": "MA",
+    "stationName": "HC Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Avon",
+    "state": "CO",
+    "stationName": "High Five Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tampa",
+    "state": "FL",
+    "stationName": "Hillsborough Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Līhuʻe",
+    "state": "HI",
+    "stationName": "Hōʻike Kauaʻi Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Holbrook",
+    "state": "MA",
+    "stationName": "Holbrook Community Access and Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Holden",
+    "state": "MA",
+    "stationName": "Holden Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Holyoke",
+    "state": "MA",
+    "stationName": "Holyoke Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Okemos",
+    "state": "MI",
+    "stationName": "HOMTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hopkinton",
+    "state": "MA",
+    "stationName": "Hopkinton Community Access and Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Houston",
+    "state": "TX",
+    "stationName": "Houston MediaSource",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Huntsville",
+    "state": "AL",
+    "stationName": "HSV TV / Huntsville Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hudson",
+    "state": "OH",
+    "stationName": "Hudson Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hull",
+    "state": "MA",
+    "stationName": "Hull Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Idaho Falls",
+    "state": "ID",
+    "stationName": "Idaho Falls Live Stream",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Boise",
+    "state": "ID",
+    "stationName": "Idaho Public Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Ipswich",
+    "state": "MA",
+    "stationName": "Ipswich Community Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Janesville",
+    "state": "WI",
+    "stationName": "Janesville Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Joliet",
+    "state": "IL",
+    "stationName": "JCTV Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gretna",
+    "state": "LA",
+    "stationName": "Jefferson Parish Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "White River Junction",
+    "state": "VT",
+    "stationName": "Junction Arts & Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Albuquerque",
+    "state": "NM",
+    "stationName": "Katharsis Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Los Gatos",
+    "state": "CA",
+    "stationName": "KCAT TV / Los Gatos Public Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Las Vegas",
+    "state": "NV",
+    "stationName": "KCLV Channel 2 / City of Las Vegas TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Kenosha",
+    "state": "WI",
+    "stationName": "Kenosha Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lexington",
+    "state": "KY",
+    "stationName": "Kentucky Educational Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Seattle",
+    "state": "WA",
+    "stationName": "King County TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Kirkland",
+    "state": "WA",
+    "stationName": "Kirkland Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Klamath Falls",
+    "state": "OR",
+    "stationName": "Klamath County Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mountain View",
+    "state": "CA",
+    "stationName": "KMVT 15 Silicon Valley Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Knoxville",
+    "state": "TN",
+    "stationName": "Knoxville Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Omaha",
+    "state": "NE",
+    "stationName": "KPAO Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Juneau",
+    "state": "AK",
+    "stationName": "KTOO 360TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Los Angeles",
+    "state": "CA",
+    "stationName": "LA CityView",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lafayette",
+    "state": "LA",
+    "stationName": "Lafayette LCG TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tavares",
+    "state": "FL",
+    "stationName": "Lake County TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Long Lake",
+    "state": "MN",
+    "stationName": "Lake Minnetonka Communications Commission",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Columbus",
+    "state": "MN",
+    "stationName": "Lakes Area Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lakeville",
+    "state": "MA",
+    "stationName": "Lakeville Cable Access Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lansing",
+    "state": "MI",
+    "stationName": "Lansing Public Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Laramie",
+    "state": "WY",
+    "stationName": "Laramie Government & Public Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lawrence",
+    "state": "MA",
+    "stationName": "Lawrence Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lawrence",
+    "state": "KS",
+    "stationName": "Lawrence Government Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Leavenworth",
+    "state": "KS",
+    "stationName": "Leavenworth PEG Government Access Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sanford",
+    "state": "NC",
+    "stationName": "Lee County PEG Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Leominster",
+    "state": "MA",
+    "stationName": "Leominster Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lexington",
+    "state": "KY",
+    "stationName": "Lex TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lexington",
+    "state": "MA",
+    "stationName": "LexMedia",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lincoln",
+    "state": "NE",
+    "stationName": "Lincoln PEG Access Channels",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Little Rock",
+    "state": "AR",
+    "stationName": "Little Rock Government Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Littleton",
+    "state": "MA",
+    "stationName": "Littleton Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Livonia",
+    "state": "MI",
+    "stationName": "Livonia Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mamaroneck",
+    "state": "NY",
+    "stationName": "LMC Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Londonderry",
+    "state": "NH",
+    "stationName": "Londonderry Access Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Longmont",
+    "state": "CO",
+    "stationName": "Longmont Public Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Baton Rouge",
+    "state": "LA",
+    "stationName": "Louisiana Public Broadcasting",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lowell",
+    "state": "MA",
+    "stationName": "Lowell Telecommunications Corporation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brewster",
+    "state": "MA",
+    "stationName": "Lower Cape TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wainscott",
+    "state": "NY",
+    "stationName": "LTV Studios",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lunenburg",
+    "state": "MA",
+    "stationName": "Lunenburg Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lynn",
+    "state": "MA",
+    "stationName": "Lynn Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Holland",
+    "state": "MI",
+    "stationName": "Macatawa Area Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mount Clemens",
+    "state": "MI",
+    "stationName": "Macomb Cable Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Madison",
+    "state": "WI",
+    "stationName": "Madison City Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Malden",
+    "state": "MA",
+    "stationName": "Malden Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Manchester",
+    "state": "NH",
+    "stationName": "Manchester Public Television Service",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New York",
+    "state": "NY",
+    "stationName": "Manhattan Neighborhood Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mansfield",
+    "state": "MA",
+    "stationName": "Mansfield Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Marblehead",
+    "state": "MA",
+    "stationName": "Marblehead TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Marlborough",
+    "state": "MA",
+    "stationName": "Marlborough Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Marshfield",
+    "state": "MA",
+    "stationName": "Marshfield Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Vineyard Haven",
+    "state": "MA",
+    "stationName": "Martha's Vineyard Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mashpee",
+    "state": "MA",
+    "stationName": "Mashpee TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Maynard",
+    "state": "MA",
+    "stationName": "Maynard Community Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "McFarland",
+    "state": "WI",
+    "stationName": "McFarland Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "McMinnville",
+    "state": "OR",
+    "stationName": "McMinnville Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Midland",
+    "state": "MI",
+    "stationName": "MCTV Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Medfield",
+    "state": "MA",
+    "stationName": "Medfield TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Medford",
+    "state": "MA",
+    "stationName": "Medford Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cincinnati",
+    "state": "OH",
+    "stationName": "Media Bridges Cincinnati",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Waterford",
+    "state": "MI",
+    "stationName": "Media Network of Waterford",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Memphis",
+    "state": "TN",
+    "stationName": "Memphis Public Meetings Video",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mesa",
+    "state": "AZ",
+    "stationName": "Mesa Channel 11",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Methuen",
+    "state": "MA",
+    "stationName": "Methuen Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gresham",
+    "state": "OR",
+    "stationName": "MetroEast Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Louisville",
+    "state": "KY",
+    "stationName": "MetroTV Louisville",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Centerville",
+    "state": "OH",
+    "stationName": "Miami Valley Communications Council",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Miami",
+    "state": "FL",
+    "stationName": "Miami-Dade TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Middleborough",
+    "state": "MA",
+    "stationName": "Middleborough Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Midland",
+    "state": "MI",
+    "stationName": "Midland Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Palo Alto",
+    "state": "CA",
+    "stationName": "Midpen Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Milford",
+    "state": "NH",
+    "stationName": "Milford Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Millis",
+    "state": "MA",
+    "stationName": "Millis Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Milton",
+    "state": "MA",
+    "stationName": "Milton Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Milwaukee",
+    "state": "WI",
+    "stationName": "Milwaukee City Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Minot",
+    "state": "ND",
+    "stationName": "Minot Channel 19",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Jackson",
+    "state": "MS",
+    "stationName": "Mississippi Public Broadcasting",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Missoula",
+    "state": "MT",
+    "stationName": "Missoula Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Monona",
+    "state": "WI",
+    "stationName": "Monona Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Monroe",
+    "state": "MI",
+    "stationName": "Monroe Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Montclair",
+    "state": "NJ",
+    "stationName": "Montclair TV34",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Montgomery",
+    "state": "AL",
+    "stationName": "Montgomery City TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rockville",
+    "state": "MD",
+    "stationName": "Montgomery Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Morgantown",
+    "state": "WV",
+    "stationName": "Mountaineer Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Muskogee",
+    "state": "OK",
+    "stationName": "Muskogee Government Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Hilo",
+    "state": "HI",
+    "stationName": "Nā Leo o Hawaiʻi / Nā Leo TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Nantucket",
+    "state": "MA",
+    "stationName": "Nantucket Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Napa",
+    "state": "CA",
+    "stationName": "Napa Valley TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Nashville",
+    "state": "TN",
+    "stationName": "Nashville PEG Studio",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Orleans",
+    "state": "MA",
+    "stationName": "Nauset TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lincoln",
+    "state": "NE",
+    "stationName": "Nebraska Public Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Needham",
+    "state": "MA",
+    "stationName": "Needham Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New Bedford",
+    "state": "MA",
+    "stationName": "New Bedford Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Chappaqua",
+    "state": "NY",
+    "stationName": "New Castle Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New Castle",
+    "state": "DE",
+    "stationName": "New Castle County TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wilmington",
+    "state": "NC",
+    "stationName": "New Hanover County Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "New Rochelle",
+    "state": "NY",
+    "stationName": "New Rochelle TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Newburyport",
+    "state": "MA",
+    "stationName": "Newburyport Community Media Hub",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Newton",
+    "state": "MA",
+    "stationName": "NewTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Roseville",
+    "state": "MN",
+    "stationName": "NineNorth",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Norfolk",
+    "state": "MA",
+    "stationName": "Norfolk Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "North Andover",
+    "state": "MA",
+    "stationName": "North Andover Community Access and Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "North Castle",
+    "state": "NY",
+    "stationName": "North Castle TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Blaine",
+    "state": "MN",
+    "stationName": "North Metro TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "North Reading",
+    "state": "MA",
+    "stationName": "North Reading Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lake Success",
+    "state": "NY",
+    "stationName": "North Shore TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Northampton",
+    "state": "MA",
+    "stationName": "Northampton Open Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Northborough",
+    "state": "MA",
+    "stationName": "Northborough Cable Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Adams",
+    "state": "MA",
+    "stationName": "Northern Berkshire Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Brooklyn Park",
+    "state": "MN",
+    "stationName": "Northwest Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Norton",
+    "state": "MA",
+    "stationName": "Norton Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Norwood",
+    "state": "MA",
+    "stationName": "Norwood Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pierre",
+    "state": "SD",
+    "stationName": "OaheTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Oregon",
+    "state": "WI",
+    "stationName": "OCA Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Oklahoma City",
+    "state": "OK",
+    "stationName": "Oklahoma City Channel 20",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Honolulu",
+    "state": "HI",
+    "stationName": "Olelo Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Denver",
+    "state": "CO",
+    "stationName": "Open Media Foundation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Portland",
+    "state": "OR",
+    "stationName": "Open Signal",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Schenectady",
+    "state": "NY",
+    "stationName": "Open Stage Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Orlando",
+    "state": "FL",
+    "stationName": "Orange TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Montpelier",
+    "state": "VT",
+    "stationName": "ORCA Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lake Orion",
+    "state": "MI",
+    "stationName": "Orion Neighborhood Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Oshkosh",
+    "state": "WI",
+    "stationName": "Oshkosh Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Oxford",
+    "state": "MI",
+    "stationName": "Oxford Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Plymouth",
+    "state": "MA",
+    "stationName": "PACTV / The Local Seen",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Long Beach",
+    "state": "CA",
+    "stationName": "PADNET / Public Access Digital Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tivoli",
+    "state": "NY",
+    "stationName": "PANDA 23",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pasadena",
+    "state": "CA",
+    "stationName": "Pasadena Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "West Palm Beach",
+    "state": "FL",
+    "stationName": "PBC TV Channel 20",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Peabody",
+    "state": "MA",
+    "stationName": "Peabody TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rutland",
+    "state": "VT",
+    "stationName": "PEGTV / Rutland Region Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pelham",
+    "state": "NH",
+    "stationName": "Pelham Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Penfield",
+    "state": "NY",
+    "stationName": "Penfield Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Atlanta",
+    "state": "GA",
+    "stationName": "People TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Petaluma",
+    "state": "CA",
+    "stationName": "Petaluma Community Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Philadelphia",
+    "state": "PA",
+    "stationName": "PhillyCAM",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Phoenix",
+    "state": "AZ",
+    "stationName": "PHXTV / Phoenix Channel 11",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pittsfield",
+    "state": "MA",
+    "stationName": "Pittsfield Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Plymouth",
+    "state": "MA",
+    "stationName": "Plymouth Area Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pocatello",
+    "state": "ID",
+    "stationName": "Pocatello Government Access Channel 56",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Portage",
+    "state": "MI",
+    "stationName": "Portage Cable Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Portage",
+    "state": "WI",
+    "stationName": "Portage Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Portland",
+    "state": "ME",
+    "stationName": "Portland Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Newburyport",
+    "state": "MA",
+    "stationName": "PortMedia",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Portsmouth",
+    "state": "NH",
+    "stationName": "Portsmouth Public Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Princeton",
+    "state": "NJ",
+    "stationName": "Princeton Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Provo",
+    "state": "UT",
+    "stationName": "Provo Channel 17",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Iowa City",
+    "state": "IA",
+    "stationName": "Public Access Television of Iowa City",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Kalamazoo",
+    "state": "MI",
+    "stationName": "Public Media Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Kent",
+    "state": "WA",
+    "stationName": "Puget Sound Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Putnam Valley",
+    "state": "NY",
+    "stationName": "Putnam Valley Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Flushing",
+    "state": "NY",
+    "stationName": "Queens Public Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Quincy",
+    "state": "MA",
+    "stationName": "Quincy Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Raleigh",
+    "state": "NC",
+    "stationName": "Raleigh Television Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Randolph",
+    "state": "MA",
+    "stationName": "Randolph Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rapid City",
+    "state": "SD",
+    "stationName": "Rapid City Televised Public Meetings",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Reading",
+    "state": "MA",
+    "stationName": "Reading Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Renton",
+    "state": "WA",
+    "stationName": "Renton Community TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Revere",
+    "state": "MA",
+    "stationName": "RevereTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rice Lake",
+    "state": "WI",
+    "stationName": "Rice Lake Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Richton Park",
+    "state": "IL",
+    "stationName": "Richton Park Public Access Channel 4",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rio Rancho",
+    "state": "NM",
+    "stationName": "RioVision Government TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rochester",
+    "state": "NY",
+    "stationName": "Rochester Community Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rochester",
+    "state": "NH",
+    "stationName": "Rochester Government TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Rockport",
+    "state": "MA",
+    "stationName": "Rockport Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Ashland",
+    "state": "OR",
+    "stationName": "Rogue Valley Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Saginaw",
+    "state": "MI",
+    "stationName": "Saginaw Government Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Saint Paul",
+    "state": "MN",
+    "stationName": "Saint Paul Neighborhood Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Salem",
+    "state": "MA",
+    "stationName": "Salem Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sandwich",
+    "state": "MA",
+    "stationName": "Sandwich Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Santa Maria",
+    "state": "CA",
+    "stationName": "Santa Maria Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Santa Monica",
+    "state": "CA",
+    "stationName": "Santa Monica TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sarasota",
+    "state": "FL",
+    "stationName": "Sarasota County Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Scarsdale",
+    "state": "NY",
+    "stationName": "Scarsdale Public Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cobleskill",
+    "state": "NY",
+    "stationName": "SchoPEG",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Scituate",
+    "state": "MA",
+    "stationName": "Scituate Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Scottsdale",
+    "state": "AZ",
+    "stationName": "Scottsdale Video Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Seattle",
+    "state": "WA",
+    "stationName": "Seattle Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Seattle",
+    "state": "WA",
+    "stationName": "Seattle Community Access Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Seekonk",
+    "state": "MA",
+    "stationName": "Seekonk Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sharon",
+    "state": "MA",
+    "stationName": "Sharon Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Shrewsbury",
+    "state": "MA",
+    "stationName": "Shrewsbury Media Connection",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sioux Falls",
+    "state": "SD",
+    "stationName": "Sioux Falls CityLink",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Salt Lake City",
+    "state": "UT",
+    "stationName": "SLC Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "South Orange",
+    "state": "NJ",
+    "stationName": "SOMA TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Somerville",
+    "state": "MA",
+    "stationName": "Somerville Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Columbia",
+    "state": "SC",
+    "stationName": "South Carolina ETV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "South Hadley",
+    "state": "MA",
+    "stationName": "South Hadley Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Groton",
+    "state": "CT",
+    "stationName": "Southeastern Connecticut Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Minneapolis",
+    "state": "MN",
+    "stationName": "SPEAK MPLS",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Stevens Point",
+    "state": "WI",
+    "stationName": "Stevens Point Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "St. Louis",
+    "state": "MO",
+    "stationName": "STL TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Stoneham",
+    "state": "MA",
+    "stationName": "Stoneham Community Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Stoughton",
+    "state": "MA",
+    "stationName": "Stoughton Media Access Corporation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "St. Petersburg",
+    "state": "FL",
+    "stationName": "StPeteTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sturgeon Bay",
+    "state": "WI",
+    "stationName": "Sturgeon Bay Public Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sudbury",
+    "state": "MA",
+    "stationName": "SudburyTV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sun Prairie",
+    "state": "WI",
+    "stationName": "Sun Prairie Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Sutton",
+    "state": "MA",
+    "stationName": "Sutton Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Swampscott",
+    "state": "MA",
+    "stationName": "Swampscott Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Truckee",
+    "state": "CA",
+    "stationName": "Tahoe Truckee Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tempe",
+    "state": "AZ",
+    "stationName": "Tempe 11",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tewksbury",
+    "state": "MA",
+    "stationName": "Tewksbury Telemedia",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Boynton Beach",
+    "state": "FL",
+    "stationName": "The Education Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Chapel Hill",
+    "state": "NC",
+    "stationName": "The People's Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Olympia",
+    "state": "WA",
+    "stationName": "Thurston Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Topeka",
+    "state": "KS",
+    "stationName": "Topeka Government Access Channel",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Traverse City",
+    "state": "MI",
+    "stationName": "Traverse Area Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Pleasanton",
+    "state": "CA",
+    "stationName": "Tri-Valley Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mount Horeb",
+    "state": "WI",
+    "stationName": "Trollway TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Cottage Grove",
+    "state": "MN",
+    "stationName": "TrueLens Community Media / SWCTC",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Beaverton",
+    "state": "OR",
+    "stationName": "Tualatin Valley Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tuckahoe",
+    "state": "NY",
+    "stationName": "Tuckahoe Government Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tucson",
+    "state": "AZ",
+    "stationName": "Tucson 12",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Fargo",
+    "state": "ND",
+    "stationName": "TV Fargo 56",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lawrenceville",
+    "state": "GA",
+    "stationName": "TV Gwinnett",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Santa Barbara",
+    "state": "CA",
+    "stationName": "TV Santa Barbara",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Tacoma",
+    "state": "WA",
+    "stationName": "TV Tacoma",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Gainesville",
+    "state": "FL",
+    "stationName": "TV20 / Gainesville",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Olympia",
+    "state": "WA",
+    "stationName": "TVW / Washington State Public Affairs Network",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Twin Falls",
+    "state": "ID",
+    "stationName": "Twin Falls Channel 17",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Logan",
+    "state": "UT",
+    "stationName": "Utah Public Radio",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Uxbridge",
+    "state": "MA",
+    "stationName": "Uxbridge Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Stillwater",
+    "state": "MN",
+    "stationName": "Valley Access Channels",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Vermillion",
+    "state": "SD",
+    "stationName": "Vermillion Cable Channel 3",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Mount Prospect",
+    "state": "IL",
+    "stationName": "Village of Mount Prospect",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wadsworth",
+    "state": "OH",
+    "stationName": "Wadsworth Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wakefield",
+    "state": "MA",
+    "stationName": "Wakefield Community Access TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Waltham",
+    "state": "MA",
+    "stationName": "Waltham Community Access Corporation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Waterloo",
+    "state": "WI",
+    "stationName": "Waterloo Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Waterloo",
+    "state": "IA",
+    "stationName": "Waterloo Public Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Watertown",
+    "state": "MA",
+    "stationName": "Watertown Cable Access Corporation",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Watertown",
+    "state": "WI",
+    "stationName": "Watertown TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Waukesha",
+    "state": "WI",
+    "stationName": "Waukesha City Connection",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Waupaca",
+    "state": "WI",
+    "stationName": "Waupaca Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Forest Park",
+    "state": "OH",
+    "stationName": "Waycross Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wayne",
+    "state": "NE",
+    "stationName": "Wayne Public Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Washington Township",
+    "state": "MI",
+    "stationName": "WBRW TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Worcester",
+    "state": "MA",
+    "stationName": "WCCA TV 194 - Worcester Community Cable Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Potsdam",
+    "state": "NY",
+    "stationName": "WCKN Television / Clarkson University",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Webster",
+    "state": "NY",
+    "stationName": "Webster Community Cable Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wellesley",
+    "state": "MA",
+    "stationName": "Wellesley Public Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "West Hartford",
+    "state": "CT",
+    "stationName": "West Hartford Community Interactive",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "West Hollywood",
+    "state": "CA",
+    "stationName": "West Hollywood Public Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "West Newbury",
+    "state": "MA",
+    "stationName": "West Newbury Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Charleston",
+    "state": "WV",
+    "stationName": "West Virginia Public Broadcasting",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Westborough",
+    "state": "MA",
+    "stationName": "Westborough TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Westford",
+    "state": "MA",
+    "stationName": "Westford Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Weston",
+    "state": "MA",
+    "stationName": "Weston Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Westport",
+    "state": "MA",
+    "stationName": "Westport Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Westwood",
+    "state": "MA",
+    "stationName": "Westwood Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Weymouth",
+    "state": "MA",
+    "stationName": "Weymouth Community Access",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wheaton",
+    "state": "IL",
+    "stationName": "Wheaton Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "White Plains",
+    "state": "NY",
+    "stationName": "White Plains Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Richmond",
+    "state": "IN",
+    "stationName": "Whitewater Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Whitewater",
+    "state": "WI",
+    "stationName": "Whitewater Community TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Baltimore",
+    "state": "MD",
+    "stationName": "Wide Angle Youth Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Oregon City",
+    "state": "OR",
+    "stationName": "Willamette Falls Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wilmington",
+    "state": "MA",
+    "stationName": "Wilmington Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wilmington",
+    "state": "NC",
+    "stationName": "Wilmington GTV8",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wilmington",
+    "state": "DE",
+    "stationName": "Wilmington Information Television / WITN22",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Lebanon",
+    "state": "TN",
+    "stationName": "Wilson County Government Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Winchester",
+    "state": "MA",
+    "stationName": "Winchester Community Access and Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Winthrop",
+    "state": "MA",
+    "stationName": "Winthrop Community Access Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wisconsin Rapids",
+    "state": "WI",
+    "stationName": "Wisconsin Rapids Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Wyoming",
+    "state": "MI",
+    "stationName": "WKTV Community Media",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Woburn",
+    "state": "MA",
+    "stationName": "Woburn Public Media Center",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Woodstock",
+    "state": "NY",
+    "stationName": "Woodstock Public Access Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Stoughton",
+    "state": "WI",
+    "stationName": "WSTO TV",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Yarmouth",
+    "state": "MA",
+    "stationName": "Yarmouth Community Television",
+    "stationURL": "",
+    "municipalURL": ""
+  },
+  {
+    "municipality": "Yonkers",
+    "state": "NY",
+    "stationName": "Yonkers City Hall TV",
+    "stationURL": "",
+    "municipalURL": ""
+  }
+]

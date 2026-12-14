@@ -1,0 +1,789 @@
+[
+  {
+    "municipality": "Biddeford",
+    "state": "ME",
+    "stationName": "Biddeford Public Access",
+    "stationURL": "https://www.biddefordmaine.org/5878/Watch-Biddeford-Public-Access",
+    "municipalURL": "https://www.biddefordmaine.org",
+    "providerHint": "Castus + CivicClerk"
+  },
+  {
+    "municipality": "Gorham",
+    "state": "ME",
+    "stationName": "GoCAT — Gorham Community Access TV",
+    "stationURL": "https://gocat.org/About/",
+    "municipalURL": "https://www.gorham-me.org",
+    "providerHint": "ChampDS"
+  },
+  {
+    "municipality": "Saco",
+    "state": "ME",
+    "stationName": "Saco Community TV",
+    "stationURL": "https://play.champds.com/sacome/archive/1",
+    "municipalURL": "https://www.sacomaine.org",
+    "providerHint": "ChampDS"
+  },
+  {
+    "municipality": "Falmouth",
+    "state": "ME",
+    "stationName": "Falmouth Community TV (FCTV)",
+    "stationURL": "https://play.champds.com/falmouthme/archive/1",
+    "municipalURL": "https://www.falmouthme.org",
+    "providerHint": "ChampDS"
+  },
+  {
+    "municipality": "Sanford",
+    "state": "ME",
+    "stationName": "WSSRTV — Sanford Springvale",
+    "stationURL": "https://www.wssrtv.org",
+    "municipalURL": "https://www.sanfordmaine.org",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Portland",
+    "state": "ME",
+    "stationName": "Portland Media Center",
+    "stationURL": "https://portlandme.portal.civicclerk.com/",
+    "municipalURL": "https://www.portlandmaine.gov",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "South Portland",
+    "state": "ME",
+    "stationName": "SPC-TV — South Portland Community TV",
+    "stationURL": "https://www.southportland.gov/457/SPC-TV",
+    "municipalURL": "https://www.southportland.gov",
+    "providerHint": "Cablecast / TelVue"
+  },
+  {
+    "municipality": "Westbrook",
+    "state": "ME",
+    "stationName": "Westbrook Community TV",
+    "stationURL": "https://westbrookme.portal.civicclerk.com/",
+    "municipalURL": "https://www.westbrookmaine.com",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Cape Elizabeth",
+    "state": "ME",
+    "stationName": "CETV — Cape Elizabeth TV",
+    "stationURL": "https://capeelizabethme.portal.civicclerk.com/",
+    "municipalURL": "https://www.capeelizabeth.com",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Ogunquit",
+    "state": "ME",
+    "stationName": "WOGT — Ogunquit Government TV",
+    "stationURL": "https://ogunquitme.portal.civicclerk.com/",
+    "municipalURL": "https://www.townofogunquit.org",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Brunswick",
+    "state": "ME",
+    "stationName": "Brunswick TV3",
+    "stationURL": "https://www.brunswickme.gov/313/TV3",
+    "municipalURL": "https://www.brunswickme.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Kennebunk",
+    "state": "ME",
+    "stationName": "Kennebunk Community TV",
+    "stationURL": "https://www.kennebunkmaine.us/366/Watch-Meetings",
+    "municipalURL": "https://www.kennebunkmaine.us",
+    "providerHint": "Town Hall Streams / Cablecast"
+  },
+  {
+    "municipality": "Lewiston",
+    "state": "ME",
+    "stationName": "Great Falls TV (Lewiston-Auburn)",
+    "stationURL": "https://www.greatfallstv.net",
+    "municipalURL": "https://www.lewistonmaine.gov",
+    "providerHint": "Castus / YouTube"
+  },
+  {
+    "municipality": "Wakefield",
+    "state": "NH",
+    "stationName": "Clearview Community TV",
+    "stationURL": "https://www.clearviewcommunitytv.com",
+    "municipalURL": "https://www.wakefieldnh.gov",
+    "providerHint": "Castus Cloud"
+  },
+  {
+    "municipality": "Wolfeboro",
+    "state": "NH",
+    "stationName": "Wolfeboro Community TV (WCTV)",
+    "stationURL": "https://www.wctv25.com",
+    "municipalURL": "https://www.wolfeboronh.us",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Conway",
+    "state": "NH",
+    "stationName": "Valley Vision",
+    "stationURL": "https://www.valleyvision.net",
+    "municipalURL": "https://conwaynh.gov",
+    "providerHint": "Castus / Cablecast"
+  },
+  {
+    "municipality": "Laconia",
+    "state": "NH",
+    "stationName": "Lakes Region Public Access (LRPA)",
+    "stationURL": "https://www.lrpa.org",
+    "municipalURL": "https://www.laconianh.gov",
+    "providerHint": "TelVue / Cablecast"
+  },
+  {
+    "municipality": "Concord",
+    "state": "NH",
+    "stationName": "ConcordTV",
+    "stationURL": "https://www.yourconcordtv.org",
+    "municipalURL": "https://www.concordnh.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Rochester",
+    "state": "NH",
+    "stationName": "Rochester Government Channel",
+    "stationURL": "https://www.rochesternh.gov/government-channel",
+    "municipalURL": "https://www.rochesternh.gov",
+    "providerHint": "Cablecast / YouTube"
+  },
+  {
+    "municipality": "Manchester",
+    "state": "NH",
+    "stationName": "Manchester Public TV (MCTV)",
+    "stationURL": "https://manchesternh.portal.civicclerk.com/",
+    "municipalURL": "https://www.manchesternh.gov",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Nashua",
+    "state": "NH",
+    "stationName": "Nashua Community TV",
+    "stationURL": "https://nashuanh.portal.civicclerk.com/",
+    "municipalURL": "https://www.nashuanh.gov",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Keene",
+    "state": "NH",
+    "stationName": "Cheshire TV",
+    "stationURL": "https://keenenh.portal.civicclerk.com/",
+    "municipalURL": "https://keenenh.gov",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Lebanon",
+    "state": "NH",
+    "stationName": "CATV — Upper Valley Community TV",
+    "stationURL": "https://lebanonnh.portal.civicclerk.com/",
+    "municipalURL": "https://lebanonnh.gov",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Claremont",
+    "state": "NH",
+    "stationName": "CCTV — Claremont Community TV",
+    "stationURL": "https://claremontnh.portal.civicclerk.com/",
+    "municipalURL": "https://www.claremontnh.com",
+    "providerHint": "CivicClerk"
+  },
+  {
+    "municipality": "Bedford",
+    "state": "NH",
+    "stationName": "BCTV — Bedford Community TV",
+    "stationURL": "https://www.bedfordtv.com",
+    "municipalURL": "https://www.bedfordnh.org",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Derry",
+    "state": "NH",
+    "stationName": "DerryCAM",
+    "stationURL": "https://www.derrycam.org",
+    "municipalURL": "https://www.derrynh.org",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Salem",
+    "state": "NH",
+    "stationName": "SCTV-17 — Salem Community TV",
+    "stationURL": "https://www.sctv-17.com",
+    "municipalURL": "https://www.salemnh.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Exeter",
+    "state": "NH",
+    "stationName": "Exeter TV",
+    "stationURL": "https://www.exeternh.gov/exetertv",
+    "municipalURL": "https://www.exeternh.gov",
+    "providerHint": "Cablecast / YouTube"
+  },
+  {
+    "municipality": "Merrimack",
+    "state": "NH",
+    "stationName": "Merrimack TV",
+    "stationURL": "https://www.merrimacktv.com",
+    "municipalURL": "https://www.merrimacknh.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Londonderry",
+    "state": "NH",
+    "stationName": "Londonderry Access Center",
+    "stationURL": "https://www.londonderrynh.gov/access-center",
+    "municipalURL": "https://www.londonderrynh.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Goffstown",
+    "state": "NH",
+    "stationName": "GTV — Goffstown TV",
+    "stationURL": "https://www.goffstowntv.com",
+    "municipalURL": "https://www.goffstown.com",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Hudson",
+    "state": "NH",
+    "stationName": "HCTV — Hudson Community TV",
+    "stationURL": "https://www.hudsonctv.com",
+    "municipalURL": "https://www.hudsonnh.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Newburyport",
+    "state": "MA",
+    "stationName": "NCM Hub — Newburyport Community Media",
+    "stationURL": "https://www.ncmhub.org",
+    "municipalURL": "https://www.cityofnewburyport.com",
+    "providerHint": "Cablecast / YouTube"
+  },
+  {
+    "municipality": "Haverhill",
+    "state": "MA",
+    "stationName": "HC Media — Haverhill Community Media",
+    "stationURL": "https://www.haverhillcommunitytv.org",
+    "municipalURL": "https://www.cityofhaverhill.com",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Lowell",
+    "state": "MA",
+    "stationName": "LTC — Lowell TeleMedia Center",
+    "stationURL": "https://www.ltc.org",
+    "municipalURL": "https://www.lowellma.gov",
+    "providerHint": "TelVue / Cablecast"
+  },
+  {
+    "municipality": "Salem",
+    "state": "MA",
+    "stationName": "SATV — Salem Access Television",
+    "stationURL": "https://www.satvonline.org",
+    "municipalURL": "https://www.salemma.gov",
+    "providerHint": "TelVue / Cablecast"
+  },
+  {
+    "municipality": "Lexington",
+    "state": "MA",
+    "stationName": "LexMedia",
+    "stationURL": "https://www.lexmedia.org",
+    "municipalURL": "https://www.lexingtonma.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Newton",
+    "state": "MA",
+    "stationName": "NewTV",
+    "stationURL": "https://www.newtv.org",
+    "municipalURL": "https://www.newtonma.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Burlington",
+    "state": "VT",
+    "stationName": "Town Meeting TV (CCTV)",
+    "stationURL": "https://www.cctv.org",
+    "municipalURL": "https://www.burlingtonvt.gov",
+    "providerHint": "TelVue / YouTube"
+  },
+  {
+    "municipality": "Brattleboro",
+    "state": "VT",
+    "stationName": "BCTV — Brattleboro Community TV",
+    "stationURL": "https://www.brattleborotv.org",
+    "municipalURL": "https://brattleboro.gov",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Montpelier",
+    "state": "VT",
+    "stationName": "ORCA Media",
+    "stationURL": "https://www.orcamedia.net",
+    "municipalURL": "https://www.montpelier-vt.org",
+    "providerHint": "Cablecast / YouTube"
+  },
+  {
+    "municipality": "Rutland",
+    "state": "VT",
+    "stationName": "PEGTV — Rutland County",
+    "stationURL": "https://www.pegtv.com",
+    "municipalURL": "https://www.rutlandcity.org",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Bennington",
+    "state": "VT",
+    "stationName": "CAT-TV — Bennington County",
+    "stationURL": "https://www.catamountaccess.com",
+    "municipalURL": "https://benningtonvt.org",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "Middlebury",
+    "state": "VT",
+    "stationName": "MCTV — Middlebury Community TV",
+    "stationURL": "https://www.middleburycommunitytv.org",
+    "municipalURL": "https://www.townofmiddlebury.org",
+    "providerHint": "Cablecast"
+  },
+  {
+    "municipality": "St. Johnsbury",
+    "state": "VT",
+    "stationName": "Kingdom Access Television (KATV)",
+    "stationURL": "https://www.katv.org",
+    "municipalURL": "https://www.stjvt.com",
+    "providerHint": "TelVue / Cablecast"
+  },
+  {
+    "municipality": "West Hartford",
+    "state": "CT",
+    "stationName": "WHC-TV — West Hartford Community Interactive",
+    "stationURL": "https://www.whctv.org",
+    "municipalURL": "https://www.westhartfordct.gov"
+  },
+  {
+    "municipality": "Greenwich",
+    "state": "CT",
+    "stationName": "Greenwich Community Television",
+    "stationURL": "https://www.greenwichct.gov/1919/GCTV",
+    "municipalURL": "https://www.greenwichct.gov"
+  },
+  {
+    "municipality": "Darien",
+    "state": "CT",
+    "stationName": "Darien TV79",
+    "stationURL": "https://www.darienct.gov/361/Darien-TV79",
+    "municipalURL": "https://www.darienct.gov"
+  },
+  {
+    "municipality": "Simsbury",
+    "state": "CT",
+    "stationName": "SCTV — Simsbury Community Media",
+    "stationURL": "https://www.simsburytv.org",
+    "municipalURL": "https://www.simsbury-ct.gov"
+  },
+  {
+    "municipality": "East Providence",
+    "state": "RI",
+    "stationName": "East Providence Government TV",
+    "stationURL": "https://eastprovidenceri.gov",
+    "municipalURL": "https://eastprovidenceri.gov"
+  },
+  {
+    "municipality": "Ithaca",
+    "state": "NY",
+    "stationName": "PEGASYS — Tompkins County Public Access",
+    "stationURL": "https://www.pegasystv.org",
+    "municipalURL": "https://www.cityofithaca.org"
+  },
+  {
+    "municipality": "White Plains",
+    "state": "NY",
+    "stationName": "White Plains Community Media",
+    "stationURL": "https://wpcommunitymedia.org",
+    "municipalURL": "https://www.cityofwhiteplains.com"
+  },
+  {
+    "municipality": "Fairport",
+    "state": "NY",
+    "stationName": "Fairport Area Community Television (FACT)",
+    "stationURL": "https://www.fairportny.com",
+    "municipalURL": "https://www.fairportny.com"
+  },
+  {
+    "municipality": "Mamaroneck",
+    "state": "NY",
+    "stationName": "LMC Media",
+    "stationURL": "https://lmcmedia.org",
+    "municipalURL": "https://www.villageofmamaroneck.org"
+  },
+  {
+    "municipality": "Saratoga Springs",
+    "state": "NY",
+    "stationName": "Saratoga Springs City TV",
+    "stationURL": "https://www.saratoga-springs.org",
+    "municipalURL": "https://www.saratoga-springs.org"
+  },
+  {
+    "municipality": "Princeton",
+    "state": "NJ",
+    "stationName": "Princeton TV",
+    "stationURL": "https://www.princetontv.org",
+    "municipalURL": "https://www.princetonnj.gov"
+  },
+  {
+    "municipality": "Montclair",
+    "state": "NJ",
+    "stationName": "TV34 Montclair",
+    "stationURL": "https://www.montclairnjusa.org",
+    "municipalURL": "https://www.montclairnjusa.org"
+  },
+  {
+    "municipality": "Edison",
+    "state": "NJ",
+    "stationName": "Edison TV",
+    "stationURL": "https://www.edisonnj.gov",
+    "municipalURL": "https://www.edisonnj.gov"
+  },
+  {
+    "municipality": "Piscataway",
+    "state": "NJ",
+    "stationName": "PCTV — Piscataway Community TV",
+    "stationURL": "https://www.piscatawaynj.org",
+    "municipalURL": "https://www.piscatawaynj.org"
+  },
+  {
+    "municipality": "State College",
+    "state": "PA",
+    "stationName": "C-NET — Centre County Government & Education TV",
+    "stationURL": "https://www.cnet1.org",
+    "municipalURL": "https://www.statecollegepa.us"
+  },
+  {
+    "municipality": "Radnor",
+    "state": "PA",
+    "stationName": "Radnor Studio 21",
+    "stationURL": "https://www.rs21.org",
+    "municipalURL": "https://www.radnor.com"
+  },
+  {
+    "municipality": "Lower Merion",
+    "state": "PA",
+    "stationName": "LMTV — Lower Merion TV",
+    "stationURL": "https://www.lowermerion.org",
+    "municipalURL": "https://www.lowermerion.org"
+  },
+  {
+    "municipality": "Rockville",
+    "state": "MD",
+    "stationName": "Rockville 11",
+    "stationURL": "https://www.rockvillemd.gov",
+    "municipalURL": "https://www.rockvillemd.gov"
+  },
+  {
+    "municipality": "Takoma Park",
+    "state": "MD",
+    "stationName": "City TV — Takoma Park",
+    "stationURL": "https://takomaparkmd.gov",
+    "municipalURL": "https://takomaparkmd.gov"
+  },
+  {
+    "municipality": "Fairfax",
+    "state": "VA",
+    "stationName": "Cityscreen-12 Fairfax",
+    "stationURL": "https://www.fairfaxva.gov",
+    "municipalURL": "https://www.fairfaxva.gov"
+  },
+  {
+    "municipality": "Leesburg",
+    "state": "VA",
+    "stationName": "Leesburg Government Channel",
+    "stationURL": "https://www.leesburgva.gov",
+    "municipalURL": "https://www.leesburgva.gov"
+  },
+  {
+    "municipality": "Chapel Hill",
+    "state": "NC",
+    "stationName": "Chapel Hill Gov-TV",
+    "stationURL": "https://www.townofchapelhill.org",
+    "municipalURL": "https://www.townofchapelhill.org"
+  },
+  {
+    "municipality": "Cary",
+    "state": "NC",
+    "stationName": "Cary TV",
+    "stationURL": "https://www.carync.gov",
+    "municipalURL": "https://www.carync.gov"
+  },
+  {
+    "municipality": "Coral Gables",
+    "state": "FL",
+    "stationName": "Coral Gables Television",
+    "stationURL": "https://www.coralgables.com",
+    "municipalURL": "https://www.coralgables.com"
+  },
+  {
+    "municipality": "Sarasota",
+    "state": "FL",
+    "stationName": "Access Sarasota",
+    "stationURL": "https://www.sarasotafl.gov",
+    "municipalURL": "https://www.sarasotafl.gov"
+  },
+  {
+    "municipality": "Boca Raton",
+    "state": "FL",
+    "stationName": "Boca Raton City TV",
+    "stationURL": "https://www.myboca.us",
+    "municipalURL": "https://www.myboca.us"
+  },
+  {
+    "municipality": "Westerville",
+    "state": "OH",
+    "stationName": "Westerville TV",
+    "stationURL": "https://www.westerville.org",
+    "municipalURL": "https://www.westerville.org"
+  },
+  {
+    "municipality": "Dublin",
+    "state": "OH",
+    "stationName": "Dublin City TV",
+    "stationURL": "https://dublinohiousa.gov",
+    "municipalURL": "https://dublinohiousa.gov"
+  },
+  {
+    "municipality": "Ann Arbor",
+    "state": "MI",
+    "stationName": "CTN — Community Television Network Ann Arbor",
+    "stationURL": "https://www.a2gov.org/departments/communications/ctn/Pages/default.aspx",
+    "municipalURL": "https://www.a2gov.org"
+  },
+  {
+    "municipality": "Novi",
+    "state": "MI",
+    "stationName": "Studio No.VI",
+    "stationURL": "https://www.cityofnovi.org",
+    "municipalURL": "https://www.cityofnovi.org"
+  },
+  {
+    "municipality": "Bloomfield Hills",
+    "state": "MI",
+    "stationName": "Bloomfield Community Television (BCTV)",
+    "stationURL": "https://www.bloomfieldtwp.org",
+    "municipalURL": "https://www.bloomfieldtwp.org"
+  },
+  {
+    "municipality": "Waterford",
+    "state": "MI",
+    "stationName": "Waterford Media Network",
+    "stationURL": "https://www.waterfordmi.gov",
+    "municipalURL": "https://www.waterfordmi.gov"
+  },
+  {
+    "municipality": "Naperville",
+    "state": "IL",
+    "stationName": "NCTV17 — Naperville Community Television",
+    "stationURL": "https://www.nctv17.org",
+    "municipalURL": "https://www.naperville.il.us"
+  },
+  {
+    "municipality": "Evanston",
+    "state": "IL",
+    "stationName": "Evanston City TV",
+    "stationURL": "https://www.cityofevanston.org",
+    "municipalURL": "https://www.cityofevanston.org"
+  },
+  {
+    "municipality": "Lake Zurich",
+    "state": "IL",
+    "stationName": "LZTV — Lake Zurich TV",
+    "stationURL": "https://play.champds.com/lakezurichil/archive/1",
+    "municipalURL": "https://lakezurich.org"
+  },
+  {
+    "municipality": "Madison",
+    "state": "WI",
+    "stationName": "Madison City Channel",
+    "stationURL": "https://media.cityofmadison.com",
+    "municipalURL": "https://www.cityofmadison.com"
+  },
+  {
+    "municipality": "Sun Prairie",
+    "state": "WI",
+    "stationName": "Sun Prairie Media Center",
+    "stationURL": "https://www.sunprairiemediacenter.com",
+    "municipalURL": "https://www.cityofsunprairie.com"
+  },
+  {
+    "municipality": "Eau Claire",
+    "state": "WI",
+    "stationName": "Valley Media Works",
+    "stationURL": "https://valleymediaworks.org",
+    "municipalURL": "https://www.eauclairewi.gov"
+  },
+  {
+    "municipality": "Bloomington",
+    "state": "MN",
+    "stationName": "Bloomington Community Access TV (BCAT)",
+    "stationURL": "https://www.bloomingtonmn.gov",
+    "municipalURL": "https://www.bloomingtonmn.gov"
+  },
+  {
+    "municipality": "Edina",
+    "state": "MN",
+    "stationName": "Edina TV",
+    "stationURL": "https://www.edinamn.gov",
+    "municipalURL": "https://www.edinamn.gov"
+  },
+  {
+    "municipality": "Minnetonka",
+    "state": "MN",
+    "stationName": "Minnetonka City TV",
+    "stationURL": "https://www.minnetonkamn.gov",
+    "municipalURL": "https://www.minnetonkamn.gov"
+  },
+  {
+    "municipality": "St. Louis Park",
+    "state": "MN",
+    "stationName": "ParkTV",
+    "stationURL": "https://www.stlouisparkmn.gov",
+    "municipalURL": "https://www.stlouisparkmn.gov"
+  },
+  {
+    "municipality": "Roseville",
+    "state": "MN",
+    "stationName": "CTV North Suburbs",
+    "stationURL": "https://ctvnorthsuburbs.org",
+    "municipalURL": "https://www.cityofroseville.com"
+  },
+  {
+    "municipality": "Plano",
+    "state": "TX",
+    "stationName": "Plano TV",
+    "stationURL": "https://www.plano.gov",
+    "municipalURL": "https://www.plano.gov"
+  },
+  {
+    "municipality": "Frisco",
+    "state": "TX",
+    "stationName": "Frisco City TV",
+    "stationURL": "https://www.friscotexas.gov",
+    "municipalURL": "https://www.friscotexas.gov"
+  },
+  {
+    "municipality": "Round Rock",
+    "state": "TX",
+    "stationName": "Round Rock TV",
+    "stationURL": "https://www.roundrocktexas.gov",
+    "municipalURL": "https://www.roundrocktexas.gov"
+  },
+  {
+    "municipality": "Boulder",
+    "state": "CO",
+    "stationName": "Boulder Channel 8",
+    "stationURL": "https://bouldercolorado.gov",
+    "municipalURL": "https://bouldercolorado.gov"
+  },
+  {
+    "municipality": "Fort Collins",
+    "state": "CO",
+    "stationName": "FCTV — Fort Collins TV",
+    "stationURL": "https://www.fcgov.com",
+    "municipalURL": "https://www.fcgov.com"
+  },
+  {
+    "municipality": "Longmont",
+    "state": "CO",
+    "stationName": "Longmont Public Media",
+    "stationURL": "https://longmontpublicmedia.org",
+    "municipalURL": "https://www.longmontcolorado.gov"
+  },
+  {
+    "municipality": "Bellingham",
+    "state": "WA",
+    "stationName": "BTV — Bellingham TV",
+    "stationURL": "https://cob.org/services/btv",
+    "municipalURL": "https://cob.org"
+  },
+  {
+    "municipality": "Olympia",
+    "state": "WA",
+    "stationName": "TCTV — Thurston Community Media",
+    "stationURL": "https://www.tcmedia.org",
+    "municipalURL": "https://www.olympiawa.gov"
+  },
+  {
+    "municipality": "Bellevue",
+    "state": "WA",
+    "stationName": "Bellevue Television (BTV)",
+    "stationURL": "https://bellevuewa.gov",
+    "municipalURL": "https://bellevuewa.gov"
+  },
+  {
+    "municipality": "Beaverton",
+    "state": "OR",
+    "stationName": "TVCTV — Tualatin Valley Community TV",
+    "stationURL": "https://www.tvctv.org",
+    "municipalURL": "https://www.beavertonoregon.gov"
+  },
+  {
+    "municipality": "Bend",
+    "state": "OR",
+    "stationName": "Bend City TV",
+    "stationURL": "https://www.bendoregon.gov",
+    "municipalURL": "https://www.bendoregon.gov"
+  },
+  {
+    "municipality": "Palo Alto",
+    "state": "CA",
+    "stationName": "Midpen Media Center",
+    "stationURL": "https://midpenmedia.org",
+    "municipalURL": "https://www.cityofpaloalto.org"
+  },
+  {
+    "municipality": "Davis",
+    "state": "CA",
+    "stationName": "Davis Media Access",
+    "stationURL": "https://davismedia.org",
+    "municipalURL": "https://www.cityofdavis.org"
+  },
+  {
+    "municipality": "San Rafael",
+    "state": "CA",
+    "stationName": "CMCM — Community Media Center of Marin",
+    "stationURL": "https://cmcm.tv",
+    "municipalURL": "https://www.cityofsanrafael.org"
+  },
+  {
+    "municipality": "Santa Barbara",
+    "state": "CA",
+    "stationName": "TVSB — TV Santa Barbara",
+    "stationURL": "https://tvsb.tv",
+    "municipalURL": "https://santabarbaraca.gov"
+  },
+  {
+    "municipality": "Pasadena",
+    "state": "CA",
+    "stationName": "Pasadena Media",
+    "stationURL": "https://www.pasadenamedia.org",
+    "municipalURL": "https://www.cityofpasadena.net"
+  },
+  {
+    "municipality": "Los Gatos",
+    "state": "CA",
+    "stationName": "KCAT TV15",
+    "stationURL": "https://www.kcat.org",
+    "municipalURL": "https://www.losgatosca.gov"
+  },
+  {
+    "municipality": "Carlsbad",
+    "state": "CA",
+    "stationName": "Carlsbad City TV",
+    "stationURL": "https://www.carlsbadca.gov",
+    "municipalURL": "https://www.carlsbadca.gov"
+  }
+]

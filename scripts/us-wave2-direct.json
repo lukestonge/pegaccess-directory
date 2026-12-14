@@ -1,0 +1,19 @@
+[
+  { "municipality": "Sacramento", "state": "CA", "stationName": "Access Sacramento", "stationURL": "https://access-sacramento.cablecast.tv", "municipalURL": "https://www.cityofsacramento.gov" },
+  { "municipality": "San Bernardino", "state": "CA", "stationName": "IEMG TV3 — San Bernardino", "stationURL": "https://sanbernardino.cablecast.tv", "municipalURL": "https://www.sbcity.org" },
+  { "municipality": "Allen", "state": "TX", "stationName": "ACTV — Allen City TV", "stationURL": "https://reflect-actv-city-allen.cablecast.tv", "municipalURL": "https://www.cityofallen.org" },
+  { "municipality": "Covington", "state": "KY", "stationName": "TBNK — Northern Kentucky Community TV", "stationURL": "https://cloud.castus.tv/vod/tbnk", "municipalURL": "https://www.covingtonky.gov" },
+  { "municipality": "Bloomington", "state": "MN", "stationName": "BCAT — Bloomington Community Access TV", "stationURL": "https://tv.bloomingtonmn.gov", "municipalURL": "https://www.bloomingtonmn.gov" },
+  { "municipality": "Grand Rapids", "state": "MN", "stationName": "ICTV — Itasca Community Television", "stationURL": "https://ictv.cablecast.tv", "municipalURL": "https://www.cityofgrandrapidsmn.com" },
+  { "municipality": "Virginia", "state": "MN", "stationName": "Access 12 TV", "stationURL": "https://reflect-access12tv.cablecast.tv", "municipalURL": "https://www.virginiamn.us" },
+  { "municipality": "Ann Arbor", "state": "MI", "stationName": "CTN — Ann Arbor Community Television", "stationURL": "https://ctnvideo.a2gov.org", "municipalURL": "https://www.a2gov.org" },
+  { "municipality": "Midland", "state": "MI", "stationName": "MCTV Network — Midland", "stationURL": "https://reflect-mctv-midland-mi.cablecast.tv", "municipalURL": "https://cityofmidlandmi.gov" },
+  { "municipality": "Detroit", "state": "MI", "stationName": "Detroit City TV", "stationURL": "https://detroit-vod.cablecast.tv", "municipalURL": "https://detroitmi.gov" },
+  { "municipality": "Linden", "state": "NJ", "stationName": "LindenTV", "stationURL": "https://linden-nj.cablecast.tv", "municipalURL": "https://linden-nj.gov" },
+  { "municipality": "Bloomfield", "state": "CT", "stationName": "BATV — Bloomfield Access TV", "stationURL": "https://reflect-batv.cablecast.tv", "municipalURL": "https://www.bloomfieldct.gov" },
+  { "municipality": "Hingham", "state": "MA", "stationName": "Harbor Media — Hingham", "stationURL": "https://reflect-harbor-media.cablecast.tv", "municipalURL": "https://www.hingham-ma.gov" },
+  { "municipality": "Agawam", "state": "MA", "stationName": "Agawam Media", "stationURL": "https://agawamvod.cablecast.tv", "municipalURL": "https://www.agawam.ma.us" },
+  { "municipality": "Dartmouth", "state": "MA", "stationName": "DCTV — Dartmouth Community Media", "stationURL": "https://reflect-dctv-18.cablecast.tv", "municipalURL": "https://www.town.dartmouth.ma.us" },
+  { "municipality": "Grafton", "state": "MA", "stationName": "GCTV — Grafton Community Television", "stationURL": "https://grafton.cablecast.tv", "municipalURL": "https://www.grafton-ma.gov" },
+  { "municipality": "Salem", "state": "NH", "stationName": "SCTV-17 — Salem Community TV", "stationURL": "https://salem.cablecast.tv", "municipalURL": "https://www.salemnh.gov" }
+]

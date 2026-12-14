@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T02:18:40Z",
+  "updatedAt": "2026-12-14T12:32:24.000Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -990,7 +990,8 @@
       "vodProvider": {
         "type": "youtube",
         "archiveWebURL": "https://www.youtube.com/channel/UCMUtqU7MJVqCwbWNfBdSrxQ",
-        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ"
+        "channelID": "UCMUtqU7MJVqCwbWNfBdSrxQ",
+        "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMUtqU7MJVqCwbWNfBdSrxQ"
       },
       "calendarSources": [],
       "weather": {
@@ -1338,8 +1339,10 @@
       "liveChannels": [],
       "vodProvider": {
         "type": "youtube",
+        "channelId": "UCprFi23oI7DclYQ8kxx_mmQ",
         "archiveWebURL": "https://www.youtube.com/channel/UCprFi23oI7DclYQ8kxx_mmQ",
-        "channelID": "UCprFi23oI7DclYQ8kxx_mmQ"
+        "channelID": "UCprFi23oI7DclYQ8kxx_mmQ",
+        "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCprFi23oI7DclYQ8kxx_mmQ"
       },
       "calendarSources": [
         {
@@ -1393,6 +1396,4325 @@
         {
           "type": "rss",
           "url": "https://www.lewistonmaine.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "saco-me-saco-community-tv",
+      "stationName": "Saco Community TV",
+      "shortBrandName": "Saco Community TV",
+      "municipality": "Saco",
+      "state": "ME",
+      "zipCode": "04072",
+      "groupType": "municipal",
+      "tagline": "Saco, ME Community Media",
+      "websiteURL": "https://play.champds.com/sacome/archive/1",
+      "municipalWebsiteURL": "https://www.sacomaine.org",
+      "branding": {
+        "remoteLogoURL": "https://www.sacomaine.org/_assets_/images/logo.png",
+        "logoURL": "https://www.sacomaine.org/_assets_/images/logo.png",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [
+        {
+          "id": "champds-sacome-5",
+          "name": "SacoME LIVE",
+          "hlsURL": "https://securestream9.champds.com/LIVE/SacoMELIVE/SacoMELIVE.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "champds",
+        "tenantSlug": "sacome",
+        "apiBaseURL": "https://playapi.champds.com/sacome",
+        "archiveWebURL": "https://play.champds.com/sacome/archive/1"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Saco, ME",
+        "latitude": 43.5009,
+        "longitude": -70.4428,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.sacomaine.org/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "falmouth-me-falmouth-community-tv-fctv",
+      "stationName": "Falmouth Community TV (FCTV)",
+      "shortBrandName": "Falmouth Community TV (FCTV)",
+      "municipality": "Falmouth",
+      "state": "ME",
+      "zipCode": "04105",
+      "groupType": "municipal",
+      "tagline": "Falmouth, ME Community Media",
+      "websiteURL": "https://play.champds.com/falmouthme/archive/1",
+      "municipalWebsiteURL": "https://www.falmouthme.org",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-6a04da96b32c2b0fba3f0634",
+          "name": "New Stream",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/falmouth/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "champds-falmouthme-5",
+          "name": "FalmouthME LIVE",
+          "hlsURL": "https://securestream9.champds.com/LIVE/FalmouthMELIVE/FalmouthMELIVE.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "champds",
+        "tenantSlug": "falmouthme",
+        "apiBaseURL": "https://playapi.champds.com/falmouthme",
+        "archiveWebURL": "https://play.champds.com/falmouthme/archive/1"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.falmouthme.org/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.falmouthme.org/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Falmouth, ME",
+        "latitude": 43.7295,
+        "longitude": -70.242,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.falmouthme.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "cape-elizabeth-me-cetv-cape-elizabeth-tv",
+      "stationName": "CETV — Cape Elizabeth TV",
+      "shortBrandName": "CETV — Cape Elizabeth TV",
+      "municipality": "Cape Elizabeth",
+      "state": "ME",
+      "zipCode": "04107",
+      "groupType": "municipal",
+      "tagline": "Cape Elizabeth, ME Community Media",
+      "websiteURL": "https://capeelizabethme.portal.civicclerk.com/",
+      "municipalWebsiteURL": "https://www.capeelizabeth.com",
+      "agendaCenterURL": "https://capeelizabethme.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://www.capeelizabeth.gov/_assets_/images/logo.png",
+        "logoURL": "https://www.capeelizabeth.gov/_assets_/images/logo.png",
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "capeelizabethme",
+        "apiBaseURL": "https://capeelizabethme.api.civicclerk.com/v1",
+        "archiveWebURL": "https://capeelizabethme.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-capeelizabethme",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://capeelizabethme.portal.civicclerk.com/",
+          "webURL": "https://capeelizabethme.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Cape Elizabeth, ME",
+        "latitude": 43.5637,
+        "longitude": -70.2001,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.capeelizabeth.gov/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "keene-nh-cheshire-tv",
+      "stationName": "Cheshire TV",
+      "shortBrandName": "Cheshire TV",
+      "municipality": "Keene",
+      "state": "NH",
+      "zipCode": "03431",
+      "groupType": "municipal",
+      "tagline": "Keene, NH Community Media",
+      "websiteURL": "https://keenenh.portal.civicclerk.com/",
+      "municipalWebsiteURL": "https://keenenh.gov",
+      "agendaCenterURL": "https://keenenh.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://keenenh.portal.civicclerk.com/apple-touch-icon.png",
+        "logoURL": "https://keenenh.portal.civicclerk.com/apple-touch-icon.png",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "keenenh",
+        "apiBaseURL": "https://keenenh.api.civicclerk.com/v1",
+        "archiveWebURL": "https://keenenh.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-keenenh",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://keenenh.portal.civicclerk.com/",
+          "webURL": "https://keenenh.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://keenenh.gov/?ical=1",
+          "webURL": "https://keenenh.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Keene, NH",
+        "latitude": 42.9337,
+        "longitude": -72.2781,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://keenenh.gov/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://keenenh.gov/comments/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://keenenh.gov/news/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "lexington-ma-lexmedia",
+      "stationName": "LexMedia",
+      "shortBrandName": "LexMedia",
+      "municipality": "Lexington",
+      "state": "MA",
+      "zipCode": "02173",
+      "groupType": "municipal",
+      "tagline": "Lexington, MA Community Media",
+      "websiteURL": "https://www.lexmedia.org",
+      "municipalWebsiteURL": "https://www.lexingtonma.gov",
+      "branding": {
+        "remoteLogoURL": "https://www.lexmedia.org/wp-content/uploads/2018/11/logo.jpg",
+        "logoURL": "https://www.lexmedia.org/wp-content/uploads/2018/11/logo.jpg",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://livestream.telvue.com/lexmedia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "none"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.lexingtonma.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.lexingtonma.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Lexington, MA",
+        "latitude": 42.4473,
+        "longitude": -71.2245,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.lexingtonma.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://lexingtonma.gov/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "state-college-pa-c-net-centre-county-govern",
+      "stationName": "C-NET — Centre County Government & Education TV",
+      "shortBrandName": "C-NET — Centre County Government & Education TV",
+      "municipality": "State College",
+      "state": "PA",
+      "zipCode": "16801",
+      "groupType": "municipal",
+      "tagline": "State College, PA Community Media",
+      "websiteURL": "https://www.cnet1.org",
+      "municipalWebsiteURL": "https://www.statecollegepa.us",
+      "agendaCenterURL": "https://statecollegepa.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://www.cnet1.org/resources/themes/cnet1/images/favicon/apple-icon-57x57.png",
+        "logoURL": "https://www.cnet1.org/resources/themes/cnet1/images/favicon/apple-icon-57x57.png",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://livestream.telvue.com/cnet72/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "statecollegepa",
+        "apiBaseURL": "https://statecollegepa.api.civicclerk.com/v1",
+        "archiveWebURL": "https://statecollegepa.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-statecollegepa",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://statecollegepa.portal.civicclerk.com/",
+          "webURL": "https://statecollegepa.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "State College, PA",
+        "latitude": 40.7934,
+        "longitude": -77.86,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "novi-mi-studio-no-vi",
+      "stationName": "Studio No.VI",
+      "shortBrandName": "Studio No.VI",
+      "municipality": "Novi",
+      "state": "MI",
+      "zipCode": "48374",
+      "groupType": "municipal",
+      "tagline": "Novi, MI Community Media",
+      "websiteURL": "https://www.cityofnovi.org",
+      "municipalWebsiteURL": "https://www.cityofnovi.org",
+      "agendaCenterURL": "https://novimi.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://www.cityofnovi.org/media/y1ynctnu/lakeshore.jpg?width=1200&v=1da59ae2c1360e0",
+        "logoURL": "https://www.cityofnovi.org/media/y1ynctnu/lakeshore.jpg?width=1200&v=1da59ae2c1360e0",
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "novimi",
+        "apiBaseURL": "https://novimi.api.civicclerk.com/v1",
+        "archiveWebURL": "https://novimi.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-novimi",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://novimi.portal.civicclerk.com/",
+          "webURL": "https://novimi.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Novi, MI",
+        "latitude": 42.4806,
+        "longitude": -83.4755,
+        "timeZone": "America/Detroit"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.cityofnovi.org/news",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.cityofnovi.org/public-notices-rss/?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "allen-tx-actv-allen-city-tv",
+      "stationName": "ACTV — Allen City TV",
+      "shortBrandName": "ACTV — Allen City TV",
+      "municipality": "Allen",
+      "state": "TX",
+      "zipCode": "75002",
+      "groupType": "municipal",
+      "tagline": "Allen, TX Community Media",
+      "websiteURL": "https://reflect-actv-city-allen.cablecast.tv",
+      "municipalWebsiteURL": "https://www.cityofallen.org",
+      "branding": {
+        "remoteLogoURL": "https://reflect-actv-city-allen.cablecast.tv/cablecastapi/dynamicthumbnails/12247",
+        "logoURL": "https://reflect-actv-city-allen.cablecast.tv/cablecastapi/dynamicthumbnails/12247",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://reflect-actv-city-allen.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://reflect-actv-city-allen.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://reflect-actv-city-allen.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Allen, TX",
+        "latitude": 33.1032,
+        "longitude": -96.6706,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.cityofallen.org/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "agawam-ma-agawam-media",
+      "stationName": "Agawam Media",
+      "shortBrandName": "Agawam Media",
+      "municipality": "Agawam",
+      "state": "MA",
+      "zipCode": "01001",
+      "groupType": "municipal",
+      "tagline": "Agawam, MA Community Media",
+      "websiteURL": "https://agawamvod.cablecast.tv",
+      "municipalWebsiteURL": "https://www.agawam.ma.us",
+      "agendaCenterURL": "https://www.agawam.ma.us/AgendaCenter",
+      "branding": {
+        "remoteLogoURL": "https://agawamvod.cablecast.tv/cablecastapi/dynamicthumbnails/8912",
+        "logoURL": "https://agawamvod.cablecast.tv/cablecastapi/dynamicthumbnails/8912",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://agawamvod.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://agawamvod.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://agawamvod.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-agawamma",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://agawamma.portal.civicclerk.com/",
+          "webURL": "https://agawamma.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.agawam.ma.us/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.agawam.ma.us/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Agawam, MA",
+        "latitude": 42.0695,
+        "longitude": -72.6148,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.agawam.ma.us/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "leesburg-fl-lakefront-tv-leesburg",
+      "stationName": "LakeFront TV — Leesburg",
+      "shortBrandName": "LakeFront TV — Leesburg",
+      "municipality": "Leesburg",
+      "state": "FL",
+      "zipCode": "34748",
+      "groupType": "municipal",
+      "tagline": "Leesburg, FL Community Media",
+      "websiteURL": "https://lakefront.leesburgflorida.gov",
+      "municipalWebsiteURL": "https://www.leesburgflorida.gov",
+      "agendaCenterURL": "https://leesburgfl.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://lakefront.leesburgflorida.gov/cablecastapi/dynamicthumbnails/8903",
+        "logoURL": "https://lakefront.leesburgflorida.gov/cablecastapi/dynamicthumbnails/8903",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://lakefront.leesburgflorida.gov/CablecastAPI/v1",
+        "recentFeedURL": "https://lakefront.leesburgflorida.gov/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://lakefront.leesburgflorida.gov/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-leesburgfl",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://leesburgfl.portal.civicclerk.com/",
+          "webURL": "https://leesburgfl.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Leesburg, FL",
+        "latitude": 28.8108,
+        "longitude": -81.8779,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.leesburgflorida.gov/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "covington-ky-tbnk-northern-kentucky-com",
+      "stationName": "TBNK — Northern Kentucky Community TV",
+      "shortBrandName": "TBNK — Northern Kentucky Community TV",
+      "municipality": "Covington",
+      "state": "KY",
+      "zipCode": "41011",
+      "groupType": "municipal",
+      "tagline": "Covington, KY Community Media",
+      "websiteURL": "https://cloud.castus.tv/vod/tbnk",
+      "municipalWebsiteURL": "https://www.covingtonky.gov",
+      "branding": {
+        "remoteLogoURL": "https://www.covingtonky.gov/Portals/covingtonky/images/theme/cov-seal-top.png",
+        "logoURL": "https://www.covingtonky.gov/Portals/covingtonky/images/theme/cov-seal-top.png",
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-5fb4338c44daaa651967657e",
+          "name": "Main Event Chl",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/tbnk/live/ch3/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-5fb4338c44daaa651967657f",
+          "name": "Government 1",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/tbnk/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-5fb4338c44daaa6519676580",
+          "name": "Government 2",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/tbnk/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "tbnk",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5fb22ecde3699f0008776eed/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5fb22ecde3699f0008776eed/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/tbnk?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Covington, KY",
+        "latitude": 39.0837,
+        "longitude": -84.5085,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.covingtonky.gov/news",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "maplewood-mn-scctv-suburban-community-c",
+      "stationName": "SCCTV — Suburban Community Channels",
+      "shortBrandName": "SCCTV — Suburban Community Channels",
+      "municipality": "Maplewood",
+      "state": "MN",
+      "groupType": "municipal",
+      "tagline": "Maplewood, MN Community Media",
+      "websiteURL": "https://vod.scctv.org",
+      "municipalWebsiteURL": "https://maplewoodmn.gov",
+      "agendaCenterURL": "https://maplewoodmn.gov/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://vod.scctv.org/CablecastAPI/v1",
+        "recentFeedURL": "https://vod.scctv.org/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://vod.scctv.org/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://maplewoodmn.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://maplewoodmn.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Maplewood, MN",
+        "latitude": 44.953,
+        "longitude": -92.9952,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://maplewoodmn.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "eagle-co-ecgtv-eagle-county-governm",
+      "stationName": "ECGTV — Eagle County Government TV",
+      "shortBrandName": "ECGTV — Eagle County Government TV",
+      "municipality": "Eagle",
+      "state": "CO",
+      "zipCode": "81631",
+      "groupType": "municipal",
+      "tagline": "Eagle, CO Community Media",
+      "websiteURL": "https://reflect-vod-eaglecounty.cablecast.tv",
+      "municipalWebsiteURL": "https://www.eaglecounty.us",
+      "agendaCenterURL": "https://eagleco.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://reflect-vod-eaglecounty.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "logoURL": "https://reflect-vod-eaglecounty.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://reflect-vod-eaglecounty.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://reflect-vod-eaglecounty.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://reflect-vod-eaglecounty.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-eagleco",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://eagleco.portal.civicclerk.com/",
+          "webURL": "https://eagleco.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Eagle, CO",
+        "latitude": 39.6553,
+        "longitude": -106.8286,
+        "timeZone": "America/Denver"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "coralville-ia-coralvision-coralville-tv",
+      "stationName": "CoralVision — Coralville TV",
+      "shortBrandName": "CoralVision — Coralville TV",
+      "municipality": "Coralville",
+      "state": "IA",
+      "zipCode": "52241",
+      "groupType": "municipal",
+      "tagline": "Coralville, IA Community Media",
+      "websiteURL": "http://coralvision.cablecast.tv:8080",
+      "municipalWebsiteURL": "https://www.coralville.org",
+      "agendaCenterURL": "https://www.coralville.org/agendacenter",
+      "branding": {
+        "remoteLogoURL": "https://www.coralville.org/ImageRepository/Document?documentID=3841",
+        "logoURL": "https://www.coralville.org/ImageRepository/Document?documentID=3841",
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "http://coralvision.cablecast.tv:8080/CablecastAPI/v1",
+        "recentFeedURL": "http://coralvision.cablecast.tv:8080/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "http://coralvision.cablecast.tv:8080/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-northlibertyiowa",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://northlibertyiowa.portal.civicclerk.com/",
+          "webURL": "https://northlibertyiowa.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.coralville.org/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.coralville.org/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Coralville, IA",
+        "latitude": 41.6764,
+        "longitude": -91.5804,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.coralville.org/m/newsflash/home/detail/2902",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.coralville.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "sioux-falls-sd-klrn-tv-sioux-falls",
+      "stationName": "KLRN TV — Sioux Falls",
+      "shortBrandName": "KLRN TV — Sioux Falls",
+      "municipality": "Sioux Falls",
+      "state": "SD",
+      "zipCode": "57101",
+      "groupType": "municipal",
+      "tagline": "Sioux Falls, SD Community Media",
+      "websiteURL": "https://reflect-sioux-falls-schooldistrict.cablecast.tv",
+      "municipalWebsiteURL": "https://www.siouxfalls.gov",
+      "agendaCenterURL": "https://support.granicus.com/s/?language=en_US",
+      "branding": {
+        "remoteLogoURL": "https://reflect-sioux-falls-schooldistrict.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "logoURL": "https://reflect-sioux-falls-schooldistrict.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://stream.mux.com/3uSm1lbb00hDWde00bKEzMbp2pIgWNeTB6IwzCSwYwP7k.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://reflect-sioux-falls-schooldistrict.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://reflect-sioux-falls-schooldistrict.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://reflect-sioux-falls-schooldistrict.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Sioux Falls, SD",
+        "latitude": 43.5437,
+        "longitude": -96.728,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "littleton-ma-lctv-littleton-community-t",
+      "stationName": "LCTV — Littleton Community Television",
+      "shortBrandName": "LCTV — Littleton Community Television",
+      "municipality": "Littleton",
+      "state": "MA",
+      "zipCode": "01460",
+      "groupType": "municipal",
+      "tagline": "Littleton, MA Community Media",
+      "websiteURL": "https://cloud.castus.tv/vod/littleton",
+      "municipalWebsiteURL": "https://www.littletonma.org",
+      "agendaCenterURL": "https://www.littletonma.org/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-64025b2dda2b8f000879db82",
+          "name": "LCTV Public Channel",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/littleton/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-64025b373e11cd0008700758",
+          "name": "LCTV Education Channel",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/littleton/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-64025b44da2b8f000879dbaf",
+          "name": "LCTV Government Channel",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/littleton/live/ch3/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "littleton",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/61707dff8b7840000aff9e59/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/61707dff8b7840000aff9e59/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/littleton?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.littletonma.org/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.littletonma.org/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Littleton, MA",
+        "latitude": 42.5376,
+        "longitude": -71.512,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.littletonma.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "wilmington-ma-wctv-wilmington-community",
+      "stationName": "WCTV — Wilmington Community Television",
+      "shortBrandName": "WCTV — Wilmington Community Television",
+      "municipality": "Wilmington",
+      "state": "MA",
+      "zipCode": "01887",
+      "groupType": "municipal",
+      "tagline": "Wilmington, MA Community Media",
+      "websiteURL": "https://cloud.castus.tv/vod/wilmington",
+      "municipalWebsiteURL": "https://www.wilmingtonma.gov",
+      "agendaCenterURL": "https://www.wilmingtonma.gov/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-620bfc3bbf386f0008de14dd",
+          "name": "WCTV Main (Comcast 9 / Verizon 37)",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/wilmington/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-620bfc524da4cf00081fe0d7",
+          "name": "WCTV Meetings (Comcast 22 / Verizon 38)",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/wilmington/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-620bfc5e321f890008259bc2",
+          "name": "WCTV Access (Comcast 6 / Verizon 39)",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/wilmington/live/ch3/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "wilmington",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/6009f141c7fbb30007ed9c69/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/6009f141c7fbb30007ed9c69/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/wilmington?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.wilmingtonma.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.wilmingtonma.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Wilmington, MA",
+        "latitude": 42.5465,
+        "longitude": -71.1737,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "taunton-ma-tcam-taunton-community-acc",
+      "stationName": "TCAM — Taunton Community Access & Media",
+      "shortBrandName": "TCAM — Taunton Community Access & Media",
+      "municipality": "Taunton",
+      "state": "MA",
+      "zipCode": "02718",
+      "groupType": "municipal",
+      "tagline": "Taunton, MA Community Media",
+      "websiteURL": "https://cloud.castus.tv/vod/taunton",
+      "municipalWebsiteURL": "https://www.taunton-ma.gov",
+      "agendaCenterURL": "https://www.taunton-ma.gov/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-6579d2f82dfd54c596c32823",
+          "name": "Channel 1",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/taunton/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-6579d3762dfd54c596c32898",
+          "name": "Channel 2",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/taunton/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "taunton",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5f909a58f4dbb100078608d8/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5f909a58f4dbb100078608d8/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/taunton?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-tauntonma",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://tauntonma.portal.civicclerk.com/",
+          "webURL": "https://tauntonma.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.taunton-ma.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.taunton-ma.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Taunton, MA",
+        "latitude": 41.9001,
+        "longitude": -71.0898,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.taunton-ma.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "columbia-mo-cps-tv-columbia-mo",
+      "stationName": "CPS-TV — Columbia MO",
+      "shortBrandName": "CPS-TV — Columbia MO",
+      "municipality": "Columbia",
+      "state": "MO",
+      "zipCode": "65201",
+      "groupType": "municipal",
+      "tagline": "Columbia, MO Community Media",
+      "websiteURL": "https://reflect-cpstv-cpsk12-mo.cablecast.tv",
+      "municipalWebsiteURL": "https://www.como.gov",
+      "agendaCenterURL": "https://support.granicus.com/videostreaming/s/article/Public-Help-Video-Streaming",
+      "branding": {
+        "remoteLogoURL": "https://reflect-cpstv-cpsk12-mo.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "logoURL": "https://reflect-cpstv-cpsk12-mo.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://reflect-cpstv-cpsk12-mo.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://reflect-cpstv-cpsk12-mo.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://reflect-cpstv-cpsk12-mo.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Columbia, MO",
+        "latitude": 38.9517,
+        "longitude": -92.3341,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.como.gov/news/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "fort-collins-co-fctv-fort-collins-tv",
+      "stationName": "FCTV — Fort Collins TV",
+      "shortBrandName": "FCTV — Fort Collins TV",
+      "municipality": "Fort Collins",
+      "state": "CO",
+      "zipCode": "80521",
+      "groupType": "municipal",
+      "tagline": "Fort Collins, CO Community Media",
+      "websiteURL": "https://reflect-vod-fcgov.cablecast.tv",
+      "municipalWebsiteURL": "https://www.fcgov.com",
+      "agendaCenterURL": "https://fortcollinsco.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://reflect-vod-fcgov.cablecast.tv/FrontDoor/images/icons/icon_FD_60.png",
+        "logoURL": "https://reflect-vod-fcgov.cablecast.tv/FrontDoor/images/icons/icon_FD_60.png",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://stream.mux.com/3uSm1lbb00hDWde00bKEzMbp2pIgWNeTB6IwzCSwYwP7k.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "fortcollinsco",
+        "apiBaseURL": "https://fortcollinsco.api.civicclerk.com/v1",
+        "archiveWebURL": "https://fortcollinsco.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-fortcollinsco",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://fortcollinsco.portal.civicclerk.com/",
+          "webURL": "https://fortcollinsco.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Fort Collins, CO",
+        "latitude": 40.5853,
+        "longitude": -105.0844,
+        "timeZone": "America/Denver"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "gresham-or-metroeast-community-media",
+      "stationName": "MetroEast Community Media",
+      "shortBrandName": "MetroEast Community Media",
+      "municipality": "Gresham",
+      "state": "OR",
+      "zipCode": "97030",
+      "groupType": "municipal",
+      "tagline": "Gresham, OR Community Media",
+      "websiteURL": "https://videoplayer.telvue.com/player/5QlcS026fQy98qR8aFzKSh5DvYNq1NKn/home",
+      "municipalWebsiteURL": "https://www.greshamoregon.gov",
+      "branding": {
+        "remoteLogoURL": "https://videoplayer.telvue.com/dynamicthumb/W1siZiIsIjY1OTAyODEwLTkxZjUtMDEzMi0wOTM1LTAwMjU5MGYwMDg1Yy92b2RfcGxheWVycy9vcmctbG9nby0xNTAzNjk2NjkwLnBuZyJdXQ?sha=f8c6d0727e5e5404",
+        "logoURL": "https://videoplayer.telvue.com/dynamicthumb/W1siZiIsIjY1OTAyODEwLTkxZjUtMDEzMi0wOTM1LTAwMjU5MGYwMDg1Yy92b2RfcGxheWVycy9vcmctbG9nby0xNTAzNjk2NjkwLnBuZyJdXQ?sha=f8c6d0727e5e5404",
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://livestream.telvue.com/metroeast6/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "none"
+      },
+      "calendarSources": [
+        {
+          "id": "vth-1",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://www.greshamoregon.gov/events",
+          "webURL": "https://www.greshamoregon.gov/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Gresham, OR",
+        "latitude": 45.4982,
+        "longitude": -122.4315,
+        "timeZone": "America/Los_Angeles"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.greshamoregon.gov/news",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "oshkosh-wi-oshkosh-media",
+      "stationName": "Oshkosh Media",
+      "shortBrandName": "Oshkosh Media",
+      "municipality": "Oshkosh",
+      "state": "WI",
+      "zipCode": "54901",
+      "groupType": "municipal",
+      "tagline": "Oshkosh, WI Community Media",
+      "websiteURL": "http://oshkosh.cablecast.tv",
+      "municipalWebsiteURL": "https://www.oshkoshwi.gov",
+      "branding": {
+        "remoteLogoURL": "http://oshkosh.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "logoURL": "http://oshkosh.cablecast.tv/FrontDoor/images/icons/icon_FD.png",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "http://oshkosh.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "http://oshkosh.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "http://oshkosh.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "vth-1",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://www.oshkoshwi.gov/",
+          "webURL": "https://www.oshkoshwi.gov/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Oshkosh, WI",
+        "latitude": 44.0247,
+        "longitude": -88.5426,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "north-brunswick-nj-north-brunswick-tv",
+      "stationName": "North Brunswick TV",
+      "shortBrandName": "North Brunswick TV",
+      "municipality": "North Brunswick",
+      "state": "NJ",
+      "zipCode": "08902",
+      "groupType": "municipal",
+      "tagline": "North Brunswick, NJ Community Media",
+      "websiteURL": "https://northbrunswicktv.cablecast.tv",
+      "municipalWebsiteURL": "https://northbrunswicknj.gov",
+      "agendaCenterURL": "https://www.northbrunswicknj.gov/AgendaCenter",
+      "branding": {
+        "remoteLogoURL": "https://northbrunswicktv.cablecast.tv/cablecastapi/dynamicthumbnails/5809",
+        "logoURL": "https://northbrunswicktv.cablecast.tv/cablecastapi/dynamicthumbnails/5809",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://northbrunswicktv.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://northbrunswicktv.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://northbrunswicktv.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.northbrunswicknj.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://northbrunswicknj.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "North Brunswick, NJ",
+        "latitude": 40.454,
+        "longitude": -74.482,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.northbrunswicknj.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "livingston-nj-ltv-livingston-television",
+      "stationName": "LTV — Livingston Television",
+      "shortBrandName": "LTV — Livingston Television",
+      "municipality": "Livingston",
+      "state": "NJ",
+      "zipCode": "07039",
+      "groupType": "municipal",
+      "tagline": "Livingston, NJ Community Media",
+      "websiteURL": "https://reflect-livingstonnj-ltv.cablecast.tv",
+      "municipalWebsiteURL": "https://www.livingstonnj.org",
+      "agendaCenterURL": "https://livingstonnj.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://reflect-livingstonnj-ltv.cablecast.tv/cablecastapi/dynamicthumbnails/1",
+        "logoURL": "https://reflect-livingstonnj-ltv.cablecast.tv/cablecastapi/dynamicthumbnails/1",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://reflect-livingstonnj-ltv.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://reflect-livingstonnj-ltv.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://reflect-livingstonnj-ltv.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-livingstonnj",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://livingstonnj.portal.civicclerk.com/",
+          "webURL": "https://livingstonnj.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Livingston, NJ",
+        "latitude": 40.7959,
+        "longitude": -74.3149,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "san-bernardino-ca-iemg-tv3-san-bernardino",
+      "stationName": "IEMG TV3 — San Bernardino",
+      "shortBrandName": "IEMG TV3 — San Bernardino",
+      "municipality": "San Bernardino",
+      "state": "CA",
+      "zipCode": "92401",
+      "groupType": "municipal",
+      "tagline": "San Bernardino, CA Community Media",
+      "websiteURL": "https://cablecast.sanbernardino.gov",
+      "municipalWebsiteURL": "https://www.sbcity.org",
+      "branding": {
+        "remoteLogoURL": "https://cablecast.sanbernardino.gov/cablecastapi/dynamicthumbnails/1",
+        "logoURL": "https://cablecast.sanbernardino.gov/cablecastapi/dynamicthumbnails/1",
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://cablecast.sanbernardino.gov/CablecastAPI/v1",
+        "recentFeedURL": "https://cablecast.sanbernardino.gov/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://cablecast.sanbernardino.gov/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.sanbernardino.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.sbcity.org/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "San Bernardino, CA",
+        "latitude": 34.1083,
+        "longitude": -117.2898,
+        "timeZone": "America/Los_Angeles"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.sanbernardino.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "marathon-fl-marathon-city-tv",
+      "stationName": "Marathon City TV",
+      "shortBrandName": "Marathon City TV",
+      "municipality": "Marathon",
+      "state": "FL",
+      "zipCode": "33050",
+      "groupType": "municipal",
+      "tagline": "Marathon, FL Community Media",
+      "websiteURL": "https://cloud.castus.tv/vod/city-of-marathon",
+      "municipalWebsiteURL": "https://www.ci.marathon.fl.us",
+      "branding": {
+        "remoteLogoURL": "https://www.ci.marathon.fl.us/website_assets/Header-main-logo.png?t=202605041436180",
+        "logoURL": "https://www.ci.marathon.fl.us/website_assets/Header-main-logo.png?t=202605041436180",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-60d2081518b7680009ff7657",
+          "name": "City of Marathon TV",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/city-of-marathon/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "city-of-marathon",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/60d091b047ed580009ab8b40/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/60d091b047ed580009ab8b40/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/city-of-marathon?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Marathon, FL",
+        "latitude": 24.7138,
+        "longitude": -81.0904,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.ci.marathon.fl.us/news/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "fort-wayne-in-access-fort-wayne",
+      "stationName": "Access Fort Wayne",
+      "shortBrandName": "Access Fort Wayne",
+      "municipality": "Fort Wayne",
+      "state": "IN",
+      "zipCode": "46801",
+      "groupType": "municipal",
+      "tagline": "Fort Wayne, IN Community Media",
+      "websiteURL": "https://cranium.acpl.lib.in.us",
+      "municipalWebsiteURL": "https://www.cityoffortwayne.org",
+      "agendaCenterURL": "https://fortwaynein.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://cranium.acpl.lib.in.us/cablecastapi/dynamicthumbnails/1",
+        "logoURL": "https://cranium.acpl.lib.in.us/cablecastapi/dynamicthumbnails/1",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://cranium.acpl.lib.in.us/CablecastAPI/v1",
+        "recentFeedURL": "https://cranium.acpl.lib.in.us/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://cranium.acpl.lib.in.us/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-fortwaynein",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://fortwaynein.portal.civicclerk.com/",
+          "webURL": "https://fortwaynein.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Fort Wayne, IN",
+        "latitude": 41.1306,
+        "longitude": -85.1289,
+        "timeZone": "America/Indiana/Indianapolis"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.cityoffortwayne.in.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "cottonwood-az-verde-valley-tv",
+      "stationName": "Verde Valley TV",
+      "shortBrandName": "Verde Valley TV",
+      "municipality": "Cottonwood",
+      "state": "AZ",
+      "zipCode": "86326",
+      "groupType": "municipal",
+      "tagline": "Cottonwood, AZ Community Media",
+      "websiteURL": "https://verdevalleytv.cablecast.tv",
+      "municipalWebsiteURL": "https://cottonwoodaz.gov",
+      "agendaCenterURL": "https://cottonwoodaz.granicus.com/ViewPublisher.php?view_id=1",
+      "branding": {
+        "remoteLogoURL": "https://verdevalleytv.cablecast.tv/cablecastapi/dynamicthumbnails/3855",
+        "logoURL": "https://verdevalleytv.cablecast.tv/cablecastapi/dynamicthumbnails/3855",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://verdevalleytv.cablecast.tv/CablecastAPI/v1",
+        "recentFeedURL": "https://verdevalleytv.cablecast.tv/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://verdevalleytv.cablecast.tv/internetchannel/"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://cottonwoodaz.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://cottonwoodaz.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Cottonwood, AZ",
+        "latitude": 34.7392,
+        "longitude": -112.0099,
+        "timeZone": "America/Phoenix"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://cottonwoodaz.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "lockport-ny-lctv-lockport-community-te",
+      "stationName": "LCTV — Lockport Community Television",
+      "shortBrandName": "LCTV — Lockport Community Television",
+      "municipality": "Lockport",
+      "state": "NY",
+      "zipCode": "14094",
+      "groupType": "municipal",
+      "tagline": "Lockport, NY Community Media",
+      "websiteURL": "https://trms.lctv.net",
+      "municipalWebsiteURL": "https://lockportny.gov",
+      "branding": {
+        "remoteLogoURL": "https://trms.lctv.net/FrontDoor/images/icons/icon_FD.png",
+        "logoURL": "https://trms.lctv.net/FrontDoor/images/icons/icon_FD.png",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "cablecast",
+        "apiBaseURL": "https://trms.lctv.net/CablecastAPI/v1",
+        "recentFeedURL": "https://trms.lctv.net/CablecastAPI/v1/shows?include=vod&page_size=30",
+        "archiveWebURL": "https://trms.lctv.net/internetchannel/"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Lockport, NY",
+        "latitude": 43.1706,
+        "longitude": -78.6903,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://lockportny.gov/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://lockportny.gov/sitemap.rss",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "charleston-wv-charleston-wv-government-a",
+      "stationName": "Charleston WV Government Access",
+      "shortBrandName": "Charleston WV Government Access",
+      "municipality": "Charleston",
+      "state": "WV",
+      "zipCode": "25301",
+      "groupType": "municipal",
+      "tagline": "Charleston, WV Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.charlestonwv.gov",
+      "agendaCenterURL": "https://charlestonwv.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://www.charlestonwv.gov/sites/default/files/wvLogo6.png",
+        "logoURL": "https://www.charlestonwv.gov/sites/default/files/wvLogo6.png",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "charlestonwv",
+        "apiBaseURL": "https://charlestonwv.api.civicclerk.com/v1",
+        "archiveWebURL": "https://charlestonwv.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-charlestonwv",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://charlestonwv.portal.civicclerk.com/",
+          "webURL": "https://charlestonwv.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Charleston, WV",
+        "latitude": 38.3498,
+        "longitude": -81.6326,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.charlestonwv.gov/rss.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "cincinnati-oh-citicable-cincinnati",
+      "stationName": "CitiCable Cincinnati",
+      "shortBrandName": "CitiCable Cincinnati",
+      "municipality": "Cincinnati",
+      "state": "OH",
+      "zipCode": "45201",
+      "groupType": "municipal",
+      "tagline": "Cincinnati, OH Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.cincinnati-oh.gov",
+      "agendaCenterURL": "https://cincinnatioh.granicus.com/ViewPublisher.php?view_id=1",
+      "branding": {
+        "remoteLogoURL": "https://www.cincinnati-oh.gov/themes/cityofcincinnati-bootstrap4/images/defaultLogo.png",
+        "logoURL": "https://www.cincinnati-oh.gov/themes/cityofcincinnati-bootstrap4/images/defaultLogo.png",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [
+        {
+          "id": "ch-1",
+          "name": "Live Channel 1",
+          "hlsURL": "https://citicable.cincinnati-oh.gov/live/CitiCable_720p/playlist.m3u8"
+        }
+      ],
+      "vodProvider": {
+        "type": "none"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Cincinnati, OH",
+        "latitude": 39.1271,
+        "longitude": -84.5144,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.cincinnati-oh.gov/cityofcincinnati/news/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "jackson-ms-city-of-jackson-peg-networ",
+      "stationName": "City of Jackson PEG Network",
+      "shortBrandName": "City of Jackson PEG Network",
+      "municipality": "Jackson",
+      "state": "MS",
+      "zipCode": "39200",
+      "groupType": "municipal",
+      "tagline": "Jackson, MS Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://jacksonms.gov",
+      "agendaCenterURL": "https://jacksonms.granicus.com/ViewPublisher.php?view_id=1",
+      "branding": {
+        "remoteLogoURL": "https://jacksonms.gov/wp-content/uploads/2025/10/Jackson-Mississippi-Logo-01-updated.png",
+        "logoURL": "https://jacksonms.gov/wp-content/uploads/2025/10/Jackson-Mississippi-Logo-01-updated.png",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "jacksonms",
+        "apiBaseURL": "https://jacksonms.api.civicclerk.com/v1",
+        "archiveWebURL": "https://jacksonms.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-jacksonms",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://jacksonms.portal.civicclerk.com/",
+          "webURL": "https://jacksonms.portal.civicclerk.com/"
+        },
+        {
+          "id": "vth-2",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://jacksonms.gov/events/upcoming-events/",
+          "webURL": "https://jacksonms.gov/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Jackson, MS",
+        "latitude": 32.2988,
+        "longitude": -90.1848,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://jacksonms.gov/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://jacksonms.gov/comments/feed/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "silver-city-nm-community-access-televisio",
+      "stationName": "Community Access Television of Silver",
+      "shortBrandName": "Community Access Television of Silver",
+      "municipality": "Silver City",
+      "state": "NM",
+      "zipCode": "88061",
+      "groupType": "municipal",
+      "tagline": "Silver City, NM Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.silvercitynm.org",
+      "agendaCenterURL": "https://www.silvercitynm.org/AgendaCenter",
+      "branding": {
+        "remoteLogoURL": "https://www.silvercitynm.org/reference/PC-logo-Wide-Dark.png",
+        "logoURL": "https://www.silvercitynm.org/reference/PC-logo-Wide-Dark.png",
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "silvercitynm",
+        "apiBaseURL": "https://silvercitynm.api.civicclerk.com/v1",
+        "archiveWebURL": "https://silvercitynm.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-silvercitynm",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://silvercitynm.portal.civicclerk.com/",
+          "webURL": "https://silvercitynm.portal.civicclerk.com/"
+        },
+        {
+          "id": "vth-2",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://www.silvercitynm.org/calendar/upcoming",
+          "webURL": "https://www.silvercitynm.org/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Silver City, NM",
+        "latitude": 32.7701,
+        "longitude": -108.2803,
+        "timeZone": "America/Denver"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "billings-mt-community-seven-television",
+      "stationName": "Community Seven Television / Billings Community Cable Corporation",
+      "shortBrandName": "Community Seven Television / Billings Community Cable Corporation",
+      "municipality": "Billings",
+      "state": "MT",
+      "zipCode": "59101",
+      "groupType": "municipal",
+      "tagline": "Billings, MT Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.billingsmt.gov",
+      "agendaCenterURL": "https://www.billingsmt.gov/AgendaCenter",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-6ab1c0c8a54d214911f22ba8",
+          "name": "Watch Community Seven TV Live!",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/comm7tv/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "comm7tv",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5fb29792d339f4000892b300/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/5fb29792d339f4000892b300/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/comm7tv?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.billingsmt.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.billingsmt.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Billings, MT",
+        "latitude": 45.7833,
+        "longitude": -108.5007,
+        "timeZone": "America/Denver"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.billingsmt.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "bismarck-nd-dakota-media-access",
+      "stationName": "Dakota Media Access",
+      "shortBrandName": "Dakota Media Access",
+      "municipality": "Bismarck",
+      "state": "ND",
+      "zipCode": "58501",
+      "groupType": "municipal",
+      "tagline": "Bismarck, ND Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.bismarcknd.gov",
+      "agendaCenterURL": "https://bismarcknd.portal.civicclerk.com/",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#4F5D75",
+        "secondaryHex": "#2D3748",
+        "ambientTopHex": "#2C3648",
+        "ambientMidHex": "#12161E",
+        "ambientBottomHex": "#0D1016"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "bismarcknd",
+        "apiBaseURL": "https://bismarcknd.api.civicclerk.com/v1",
+        "archiveWebURL": "https://bismarcknd.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-bismarcknd",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://bismarcknd.portal.civicclerk.com/",
+          "webURL": "https://bismarcknd.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.bismarcknd.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.bismarcknd.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Bismarck, ND",
+        "latitude": 46.8083,
+        "longitude": -100.7837,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.bismarcknd.gov/m/newsflash?cat=20,5,11,52,55,13,15,29,30,44,17,18,3,16,14,9,59,10,8,6,42,57,12,54,56",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://www.bismarcknd.gov/m/newsflash/home/detail/8898",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "fayetteville-ar-fayetteville-public-access",
+      "stationName": "Fayetteville Public Access Television",
+      "shortBrandName": "Fayetteville Public Access Television",
+      "municipality": "Fayetteville",
+      "state": "AR",
+      "zipCode": "72701",
+      "groupType": "municipal",
+      "tagline": "Fayetteville, AR Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.traveleurekasprings.com",
+      "agendaCenterURL": "https://fayettevillear.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.traveleurekasprings.com/wp-content/uploads/2023/05/travel-eureka-springs-logo_1.webp",
+        "logoURL": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.traveleurekasprings.com/wp-content/uploads/2023/05/travel-eureka-springs-logo_1.webp",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "fayettevillear",
+        "apiBaseURL": "https://fayettevillear.api.civicclerk.com/v1",
+        "archiveWebURL": "https://fayettevillear.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-fayettevillear",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://fayettevillear.portal.civicclerk.com/",
+          "webURL": "https://fayettevillear.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.traveleurekasprings.com/?ical=1",
+          "webURL": "https://www.traveleurekasprings.com/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Fayetteville, AR",
+        "latitude": 36.0626,
+        "longitude": -94.1574,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.traveleurekasprings.com/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.traveleurekasprings.com/comments/feed/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "florence-sc-florence-public-access-cha",
+      "stationName": "Florence Public Access Channel 1301",
+      "shortBrandName": "Florence Public Access Channel 1301",
+      "municipality": "Florence",
+      "state": "SC",
+      "zipCode": "29501",
+      "groupType": "municipal",
+      "tagline": "Florence, SC Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://plccommercial.com",
+      "agendaCenterURL": "https://florencesc.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://plccommercial.com/wp-content/uploads/2025/11/logo.webp",
+        "logoURL": "https://plccommercial.com/wp-content/uploads/2025/11/logo.webp",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "florencesc",
+        "apiBaseURL": "https://florencesc.api.civicclerk.com/v1",
+        "archiveWebURL": "https://florencesc.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-florencesc",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://florencesc.portal.civicclerk.com/",
+          "webURL": "https://florencesc.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Florence, SC",
+        "latitude": 34.1954,
+        "longitude": -79.7626,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://plccommercial.com/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://plccommercial.com/news/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "juneau-ak-gavel-alaska",
+      "stationName": "Gavel Alaska",
+      "shortBrandName": "Gavel Alaska",
+      "municipality": "Juneau",
+      "state": "AK",
+      "zipCode": "99801",
+      "groupType": "municipal",
+      "tagline": "Juneau, AK Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://juneau.org",
+      "agendaCenterURL": "https://juneauak.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://juneau.org/wp-content/uploads/2018/03/dot_logo.png",
+        "logoURL": "https://juneau.org/wp-content/uploads/2018/03/dot_logo.png",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "juneauak",
+        "apiBaseURL": "https://juneauak.api.civicclerk.com/v1",
+        "archiveWebURL": "https://juneauak.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-juneauak",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://juneauak.portal.civicclerk.com/",
+          "webURL": "https://juneauak.portal.civicclerk.com/"
+        },
+        {
+          "id": "vth-2",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://juneau.org/newsroom-item/upcoming-assembly-meetings-and-public-hearing-opportunities-june-1-june-8",
+          "webURL": "https://juneau.org/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Juneau, AK",
+        "latitude": 58.3019,
+        "longitude": -134.4197,
+        "timeZone": "America/Juneau"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://juneau.org/feed",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://juneau.org/fire/news",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "greenville-sc-greenville-city-council-vi",
+      "stationName": "Greenville City Council Video",
+      "shortBrandName": "Greenville City Council Video",
+      "municipality": "Greenville",
+      "state": "SC",
+      "zipCode": "29601",
+      "groupType": "municipal",
+      "tagline": "Greenville, SC Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.greenvillesc.gov",
+      "agendaCenterURL": "https://greenvillesc.portal.civicclerk.com/",
+      "branding": {
+        "remoteLogoURL": "https://content.civicplus.com/api/assets/5677f857-3ca8-40d4-ba3f-2f4cfa7e2d9c?width=180&amp;height=180&amp;mode=crop",
+        "logoURL": "https://content.civicplus.com/api/assets/5677f857-3ca8-40d4-ba3f-2f4cfa7e2d9c?width=180&amp;height=180&amp;mode=crop",
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "greenvillesc",
+        "apiBaseURL": "https://greenvillesc.api.civicclerk.com/v1",
+        "archiveWebURL": "https://greenvillesc.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-greenvillesc",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://greenvillesc.portal.civicclerk.com/",
+          "webURL": "https://greenvillesc.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Greenville, SC",
+        "latitude": 34.8526,
+        "longitude": -82.394,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "lincoln-ne-lincoln-peg-access-channel",
+      "stationName": "Lincoln PEG Access Channels",
+      "shortBrandName": "Lincoln PEG Access Channels",
+      "municipality": "Lincoln",
+      "state": "NE",
+      "zipCode": "68501",
+      "groupType": "municipal",
+      "tagline": "Lincoln, NE Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.lincolnne.org",
+      "agendaCenterURL": "https://www.lincolnne.org/AgendaCenter",
+      "branding": {
+        "remoteLogoURL": "https://www.lincolnne.org/reference/PC-logo-Wide-Dark.png",
+        "logoURL": "https://www.lincolnne.org/reference/PC-logo-Wide-Dark.png",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-6376c9339b8f990008f54e0c",
+          "name": "Channel 1",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/lincoln/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-637d7c575a394000082e51a9",
+          "name": "Channel 2",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/lincoln/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "lincoln",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/6336406dfd70fd0009ad76f4/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/6336406dfd70fd0009ad76f4/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/lincoln?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [
+        {
+          "id": "vth-1",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://www.lincolnne.org/calendar/upcoming",
+          "webURL": "https://www.lincolnne.org/calendar"
+        }
+      ],
+      "weather": {
+        "displayName": "Lincoln, NE",
+        "latitude": 40.8,
+        "longitude": -96.667,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "memphis-tn-memphis-public-meetings-vi",
+      "stationName": "Memphis Public Meetings Video",
+      "shortBrandName": "Memphis Public Meetings Video",
+      "municipality": "Memphis",
+      "state": "TN",
+      "zipCode": "37501",
+      "groupType": "municipal",
+      "tagline": "Memphis, TN Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://memphistn.gov",
+      "agendaCenterURL": "https://memphis.granicus.com/ViewPublisher.php?view_id=6",
+      "branding": {
+        "remoteLogoURL": "https://memphistn.gov/wp-content/uploads/2024/04/City_of_Memphis_logo_2023_CoM_Logo_White.png",
+        "logoURL": "https://memphistn.gov/wp-content/uploads/2024/04/City_of_Memphis_logo_2023_CoM_Logo_White.png",
+        "symbolName": "tv",
+        "primaryHex": "#8C3B32",
+        "secondaryHex": "#5C251F",
+        "ambientTopHex": "#57241E",
+        "ambientMidHex": "#1A1213",
+        "ambientBottomHex": "#120E0F"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "youtube",
+        "channelId": "UCexz0-Bm7NBCDDruWmIBofg",
+        "archiveWebURL": "https://www.youtube.com/channel/UCexz0-Bm7NBCDDruWmIBofg",
+        "channelID": "UCexz0-Bm7NBCDDruWmIBofg",
+        "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCexz0-Bm7NBCDDruWmIBofg"
+      },
+      "calendarSources": [
+        {
+          "id": "vth-1",
+          "label": "Town Calendar",
+          "type": "wakefieldHTML",
+          "url": "https://memphistn.gov/upcoming-closures-and-lane-restrictions-on-i-55-and-sr-14/",
+          "webURL": "https://memphistn.gov/calendar"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://memphistn.gov/?ical=1",
+          "webURL": "https://memphistn.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Memphis, TN",
+        "latitude": 35.1495,
+        "longitude": -90.049,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://memphistn.gov/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "rss",
+          "url": "https://memphistn.gov/comments/feed/",
+          "defaultCategory": "Town News"
+        },
+        {
+          "type": "webNewsHTML",
+          "url": "https://memphistn.gov/news/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "minot-nd-minot-channel-19",
+      "stationName": "Minot Channel 19",
+      "shortBrandName": "Minot Channel 19",
+      "municipality": "Minot",
+      "state": "ND",
+      "zipCode": "58701",
+      "groupType": "municipal",
+      "tagline": "Minot, ND Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.minotnd.gov",
+      "agendaCenterURL": "https://minotnd.portal.civicclerk.com/",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2B5B84",
+        "secondaryHex": "#1A3954",
+        "ambientTopHex": "#1A3A57",
+        "ambientMidHex": "#0F1722",
+        "ambientBottomHex": "#0C1119"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "minotnd",
+        "apiBaseURL": "https://minotnd.api.civicclerk.com/v1",
+        "archiveWebURL": "https://minotnd.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-minotnd",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://minotnd.portal.civicclerk.com/",
+          "webURL": "https://minotnd.portal.civicclerk.com/"
+        },
+        {
+          "id": "cal-2",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.minotnd.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.minotnd.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Minot, ND",
+        "latitude": 48.2325,
+        "longitude": -101.2963,
+        "timeZone": "America/Chicago"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.minotnd.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "missoula-mt-missoula-community-access",
+      "stationName": "Missoula Community Access Television",
+      "shortBrandName": "Missoula Community Access Television",
+      "municipality": "Missoula",
+      "state": "MT",
+      "zipCode": "59801",
+      "groupType": "municipal",
+      "tagline": "Missoula, MT Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.missoula.gov",
+      "agendaCenterURL": "https://pub-missoula.escribemeetings.com/",
+      "branding": {
+        "symbolName": "tv",
+        "primaryHex": "#2F6B47",
+        "secondaryHex": "#1E462E",
+        "ambientTopHex": "#1D422C",
+        "ambientMidHex": "#101815",
+        "ambientBottomHex": "#0D1311"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-60e72e8f2e25c40009cab536",
+          "name": "Channel 189-Public",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/missoula/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        },
+        {
+          "id": "castus-610bffe456f2ea0009a3ed01",
+          "name": "Channel 190 - Civic",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/missoula/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          }
+        }
+      ],
+      "vodProvider": {
+        "type": "none"
+      },
+      "calendarSources": [
+        {
+          "id": "cal-1",
+          "label": "Town Calendar",
+          "type": "ical",
+          "url": "https://www.missoula.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=0",
+          "webURL": "https://www.missoula.gov/calendar.aspx"
+        }
+      ],
+      "weather": {
+        "displayName": "Missoula, MT",
+        "latitude": 46.8721,
+        "longitude": -113.994,
+        "timeZone": "America/Denver"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.missoula.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "columbia-sc-south-carolina-etv",
+      "stationName": "South Carolina ETV",
+      "shortBrandName": "South Carolina ETV",
+      "municipality": "Columbia",
+      "state": "SC",
+      "zipCode": "29169",
+      "groupType": "municipal",
+      "tagline": "Columbia, SC Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.onecolumbia.com",
+      "agendaCenterURL": "https://columbiasc.primegov.com/public/portal",
+      "branding": {
+        "remoteLogoURL": "https://www.onecolumbia.com/images/logo_onecolumbia_v1a.jpg",
+        "logoURL": "https://www.onecolumbia.com/images/logo_onecolumbia_v1a.jpg",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "civicClerk",
+        "tenantSlug": "columbiasc",
+        "apiBaseURL": "https://columbiasc.api.civicclerk.com/v1",
+        "archiveWebURL": "https://columbiasc.portal.civicclerk.com/"
+      },
+      "calendarSources": [
+        {
+          "id": "civicclerk-columbiasc",
+          "label": "Municipal Meetings (CivicClerk)",
+          "type": "civicClerk",
+          "url": "https://columbiasc.portal.civicclerk.com/",
+          "webURL": "https://columbiasc.portal.civicclerk.com/"
+        }
+      ],
+      "weather": {
+        "displayName": "Columbia, SC",
+        "latitude": 34.0007,
+        "longitude": -81.0348,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": []
+    },
+    {
+      "id": "logan-ut-utah-public-radio",
+      "stationName": "Utah Public Radio",
+      "shortBrandName": "Utah Public Radio",
+      "municipality": "Logan",
+      "state": "UT",
+      "zipCode": "84321",
+      "groupType": "municipal",
+      "tagline": "Logan, UT Community Media",
+      "websiteURL": "",
+      "municipalWebsiteURL": "https://www.loganutah.gov",
+      "branding": {
+        "remoteLogoURL": "https://www.loganutah.gov/_assets_/images/logo.png",
+        "logoURL": "https://www.loganutah.gov/_assets_/images/logo.png",
+        "symbolName": "tv",
+        "primaryHex": "#2E6F73",
+        "secondaryHex": "#1D494C",
+        "ambientTopHex": "#1B4649",
+        "ambientMidHex": "#101A1B",
+        "ambientBottomHex": "#0C1214"
+      },
+      "liveChannels": [],
+      "vodProvider": {
+        "type": "youtube",
+        "channelId": "UCFLPAOK5eawKS_RDBU0stRQ",
+        "archiveWebURL": "https://www.youtube.com/channel/UCFLPAOK5eawKS_RDBU0stRQ",
+        "channelID": "UCFLPAOK5eawKS_RDBU0stRQ",
+        "recentFeedURL": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFLPAOK5eawKS_RDBU0stRQ"
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Logan, UT",
+        "latitude": 41.7355,
+        "longitude": -111.8344,
+        "timeZone": "America/Denver"
+      },
+      "boardKeywords": {
+        "City Council": [
+          "city council",
+          "town council",
+          "selectboard",
+          "select board",
+          "selectmen",
+          "board of supervisors",
+          "commissioners"
+        ],
+        "Planning": [
+          "planning",
+          "plan commission"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals",
+          "adjustment"
+        ],
+        "Finance": [
+          "finance",
+          "budget",
+          "appropriations"
+        ],
+        "School": [
+          "school",
+          "education",
+          "boe"
+        ]
+      },
+      "boardOrder": [
+        "City Council",
+        "Planning",
+        "Zoning",
+        "Finance",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.loganutah.gov/rss.xml",
           "defaultCategory": "Town News"
         }
       ]

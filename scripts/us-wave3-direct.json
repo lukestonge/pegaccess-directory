@@ -1,0 +1,9 @@
+[
+  { "municipality": "Leesburg", "state": "FL", "stationName": "LakeFront TV — Leesburg", "stationURL": "https://lakefront.leesburgflorida.gov", "municipalURL": "https://www.leesburgflorida.gov" },
+  { "municipality": "Washington", "state": "NC", "stationName": "Washington City 9", "stationURL": "https://washingtonnc.cablecast.tv", "municipalURL": "https://www.washingtonnc.gov" },
+  { "municipality": "Salem", "state": "OR", "stationName": "Capital Community Media — Salem", "stationURL": "https://watch.capitalcommunitymedia.org", "municipalURL": "https://www.cityofsalem.net" },
+  { "municipality": "Oregon City", "state": "OR", "stationName": "Clackamas County TV", "stationURL": "https://reflect-greater-clackamas-county-tv.cablecast.tv", "municipalURL": "https://www.orcity.org" },
+  { "municipality": "Lockport", "state": "NY", "stationName": "LCTV 1301 — Lockport Community TV", "stationURL": "https://trms.lctv.net", "municipalURL": "https://lockportny.gov" },
+  { "municipality": "Hudson", "state": "OH", "stationName": "HCTV — Hudson Community TV", "stationURL": "https://reflect-city-hudson-oh.cablecast.tv", "municipalURL": "https://www.hudson.oh.us" },
+  { "municipality": "Oshkosh", "state": "WI", "stationName": "Oshkosh Media / Titan TV", "stationURL": "https://oshkosh.cablecast.tv", "municipalURL": "https://www.oshkoshwi.gov" }
+]

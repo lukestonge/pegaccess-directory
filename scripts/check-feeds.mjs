@@ -46,8 +46,15 @@ export async function checkStation(st) {
   }
   const vp = st.vodProvider || {};
   if (vp.type && !/^(none|sampleDemo)$/.test(vp.type)) {
-    if (!vp.recentFeedURL) rows.push({ what: `On demand (${vp.type})`, ok: false, detail: vp.type === 'telvue' ? 'no list yet: run "Get all videos…" in Studio' : 'no feed address' });
-    else {
+    if (!vp.recentFeedURL) {
+      if (/^(champds|civicClerk|townHallStreams)$/.test(vp.type) && (vp.archiveWebURL || vp.apiBaseURL)) {
+        const probeUrl = vp.archiveWebURL || vp.apiBaseURL;
+        const r = await get(probeUrl, vp.requestHeaders || {});
+        rows.push({ what: `On demand (${vp.type})`, ok: r.status >= 200 && r.status < 400, detail: r.error || `HTTP ${r.status}` });
+      } else {
+        rows.push({ what: `On demand (${vp.type})`, ok: false, detail: vp.type === 'telvue' ? 'no list yet: run "Get all videos…" in Studio' : 'no feed address' });
+      }
+    } else {
       const r = await get(vp.recentFeedURL, vp.requestHeaders || {});
       const n = r.status === 200 ? countVideos(vp.type, r.text) : null;
       rows.push({ what: `On demand (${vp.type})`, ok: r.status === 200 && n !== 0, detail: r.error || (r.status !== 200 ? `HTTP ${r.status}` : n === null ? 'answers' : `${n} videos`) });
