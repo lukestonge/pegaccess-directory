@@ -47,7 +47,36 @@ export async function checkStation(st) {
   const vp = st.vodProvider || {};
   if (vp.type && !/^(none|sampleDemo)$/.test(vp.type)) {
     if (!vp.recentFeedURL) {
-      if (/^(champds|civicClerk|townHallStreams)$/.test(vp.type) && (vp.archiveWebURL || vp.apiBaseURL)) {
+      if (vp.type === 'civicClerk') {
+        const tenant = vp.tenantSlug || (vp.archiveWebURL || '').match(/https?:\/\/([^.]+)\.portal\.civicclerk\.com/i)?.[1];
+        if (!tenant) {
+          rows.push({ what: 'On demand (civicClerk)', ok: false, detail: 'missing tenantSlug' });
+        } else {
+          const r = await get(`https://${tenant}.api.civicclerk.com/v1/Events?$filter=hasMedia%20eq%20true&$orderby=startDateTime%20desc`);
+          let n = null;
+          try { n = (JSON.parse(r.text).value || []).length; } catch { /* not JSON */ }
+          rows.push({
+            what: 'On demand (civicClerk)',
+            ok: r.status === 200 && n > 0,
+            detail: r.error || (r.status !== 200 ? `HTTP ${r.status}` : n > 0 ? `${n} videos` : '0 videos (agenda-only portal)'),
+          });
+        }
+      } else if (vp.type === 'champds' && vp.tenantSlug) {
+        const now = new Date();
+        const start = new Date(now.getTime() - 365 * 86400000).toISOString().slice(0, 19);
+        const end = new Date(now.getTime() + 2 * 86400000).toISOString().slice(0, 19);
+        const r = await get(`https://playapi.champds.com/${vp.tenantSlug.toLowerCase()}/archiveGroupDate/1/LOCAL/${start}/${end}`);
+        let recorded = null;
+        try {
+          const arr = JSON.parse(r.text);
+          if (Array.isArray(arr)) recorded = arr.filter((e) => (e.EventMediaClassID || 0) > 0 || (e.EventMediaTargetID || 0) > 0).length;
+        } catch { /* not JSON */ }
+        rows.push({
+          what: 'On demand (champds)',
+          ok: r.status === 200 && recorded > 0,
+          detail: r.error || (r.status !== 200 ? `HTTP ${r.status}` : recorded > 0 ? `${recorded} videos` : '0 recorded videos (agenda-only)'),
+        });
+      } else if (vp.type === 'townHallStreams' && (vp.archiveWebURL || vp.apiBaseURL)) {
         const probeUrl = vp.archiveWebURL || vp.apiBaseURL;
         const r = await get(probeUrl, vp.requestHeaders || {});
         rows.push({ what: `On demand (${vp.type})`, ok: r.status >= 200 && r.status < 400, detail: r.error || `HTTP ${r.status}` });
