@@ -1,0 +1,18 @@
+[
+  { "municipality": "Shawnee", "state": "KS", "stationName": "City of Shawnee KS TV", "stationURL": "https://www.cityofshawnee.org", "municipalURL": "https://www.cityofshawnee.org" },
+  { "municipality": "Salina", "state": "KS", "stationName": "Salina Access TV", "stationURL": "https://www.salina-ks.gov", "municipalURL": "https://www.salina-ks.gov" },
+  { "municipality": "Hutchinson", "state": "KS", "stationName": "City of Hutchinson KS TV", "stationURL": "https://www.hutchgov.com", "municipalURL": "https://www.hutchgov.com" },
+  { "municipality": "Gardner", "state": "KS", "stationName": "City of Gardner KS TV", "stationURL": "https://www.gardnerkansas.gov", "municipalURL": "https://www.gardnerkansas.gov" },
+  { "municipality": "Leawood", "state": "KS", "stationName": "City of Leawood KS TV", "stationURL": "https://www.leawood.org", "municipalURL": "https://www.leawood.org" },
+  { "municipality": "Derby", "state": "KS", "stationName": "City of Derby KS TV", "stationURL": "https://www.derbyks.com", "municipalURL": "https://www.derbyks.com" },
+  { "municipality": "Dodge City", "state": "KS", "stationName": "City of Dodge City TV", "stationURL": "https://www.dodgecity.org", "municipalURL": "https://www.dodgecity.org" },
+  { "municipality": "Lawrence", "state": "KS", "stationName": "Lawrence Government Channel", "stationURL": "https://lawrenceks.gov", "municipalURL": "https://lawrenceks.gov" },
+
+  { "municipality": "Boulder City", "state": "NV", "stationName": "BCTV — Boulder City TV", "stationURL": "https://www.bcnv.org", "municipalURL": "https://www.bcnv.org" },
+  { "municipality": "Mesquite", "state": "NV", "stationName": "City of Mesquite NV TV", "stationURL": "https://www.mesquitenv.gov", "municipalURL": "https://www.mesquitenv.gov" },
+  { "municipality": "Elko", "state": "NV", "stationName": "City of Elko NV TV", "stationURL": "https://www.elkocity.com", "municipalURL": "https://www.elkocity.com" },
+  { "municipality": "Carson City", "state": "NV", "stationName": "Carson City NV TV", "stationURL": "https://www.carson.org", "municipalURL": "https://www.carson.org" },
+  { "municipality": "Fernley", "state": "NV", "stationName": "City of Fernley NV TV", "stationURL": "https://www.cityoffernley.org", "municipalURL": "https://www.cityoffernley.org" },
+  { "municipality": "Fallon", "state": "NV", "stationName": "City of Fallon NV TV", "stationURL": "https://www.fallonnevada.gov", "municipalURL": "https://www.fallonnevada.gov" },
+  { "municipality": "Reno", "state": "NV", "stationName": "Washoe County TV", "stationURL": "https://www.washoecounty.gov", "municipalURL": "https://www.washoecounty.gov" }
+]

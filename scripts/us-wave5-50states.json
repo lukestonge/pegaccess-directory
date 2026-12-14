@@ -1,0 +1,84 @@
+[
+  { "municipality": "Auburn", "state": "AL", "stationName": "City of Auburn TV", "stationURL": "https://www.auburnalabama.org", "municipalURL": "https://www.auburnalabama.org" },
+  { "municipality": "Hoover", "state": "AL", "stationName": "Hoover City TV", "stationURL": "https://www.hooveralabama.gov", "municipalURL": "https://www.hooveralabama.gov" },
+  { "municipality": "Madison", "state": "AL", "stationName": "City of Madison AL TV", "stationURL": "https://www.madisonal.gov", "municipalURL": "https://www.madisonal.gov" },
+  { "municipality": "Tuscaloosa", "state": "AL", "stationName": "Tuscaloosa City TV", "stationURL": "https://www.tuscaloosa.com", "municipalURL": "https://www.tuscaloosa.com" },
+
+  { "municipality": "West Hartford", "state": "CT", "stationName": "WHCi — West Hartford Community Interactive", "stationURL": "https://www.whctv.org", "municipalURL": "https://www.westhartfordct.gov" },
+  { "municipality": "Greenwich", "state": "CT", "stationName": "GCTV — Greenwich Community Television", "stationURL": "https://www.greenwichct.gov", "municipalURL": "https://www.greenwichct.gov" },
+  { "municipality": "Norwalk", "state": "CT", "stationName": "Norwalk Government TV", "stationURL": "https://www.norwalkct.gov", "municipalURL": "https://www.norwalkct.gov" },
+  { "municipality": "Stamford", "state": "CT", "stationName": "City of Stamford TV", "stationURL": "https://www.stamfordct.gov", "municipalURL": "https://www.stamfordct.gov" },
+
+  { "municipality": "Washington", "state": "DC", "stationName": "DCN — District of Columbia Network", "stationURL": "https://octfme.dc.gov", "municipalURL": "https://dc.gov" },
+
+  { "municipality": "Newark", "state": "DE", "stationName": "City of Newark DE TV22", "stationURL": "https://newarkde.gov", "municipalURL": "https://newarkde.gov" },
+  { "municipality": "Wilmington", "state": "DE", "stationName": "WITN22 — Wilmington Television Network", "stationURL": "https://www.wilmingtonde.gov", "municipalURL": "https://www.wilmingtonde.gov" },
+  { "municipality": "Middletown", "state": "DE", "stationName": "Town of Middletown DE TV", "stationURL": "https://www.middletown.delaware.gov", "municipalURL": "https://www.middletown.delaware.gov" },
+
+  { "municipality": "Savannah", "state": "GA", "stationName": "SGTV — Savannah Government TV", "stationURL": "https://www.savannahga.gov", "municipalURL": "https://www.savannahga.gov" },
+  { "municipality": "Roswell", "state": "GA", "stationName": "City of Roswell TV", "stationURL": "https://www.roswellgov.com", "municipalURL": "https://www.roswellgov.com" },
+  { "municipality": "Alpharetta", "state": "GA", "stationName": "City of Alpharetta TV", "stationURL": "https://www.alpharetta.ga.us", "municipalURL": "https://www.alpharetta.ga.us" },
+  { "municipality": "Athens", "state": "GA", "stationName": "ACTV — Athens-Clarke County TV", "stationURL": "https://www.accgov.com", "municipalURL": "https://www.accgov.com" },
+
+  { "municipality": "Honolulu", "state": "HI", "stationName": "Olelo Community Media", "stationURL": "https://olelo.org", "municipalURL": "https://www.honolulu.gov" },
+  { "municipality": "Wailuku", "state": "HI", "stationName": "Akaku Maui Community Media", "stationURL": "https://akaku.org", "municipalURL": "https://www.mauicounty.gov" },
+
+  { "municipality": "Meridian", "state": "ID", "stationName": "City of Meridian ID TV", "stationURL": "https://meridiancity.org", "municipalURL": "https://meridiancity.org" },
+  { "municipality": "Coeur d'Alene", "state": "ID", "stationName": "CDA TV — Coeur d'Alene TV", "stationURL": "https://www.cdaid.org", "municipalURL": "https://www.cdaid.org" },
+  { "municipality": "Nampa", "state": "ID", "stationName": "City of Nampa TV", "stationURL": "https://www.cityofnampa.us", "municipalURL": "https://www.cityofnampa.us" },
+  { "municipality": "Twin Falls", "state": "ID", "stationName": "City of Twin Falls TV", "stationURL": "https://www.tfid.org", "municipalURL": "https://www.tfid.org" },
+
+  { "municipality": "Wilmette", "state": "IL", "stationName": "WCTV — Wilmette Community Television", "stationURL": "https://wctv.wilmette.com", "municipalURL": "https://www.wilmette.com" },
+  { "municipality": "Naperville", "state": "IL", "stationName": "NCTV17 — Naperville Community Television", "stationURL": "https://www.naperville.il.us", "municipalURL": "https://www.naperville.il.us" },
+  { "municipality": "Evanston", "state": "IL", "stationName": "City of Evanston TV", "stationURL": "https://www.cityofevanston.org", "municipalURL": "https://www.cityofevanston.org" },
+  { "municipality": "Schaumburg", "state": "IL", "stationName": "Village of Schaumburg TV", "stationURL": "https://www.villageofschaumburg.com", "municipalURL": "https://www.villageofschaumburg.com" },
+
+  { "municipality": "Lawrence", "state": "KS", "stationName": "Lawrence Government Channel", "stationURL": "https://lawrenceks.org", "municipalURL": "https://lawrenceks.org" },
+  { "municipality": "Manhattan", "state": "KS", "stationName": "City of Manhattan KS TV", "stationURL": "https://cityofmhk.com", "municipalURL": "https://cityofmhk.com" },
+  { "municipality": "Olathe", "state": "KS", "stationName": "OGN — Olathe Government Network", "stationURL": "https://www.olatheks.gov", "municipalURL": "https://www.olatheks.gov" },
+  { "municipality": "Lenexa", "state": "KS", "stationName": "City of Lenexa TV", "stationURL": "https://www.lenexa.com", "municipalURL": "https://www.lenexa.com" },
+
+  { "municipality": "Baton Rouge", "state": "LA", "stationName": "Metro 21 — Baton Rouge", "stationURL": "https://www.brla.gov", "municipalURL": "https://www.brla.gov" },
+  { "municipality": "Shreveport", "state": "LA", "stationName": "City of Shreveport TV", "stationURL": "https://www.shreveportla.gov", "municipalURL": "https://www.shreveportla.gov" },
+  { "municipality": "Lake Charles", "state": "LA", "stationName": "C-GOV — Calcasieu & Lake Charles", "stationURL": "https://www.cityoflakecharles.com", "municipalURL": "https://www.cityoflakecharles.com" },
+
+  { "municipality": "Gaithersburg", "state": "MD", "stationName": "City of Gaithersburg TV", "stationURL": "https://www.gaithersburgmd.gov", "municipalURL": "https://www.gaithersburgmd.gov" },
+  { "municipality": "Rockville", "state": "MD", "stationName": "Rockville 11", "stationURL": "https://www.rockvillemd.gov", "municipalURL": "https://www.rockvillemd.gov" },
+  { "municipality": "Frederick", "state": "MD", "stationName": "City of Frederick Channel 99", "stationURL": "https://www.cityoffrederickmd.gov", "municipalURL": "https://www.cityoffrederickmd.gov" },
+  { "municipality": "Annapolis", "state": "MD", "stationName": "City of Annapolis TV", "stationURL": "https://www.annapolis.gov", "municipalURL": "https://www.annapolis.gov" },
+
+  { "municipality": "Durham", "state": "NC", "stationName": "Durham Television Network", "stationURL": "https://www.durhamnc.gov", "municipalURL": "https://www.durhamnc.gov" },
+  { "municipality": "Raleigh", "state": "NC", "stationName": "RTN — Raleigh Television Network", "stationURL": "https://raleighnc.gov", "municipalURL": "https://raleighnc.gov" },
+  { "municipality": "Greensboro", "state": "NC", "stationName": "GTN — Greensboro Television Network", "stationURL": "https://www.greensboro-nc.gov", "municipalURL": "https://www.greensboro-nc.gov" },
+  { "municipality": "Chapel Hill", "state": "NC", "stationName": "Town of Chapel Hill Gov-TV", "stationURL": "https://www.townofchapelhill.org", "municipalURL": "https://www.townofchapelhill.org" },
+
+  { "municipality": "Reno", "state": "NV", "stationName": "City of Reno TV", "stationURL": "https://www.reno.gov", "municipalURL": "https://www.reno.gov" },
+  { "municipality": "Sparks", "state": "NV", "stationName": "City of Sparks TV", "stationURL": "https://www.cityofsparks.us", "municipalURL": "https://www.cityofsparks.us" },
+  { "municipality": "Henderson", "state": "NV", "stationName": "City of Henderson TV", "stationURL": "https://www.cityofhenderson.com", "municipalURL": "https://www.cityofhenderson.com" },
+  { "municipality": "North Las Vegas", "state": "NV", "stationName": "City of North Las Vegas TV", "stationURL": "https://www.cityofnorthlasvegas.com", "municipalURL": "https://www.cityofnorthlasvegas.com" },
+
+  { "municipality": "Norman", "state": "OK", "stationName": "City of Norman TV", "stationURL": "https://www.normanok.gov", "municipalURL": "https://www.normanok.gov" },
+  { "municipality": "Broken Arrow", "state": "OK", "stationName": "City of Broken Arrow TV", "stationURL": "https://www.brokenarrowok.gov", "municipalURL": "https://www.brokenarrowok.gov" },
+  { "municipality": "Stillwater", "state": "OK", "stationName": "City of Stillwater TV", "stationURL": "https://stillwaterok.gov", "municipalURL": "https://stillwaterok.gov" },
+  { "municipality": "Oklahoma City", "state": "OK", "stationName": "City Channel 20 — Oklahoma City", "stationURL": "https://www.okc.gov", "municipalURL": "https://www.okc.gov" },
+
+  { "municipality": "Newport", "state": "RI", "stationName": "City of Newport RI TV", "stationURL": "https://www.cityofnewport.com", "municipalURL": "https://www.cityofnewport.com" },
+  { "municipality": "Warwick", "state": "RI", "stationName": "City of Warwick RI TV", "stationURL": "https://www.warwickri.gov", "municipalURL": "https://www.warwickri.gov" },
+  { "municipality": "Cranston", "state": "RI", "stationName": "City of Cranston RI TV", "stationURL": "https://www.cranstonri.gov", "municipalURL": "https://www.cranstonri.gov" },
+  { "municipality": "East Providence", "state": "RI", "stationName": "City of East Providence TV", "stationURL": "https://eastprovidenceri.gov", "municipalURL": "https://eastprovidenceri.gov" },
+
+  { "municipality": "Alexandria", "state": "VA", "stationName": "Alexandria Government TV", "stationURL": "https://www.alexandriava.gov", "municipalURL": "https://www.alexandriava.gov" },
+  { "municipality": "Arlington", "state": "VA", "stationName": "ATV — Arlington TV", "stationURL": "https://www.arlingtonva.us", "municipalURL": "https://www.arlingtonva.us" },
+  { "municipality": "Charlottesville", "state": "VA", "stationName": "TV10 — Charlottesville", "stationURL": "https://www.charlottesville.gov", "municipalURL": "https://www.charlottesville.gov" },
+  { "municipality": "Roanoke", "state": "VA", "stationName": "RVTV — Roanoke Valley Television", "stationURL": "https://www.roanokeva.gov", "municipalURL": "https://www.roanokeva.gov" },
+
+  { "municipality": "SeaTac", "state": "WA", "stationName": "SeaTV — City of SeaTac", "stationURL": "https://cloud.castus.tv/vod/seatac", "municipalURL": "https://www.seatacwa.gov" },
+  { "municipality": "Toppenish", "state": "WA", "stationName": "MidValley Television", "stationURL": "https://reflect-midvalley.cablecast.tv", "municipalURL": "https://www.cityoftoppenish.us" },
+  { "municipality": "Tacoma", "state": "WA", "stationName": "TV Tacoma", "stationURL": "https://www.cityoftacoma.org", "municipalURL": "https://www.cityoftacoma.org" },
+  { "municipality": "Olympia", "state": "WA", "stationName": "TCTV — Thurston Community Media", "stationURL": "https://www.olympiawa.gov", "municipalURL": "https://www.olympiawa.gov" },
+
+  { "municipality": "Casper", "state": "WY", "stationName": "City of Casper TV", "stationURL": "https://www.casperwy.gov", "municipalURL": "https://www.casperwy.gov" },
+  { "municipality": "Cheyenne", "state": "WY", "stationName": "City of Cheyenne TV", "stationURL": "https://www.cheyennecity.org", "municipalURL": "https://www.cheyennecity.org" },
+  { "municipality": "Jackson", "state": "WY", "stationName": "Town of Jackson WY TV", "stationURL": "https://www.jacksonwy.gov", "municipalURL": "https://www.jacksonwy.gov" },
+  { "municipality": "Gillette", "state": "WY", "stationName": "GPA-TV — Gillette Public Access", "stationURL": "https://www.gillettewy.gov", "municipalURL": "https://www.gillettewy.gov" }
+]
