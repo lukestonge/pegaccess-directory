@@ -1,6 +1,6 @@
 {
   "stationId": "wakefield-nh-clearview",
-  "updatedAt": "2026-12-11T18:14:31Z",
+  "updatedAt": "2026-12-15T06:10:13Z",
   "videos": {
     "6b12115aea2bd10002fc37dc": [
       {
@@ -608,6 +608,28 @@
       {
         "title": "Adjournment",
         "startSeconds": 6041
+      }
+    ],
+    "6b20a4ba67c5300002edc387": [
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 378
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 527
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 929
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 3862
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5907
       }
     ]
   }

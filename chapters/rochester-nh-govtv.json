@@ -1,0 +1,224 @@
+{
+  "stationId": "rochester-nh-govtv",
+  "updatedAt": "2026-12-15T07:10:13Z",
+  "videos": {
+    "telvue-1072995": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 196
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 222
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 260
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 347
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 569
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 1078
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 2437
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 3621
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5004
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 5022
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 5038
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5295
+      }
+    ],
+    "telvue-1072656": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 139
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 141
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1175
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2938
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 4074
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 4434
+      }
+    ],
+    "telvue-1072443": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 206
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 211
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 214
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 1699
+      }
+    ],
+    "telvue-1071682": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 204
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1438
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 9154
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 9165
+      }
+    ],
+    "telvue-1071479": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 137
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 139
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 233
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 239
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 266
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 271
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 745
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 906
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 919
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 1016
+      }
+    ],
+    "telvue-1070968": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 152
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 229
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 3587
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 4084
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 6034
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 6193
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 6216
+      }
+    ],
+    "telvue-1070014": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 143
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 926
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4875
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5514
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 5904
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 7235
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 7343
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 7385
+      }
+    ]
+  }
+}

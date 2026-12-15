@@ -1,0 +1,96 @@
+{
+  "stationId": "concord-nh-concordtv",
+  "updatedAt": "2026-12-15T06:46:43Z",
+  "videos": {
+    "telvue-1069354": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 2
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 35
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 319
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 649
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 924
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1435
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1780
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 5906
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 6273
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 6517
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 8089
+      }
+    ],
+    "telvue-1067901": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 26
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 413
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1254
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1923
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 3027
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 3722
+      },
+      {
+        "title": "Budget & Finance",
+        "startSeconds": 8297
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 9631
+      }
+    ],
+    "telvue-1066830": [
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1247
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2873
+      }
+    ]
+  }
+}
