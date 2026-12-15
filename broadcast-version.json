@@ -1,9 +1,9 @@
 {
-  "latestVersion": "8.1.0",
+  "latestVersion": "8.2.0",
   "releaseUrl": "https://github.com/lukestonge/clearview-broadcast-studio/releases/latest",
-  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=8.1.0",
-  "asarSha256": "eba2a575440c3062aec1c31632608632577412dfbb3750e1f734bfc963278757",
-  "asarSignature": "j8+cfVSp7DK4ysssIPqOzJXdk7JA1LwhOci+L9ZwsRK7KosOGUX41LxDRlU9Woqe0NkwCewhJngxVjb+BUKdAQ==",
-  "updatedAt": "2026-12-13T17:56:53Z",
-  "notes": "v8.1.0: PEGAccess Deck branding, unified header masthead, Titles tab & remove Cloud profiles"
+  "asarUrl": "https://lukestonge.github.io/pegaccess-directory/updates/broadcast-studio.asar.gz?v=8.2.0",
+  "asarSha256": "9b3e53eb03fa008348af7d910c65e64ec7777a10c5dabd12b9c44d9874082c11",
+  "asarSignature": "s31yJKDAJZaswD6oZHGSctwMi+1xmTQdBIZ9klkbOxie6hP+lxEwV7rFKFK7rHpS3seyfikIxx4faPNBe959BQ==",
+  "updatedAt": "2026-12-15T13:42:11Z",
+  "notes": "v8.2.0: Room audio silence watchdog in Ready? check and top-bar alert"
 }
