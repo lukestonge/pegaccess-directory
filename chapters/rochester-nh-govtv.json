@@ -1,6 +1,6 @@
 {
   "stationId": "rochester-nh-govtv",
-  "updatedAt": "2026-12-15T07:10:13Z",
+  "updatedAt": "2026-12-15T22:19:35Z",
   "videos": {
     "telvue-1072995": [
       {
@@ -218,6 +218,220 @@
       {
         "title": "Adjournment",
         "startSeconds": 7385
+      }
+    ],
+    "telvue-1069619": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 13
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 47
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 66
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 3215
+      }
+    ],
+    "telvue-1069488": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 131
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 162
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 607
+      }
+    ],
+    "telvue-1069245": [
+      {
+        "title": "Call to Order",
+        "startSeconds": 134
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 140
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 159
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 181
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 881
+      }
+    ],
+    "telvue-1069014": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 171
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 208
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 249
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2451
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 2459
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 3350
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 4006
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 4092
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 4662
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 4685
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 4871
+      }
+    ],
+    "telvue-1068774": [
+      {
+        "title": "Public Comment",
+        "startSeconds": 178
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 4326
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 4370
+      }
+    ],
+    "telvue-1068342": [
+      {
+        "title": "Roll Call",
+        "startSeconds": 180
+      },
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 208
+      },
+      {
+        "title": "Approval of Minutes",
+        "startSeconds": 347
+      },
+      {
+        "title": "Administrator Report",
+        "startSeconds": 636
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1407
+      },
+      {
+        "title": "Committee Reports",
+        "startSeconds": 1438
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 3663
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 5301
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 5333
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 5549
+      }
+    ],
+    "telvue-1068038": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 293
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 381
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 516
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 592
+      },
+      {
+        "title": "Correspondence",
+        "startSeconds": 998
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 1170
+      },
+      {
+        "title": "Old Business",
+        "startSeconds": 1828
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 1843
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 1938
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 1996
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 2426
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 2455
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 2670
+      },
+      {
+        "title": "Adjournment",
+        "startSeconds": 2754
       }
     ]
   }

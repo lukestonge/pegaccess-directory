@@ -1,6 +1,6 @@
 {
   "stationId": "concord-nh-concordtv",
-  "updatedAt": "2026-12-15T06:46:43Z",
+  "updatedAt": "2026-12-15T21:59:50Z",
   "videos": {
     "telvue-1069354": [
       {
@@ -90,6 +90,24 @@
       {
         "title": "Adjournment",
         "startSeconds": 2873
+      }
+    ],
+    "telvue-1066821": [
+      {
+        "title": "Adjournment",
+        "startSeconds": 148
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 172
+      },
+      {
+        "title": "Public Hearing",
+        "startSeconds": 3279
+      },
+      {
+        "title": "Roll Call",
+        "startSeconds": 3634
       }
     ]
   }

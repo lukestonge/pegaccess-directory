@@ -1,6 +1,6 @@
 {
   "stationId": "manchester-nh-manchester-public-tv-m",
-  "updatedAt": "2026-12-11T06:36:32Z",
+  "updatedAt": "2026-12-15T22:36:04Z",
   "videos": {
     "6b1200381f327b0002b0b3a6": [
       {
@@ -194,6 +194,24 @@
       {
         "title": "Adjournment",
         "startSeconds": 6414
+      }
+    ],
+    "6b216de54c502c000243fcbd": [
+      {
+        "title": "Pledge of Allegiance",
+        "startSeconds": 1494
+      },
+      {
+        "title": "Public Comment",
+        "startSeconds": 1611
+      },
+      {
+        "title": "New Business",
+        "startSeconds": 2642
+      },
+      {
+        "title": "Non-Public Session",
+        "startSeconds": 3034
       }
     ]
   }
