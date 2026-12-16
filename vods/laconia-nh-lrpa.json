@@ -30,16 +30,6 @@
   "category": "Gilford"
  },
  {
-  "id": "6ab3ac44e7ef41000275e866",
-  "title": "Belknap County Commission 9-21-26",
-  "publishedAt": "2026-09-23T10:38:59.603Z",
-  "durationSeconds": 1599.181497,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab3ac44e7ef41000275e866/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/lrpatv/video/6ab3ac44e7ef41000275e866?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab3ac44e7ef41000275e866/Default/Thumbnails/out_003.png",
-  "category": "Belknap County"
- },
- {
   "id": "6ab3ac8ae7ef41000275e86a",
   "title": "Laconia ZBA Meeting 9-21-26",
   "publishedAt": "2026-09-23T10:38:59.603Z",
@@ -48,6 +38,16 @@
   "watchURL": "https://cloud.castus.tv/vod/lrpatv/video/6ab3ac8ae7ef41000275e86a?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab3ac8ae7ef41000275e86a/Default/Thumbnails/out_003.png",
   "category": "Laconia"
+ },
+ {
+  "id": "6ab3ac44e7ef41000275e866",
+  "title": "Belknap County Commission 9-21-26",
+  "publishedAt": "2026-09-23T10:38:59.603Z",
+  "durationSeconds": 1599.181497,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab3ac44e7ef41000275e866/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/lrpatv/video/6ab3ac44e7ef41000275e866?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab3ac44e7ef41000275e866/Default/Thumbnails/out_003.png",
+  "category": "Belknap County"
  },
  {
   "id": "6ab14f0a49b525000234c895",
@@ -300,16 +300,6 @@
   "category": "The Eternal Word"
  },
  {
-  "id": "6a42491b888acb0002be4be1",
-  "title": "Bible Speaks 7-5,6-26 Demonstration of the Spirit of Preaching",
-  "publishedAt": "2026-06-29T10:26:51.505Z",
-  "durationSeconds": 4608.385,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a42491b888acb0002be4be1/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/lrpatv/video/6a42491b888acb0002be4be1?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a42491b888acb0002be4be1/Default/Thumbnails/out_003.png",
-  "category": "Bible Speaks"
- },
- {
   "id": "6a42486c888acb0002be4bdd",
   "title": "Laconia Historical Society,  Slavery and the Underground Railroad, Michelle Arnofsky Sherburne, 3-28-22",
   "publishedAt": "2026-06-29T10:26:51.505Z",
@@ -318,6 +308,16 @@
   "watchURL": "https://cloud.castus.tv/vod/lrpatv/video/6a42486c888acb0002be4bdd?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a42486c888acb0002be4bdd/Default/Thumbnails/out_003.png",
   "category": "Laconia Historical Society"
+ },
+ {
+  "id": "6a42491b888acb0002be4be1",
+  "title": "Bible Speaks 7-5,6-26 Demonstration of the Spirit of Preaching",
+  "publishedAt": "2026-06-29T10:26:51.505Z",
+  "durationSeconds": 4608.385,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a42491b888acb0002be4be1/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/lrpatv/video/6a42491b888acb0002be4be1?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a42491b888acb0002be4be1/Default/Thumbnails/out_003.png",
+  "category": "Bible Speaks"
  },
  {
   "id": "6a4243eb6cbb7400020660a9",

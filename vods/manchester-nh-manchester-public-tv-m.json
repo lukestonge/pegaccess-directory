@@ -1,5 +1,75 @@
 [
  {
+  "id": "6b2170a06ec9590002692ce5",
+  "title": "Memorial Concert, Choir & Orchestra  12/10/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 2880.704,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170a06ec9590002692ce5/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170a06ec9590002692ce5?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170a06ec9590002692ce5/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2170c56ec9590002692cf1",
+  "title": "Southside Winter Concert Pt.2  12/12/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 3406.933333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c56ec9590002692cf1/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170c56ec9590002692cf1?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c56ec9590002692cf1/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2170bd6ec9590002692ced",
+  "title": "Southside Winter Concert Pt.1  12/12/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 3717.248,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170bd6ec9590002692ced/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170bd6ec9590002692ced?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170bd6ec9590002692ced/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2170656ec9590002692ce1",
+  "title": "McLaughlin Chorus Concert  12/10/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 1985.024,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170656ec9590002692ce1/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170656ec9590002692ce1?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170656ec9590002692ce1/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2170c76ec9590002692cf5",
+  "title": "Southside Winter Concert Pt.3  12/12/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 3210.730667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c76ec9590002692cf5/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170c76ec9590002692cf5?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c76ec9590002692cf5/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2170a16ec9590002692ce9",
+  "title": "Boys Basketball, Memorial vs Exeter  12/10/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 3182.890667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170a16ec9590002692ce9/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170a16ec9590002692ce9?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170a16ec9590002692ce9/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
+ },
+ {
+  "id": "6b216de54c502c000243fcbd",
+  "title": "12/14/26 Board of School Committee",
+  "publishedAt": "2026-12-15T16:41:27.124Z",
+  "durationSeconds": 3145.386667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b216de54c502c000243fcbd/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b216de54c502c000243fcbd?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b216de54c502c000243fcbd/Default/Thumbnails/out_003.png",
+  "category": "Board of School Committee meetings"
+ },
+ {
   "id": "6b1b6275189a9400028458c5",
   "title": "12/10/26 Zoning Board",
   "publishedAt": "2026-12-11T02:39:48.682Z",
@@ -230,16 +300,6 @@
   "category": "City Commissions and other meetings"
  },
  {
-  "id": "6b0d836221ae3300024bb954",
-  "title": "Turkeybowl, Halftime Show, Band Performances 11/26/26",
-  "publishedAt": "2026-11-30T14:07:23.963Z",
-  "durationSeconds": 1444.074667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d836221ae3300024bb954/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d836221ae3300024bb954?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d836221ae3300024bb954/Default/Thumbnails/out_003.png",
-  "category": "SCHOOL EVENTS"
- },
- {
   "id": "6b0d837c21ae3300024bb958",
   "title": "Football, Memorial Alumni 11/25/26",
   "publishedAt": "2026-11-30T14:07:23.963Z",
@@ -250,74 +310,74 @@
   "category": "LOCAL SPORTS"
  },
  {
-  "id": "6b0d83ba21ae3300024bb960",
-  "title": "Turkeybowl, Central vs Memorial / Semi-Final 11/26/26",
+  "id": "6b0d836221ae3300024bb954",
+  "title": "Turkeybowl, Halftime Show, Band Performances 11/26/26",
   "publishedAt": "2026-11-30T14:07:23.963Z",
-  "durationSeconds": 5171.221333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83ba21ae3300024bb960/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d83ba21ae3300024bb960?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83ba21ae3300024bb960/Default/Thumbnails/out_003.png",
-  "category": "LOCAL SPORTS"
- },
- {
-  "id": "6b0d83dc21ae3300024bb964",
-  "title": "Flag Football, Girls - Turkeybowl 11/25/26",
-  "publishedAt": "2026-11-30T14:07:23.963Z",
-  "durationSeconds": 7145.493333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83dc21ae3300024bb964/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d83dc21ae3300024bb964?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83dc21ae3300024bb964/Default/Thumbnails/out_003.png",
-  "category": "LOCAL SPORTS"
+  "durationSeconds": 1444.074667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d836221ae3300024bb954/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d836221ae3300024bb954?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d836221ae3300024bb954/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
  },
  {
   "id": "6b0d84d321ae3300024bb96e",
   "title": "Turkeybowl, West vs Memorial / Championship 11/26/26",
+  "category": "LOCAL SPORTS",
   "publishedAt": "2026-11-30T14:07:23.963Z",
   "durationSeconds": 3691.690667,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d84d321ae3300024bb96e/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d84d321ae3300024bb96e?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d84d321ae3300024bb96e/Default/Thumbnails/out_003.png",
-  "category": "LOCAL SPORTS"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d84d321ae3300024bb96e/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6b071725409f3e000292be0e",
-  "title": "11/24/26 Heritage Commission",
-  "publishedAt": "2026-11-25T17:13:08.568Z",
-  "durationSeconds": 838.037333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b071725409f3e000292be0e/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b071725409f3e000292be0e?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b071725409f3e000292be0e/Default/Thumbnails/out_003.png",
-  "category": "City Commissions and other meetings"
+  "id": "6b0d83ba21ae3300024bb960",
+  "title": "Turkeybowl, Central vs Memorial / Semi-Final 11/26/26",
+  "category": "LOCAL SPORTS",
+  "publishedAt": "2026-11-30T14:07:23.963Z",
+  "durationSeconds": 5171.221333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83ba21ae3300024bb960/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d83ba21ae3300024bb960?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83ba21ae3300024bb960/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6b0d83dc21ae3300024bb964",
+  "title": "Flag Football, Girls - Turkeybowl 11/25/26",
+  "category": "LOCAL SPORTS",
+  "publishedAt": "2026-11-30T14:07:23.963Z",
+  "durationSeconds": 7145.493333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83dc21ae3300024bb964/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0d83dc21ae3300024bb964?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0d83dc21ae3300024bb964/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b0717a1409f3e000292be12",
   "title": "11/24/26 Arts Commission",
+  "category": "City Commissions and other meetings",
   "publishedAt": "2026-11-25T17:13:08.568Z",
   "durationSeconds": 2407.872,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0717a1409f3e000292be12/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0717a1409f3e000292be12?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0717a1409f3e000292be12/Default/Thumbnails/out_003.png",
-  "category": "City Commissions and other meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0717a1409f3e000292be12/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6b0714ca84473100024dd6c2",
-  "title": "11/19/26 Planning Board",
-  "publishedAt": "2026-11-25T16:48:59.917Z",
-  "durationSeconds": 2539.093333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0714ca84473100024dd6c2/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0714ca84473100024dd6c2?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0714ca84473100024dd6c2/Default/Thumbnails/out_003.png",
-  "category": "Planning & Zoning Board meetings"
+  "id": "6b071725409f3e000292be0e",
+  "title": "11/24/26 Heritage Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2026-11-25T17:13:08.568Z",
+  "durationSeconds": 838.037333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b071725409f3e000292be0e/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b071725409f3e000292be0e?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b071725409f3e000292be0e/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b0712d784473100024dd6ba",
   "title": "11/24/26 Special Committee on the Strategic Plan Update",
+  "category": "Board of School Committee meetings",
   "publishedAt": "2026-11-25T16:48:59.917Z",
   "durationSeconds": 5213.17,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0712d784473100024dd6ba/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0712d784473100024dd6ba?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0712d784473100024dd6ba/Default/Thumbnails/out_003.png",
-  "category": "Board of School Committee meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0712d784473100024dd6ba/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b07117d84473100024dd6b2",
@@ -328,6 +388,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b07117d84473100024dd6b2/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b07117d84473100024dd6b2?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b07117d84473100024dd6b2/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6b0714ca84473100024dd6c2",
+  "title": "11/19/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-11-25T16:48:59.917Z",
+  "durationSeconds": 2539.093333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0714ca84473100024dd6c2/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b0714ca84473100024dd6c2?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b0714ca84473100024dd6c2/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b061c71605c3c000227c6e8",
@@ -1630,16 +1700,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aad65268d32830002ecf852/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6aacb49996dcce0002b25960",
-  "title": "09/17/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-09-18T03:48:40.687Z",
-  "durationSeconds": 1247.175,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aacb49996dcce0002b25960/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6aacb49996dcce0002b25960?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aacb49996dcce0002b25960/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6aacb5c396dcce0002b25964",
   "title": "09/16/26 Committee on Policy",
   "category": "Board of School Committee meetings",
@@ -1658,6 +1718,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aacb5f396dcce0002b25968/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6aacb5f396dcce0002b25968?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aacb5f396dcce0002b25968/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6aacb49996dcce0002b25960",
+  "title": "09/17/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-09-18T03:48:40.687Z",
+  "durationSeconds": 1247.175,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aacb49996dcce0002b25960/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6aacb49996dcce0002b25960?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aacb49996dcce0002b25960/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6aabe994f221d60002fb2aec",
@@ -1850,16 +1920,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6aa1ac41e818210002e0e417/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6a9ac3ecdf286100022ce6cd",
-  "title": "09/03/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-09-04T13:05:26.131Z",
-  "durationSeconds": 9757.17,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a9ac3ecdf286100022ce6cd/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a9ac3ecdf286100022ce6cd?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a9ac3ecdf286100022ce6cd/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6a9ac218df286100022ce6c1",
   "title": "Girls Soccer, Central/West vs Spaulding  09/02/06",
   "category": "LOCAL SPORTS",
@@ -1878,6 +1938,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a9ac217df286100022ce6bd/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a9ac217df286100022ce6bd?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a9ac217df286100022ce6bd/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6a9ac3ecdf286100022ce6cd",
+  "title": "09/03/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-09-04T13:05:26.131Z",
+  "durationSeconds": 9757.17,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a9ac3ecdf286100022ce6cd/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a9ac3ecdf286100022ce6cd?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a9ac3ecdf286100022ce6cd/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a9ac27edf286100022ce6c5",
@@ -2220,16 +2290,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8470d01b78c10002d8ebff/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6a7e65300f7f4f0002e8f559",
-  "title": "08/13/26 Zoning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-08-14T00:39:04.121Z",
-  "durationSeconds": 9471.585,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a7e65300f7f4f0002e8f559/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a7e65300f7f4f0002e8f559?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a7e65300f7f4f0002e8f559/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6a7e63a90f7f4f0002e8f545",
   "title": "08/12/26 Committee on Finance and Facilities",
   "category": "Board of School Committee meetings",
@@ -2238,6 +2298,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a7e63a90f7f4f0002e8f545/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a7e63a90f7f4f0002e8f545?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a7e63a90f7f4f0002e8f545/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6a7e65300f7f4f0002e8f559",
+  "title": "08/13/26 Zoning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-08-14T00:39:04.121Z",
+  "durationSeconds": 9471.585,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a7e65300f7f4f0002e8f559/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a7e65300f7f4f0002e8f559?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a7e65300f7f4f0002e8f559/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a7e60843bd50d000224d082",
@@ -2880,16 +2950,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a396c963b17a800029040a3/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6a393bf88191a400028fc38d",
-  "title": "06/18/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-06-22T13:43:19.072Z",
-  "durationSeconds": 2076.956,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a393bf88191a400028fc38d/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a393bf88191a400028fc38d?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a393bf88191a400028fc38d/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6a393d0b8191a400028fc39d",
   "title": "Baseball, Sweeney Post vs Keene  06/15/26",
   "category": "LOCAL SPORTS",
@@ -2908,6 +2968,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a393dbd8191a400028fc3a5/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a393dbd8191a400028fc3a5?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a393dbd8191a400028fc3a5/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6a393bf88191a400028fc38d",
+  "title": "06/18/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-06-22T13:43:19.072Z",
+  "durationSeconds": 2076.956,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a393bf88191a400028fc38d/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a393bf88191a400028fc38d?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a393bf88191a400028fc38d/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a393ce08191a400028fc395",
@@ -3770,16 +3840,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a020c1e94ee5f0002163476/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "69fdf906e8355c0002216a2e",
-  "title": "05/07/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-05-08T14:53:24.296Z",
-  "durationSeconds": 7765.277,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69fdf906e8355c0002216a2e/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69fdf906e8355c0002216a2e?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69fdf906e8355c0002216a2e/Default/Thumbnails/out_003.png"
- },
- {
   "id": "69fdfba6e8355c0002216a3a",
   "title": "Baseball, Memorial vs Londonderry  05/07/26",
   "category": "LOCAL SPORTS",
@@ -3808,6 +3868,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69fdfbb1e8355c0002216a3e/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69fdfbb1e8355c0002216a3e?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69fdfbb1e8355c0002216a3e/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "69fdf906e8355c0002216a2e",
+  "title": "05/07/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-05-08T14:53:24.296Z",
+  "durationSeconds": 7765.277,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69fdf906e8355c0002216a2e/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69fdf906e8355c0002216a2e?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69fdf906e8355c0002216a2e/Default/Thumbnails/out_003.png"
  },
  {
   "id": "69fbe350688740000208fe3b",
@@ -4100,16 +4170,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e6250f4431180002d4d4d7/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "69e2585a7e696f0002175ed0",
-  "title": "04/16/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-04-17T15:54:21.809Z",
-  "durationSeconds": 5530.759,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e2585a7e696f0002175ed0/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69e2585a7e696f0002175ed0?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e2585a7e696f0002175ed0/Default/Thumbnails/out_003.png"
- },
- {
   "id": "69e258287e696f0002175ecc",
   "title": "Boys Lacrosse, Trinity vs ConVal  04/15/26",
   "category": "LOCAL SPORTS",
@@ -4128,6 +4188,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e2580d7e696f0002175ec8/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69e2580d7e696f0002175ec8?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e2580d7e696f0002175ec8/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "69e2585a7e696f0002175ed0",
+  "title": "04/16/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-04-17T15:54:21.809Z",
+  "durationSeconds": 5530.759,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e2585a7e696f0002175ed0/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69e2585a7e696f0002175ed0?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69e2585a7e696f0002175ed0/Default/Thumbnails/out_003.png"
  },
  {
   "id": "69e1107e84f27000024b1d7a",
@@ -4380,16 +4450,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69d681c7324f0300023f37d2/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "69cfc1f61816e1000221baa8",
-  "title": "04/02/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-04-03T13:33:12.696Z",
-  "durationSeconds": 9513.292,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69cfc1f61816e1000221baa8?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/Thumbnails/out_003.png"
- },
- {
   "id": "69cfc1a61816e1000221ba98",
   "title": "Middle School at Parkside, Topping-off Ceremony 04/02/26",
   "category": "SCHOOL EVENTS",
@@ -4398,6 +4458,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1a61816e1000221ba98/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69cfc1a61816e1000221ba98?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1a61816e1000221ba98/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "69cfc1f61816e1000221baa8",
+  "title": "04/02/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-04-03T13:33:12.696Z",
+  "durationSeconds": 9513.292,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69cfc1f61816e1000221baa8?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/Thumbnails/out_003.png"
  },
  {
   "id": "69cfc1f31816e1000221baa4",
@@ -5650,16 +5720,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6977997038bba400023b6bb3/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "697389c674d87a000208c2f3",
-  "title": "01/22/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-01-23T14:41:08.566Z",
-  "durationSeconds": 7091.058,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/697389c674d87a000208c2f3/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/697389c674d87a000208c2f3?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/697389c674d87a000208c2f3/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6973888d74d87a000208c2e7",
   "title": "Boys Ice Hockey, Trinity vs Concord  01/21/26",
   "category": "LOCAL SPORTS",
@@ -5678,6 +5738,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6973888574d87a000208c2e3/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6973888574d87a000208c2e3?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6973888574d87a000208c2e3/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "697389c674d87a000208c2f3",
+  "title": "01/22/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-01-23T14:41:08.566Z",
+  "durationSeconds": 7091.058,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/697389c674d87a000208c2f3/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/697389c674d87a000208c2f3?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/697389c674d87a000208c2f3/Default/Thumbnails/out_003.png"
  },
  {
   "id": "697388a474d87a000208c2eb",
@@ -8250,16 +8320,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c8b22c486c59000296da00/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "68c45478bad1c3000249e7b9",
-  "title": "09/11/25 Zoning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2025-09-12T17:09:22.938Z",
-  "durationSeconds": 10113.868,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c45478bad1c3000249e7b9/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68c45478bad1c3000249e7b9?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c45478bad1c3000249e7b9/Default/Thumbnails/out_003.png"
- },
- {
   "id": "68c45593bad1c3000249e7c1",
   "title": "Livingston Basketball kickoff  09/11/25",
   "category": "LOCAL SPORTS",
@@ -8328,6 +8388,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c453c4bad1c3000249e7b5/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68c453c4bad1c3000249e7b5?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c453c4bad1c3000249e7b5/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "68c45478bad1c3000249e7b9",
+  "title": "09/11/25 Zoning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2025-09-12T17:09:22.938Z",
+  "durationSeconds": 10113.868,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c45478bad1c3000249e7b9/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68c45478bad1c3000249e7b9?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68c45478bad1c3000249e7b9/Default/Thumbnails/out_003.png"
  },
  {
   "id": "68c45620bad1c3000249e7c9",
@@ -8640,16 +8710,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68b6fbb7249cb00002838e25/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "68adbd6e45596800024b7e1c",
-  "title": "08/21/25 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2025-08-26T13:58:04.769Z",
-  "durationSeconds": 3984.694,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68adbd6e45596800024b7e1c/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68adbd6e45596800024b7e1c?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68adbd6e45596800024b7e1c/Default/Thumbnails/out_003.png"
- },
- {
   "id": "68adbe6e45596800024b7e20",
   "title": "08/25/25 Board of School Committee",
   "category": "Board of School Committee meetings",
@@ -8658,6 +8718,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68adbe6e45596800024b7e20/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68adbe6e45596800024b7e20?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68adbe6e45596800024b7e20/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "68adbd6e45596800024b7e1c",
+  "title": "08/21/25 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2025-08-26T13:58:04.769Z",
+  "durationSeconds": 3984.694,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68adbd6e45596800024b7e1c/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68adbd6e45596800024b7e1c?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68adbd6e45596800024b7e1c/Default/Thumbnails/out_003.png"
  },
  {
   "id": "68ac7fab3925b200024adacb",
@@ -8770,16 +8840,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68a45d186431d2000271bd2a/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "689f1842f73de60002d078ea",
-  "title": "08/14/25 Zoning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2025-08-15T11:21:37.373Z",
-  "durationSeconds": 8514.204,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/689f1842f73de60002d078ea/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/689f1842f73de60002d078ea?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/689f1842f73de60002d078ea/Default/Thumbnails/out_003.png"
- },
- {
   "id": "689f18d7f73de60002d078f2",
   "title": "08/14/25 Special Board of School Committee",
   "category": "Board of School Committee meetings",
@@ -8788,6 +8848,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/689f18d7f73de60002d078f2/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/689f18d7f73de60002d078f2?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/689f18d7f73de60002d078f2/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "689f1842f73de60002d078ea",
+  "title": "08/14/25 Zoning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2025-08-15T11:21:37.373Z",
+  "durationSeconds": 8514.204,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/689f1842f73de60002d078ea/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/689f1842f73de60002d078ea?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/689f1842f73de60002d078ea/Default/Thumbnails/out_003.png"
  },
  {
   "id": "689f1896f73de60002d078ee",
@@ -9069,16 +9139,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687e590c7506c800025b9690/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "687a8bb35bc9b80002620f0f",
-  "title": "07/17/25 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2025-07-18T17:50:55.230Z",
-  "durationSeconds": 2134.668,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687a8bb35bc9b80002620f0f/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/687a8bb35bc9b80002620f0f?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687a8bb35bc9b80002620f0f/Default/Thumbnails/out_003.png"
- },
- {
   "id": "687a8b465bc9b80002620eff",
   "title": "Baseball, Sweeney vs Dover   07/15/25",
   "category": "LOCAL SPORTS",
@@ -9087,6 +9147,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687a8b465bc9b80002620eff/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/687a8b465bc9b80002620eff?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687a8b465bc9b80002620eff/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "687a8bb35bc9b80002620f0f",
+  "title": "07/17/25 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2025-07-18T17:50:55.230Z",
+  "durationSeconds": 2134.668,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687a8bb35bc9b80002620f0f/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/687a8bb35bc9b80002620f0f?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/687a8bb35bc9b80002620f0f/Default/Thumbnails/out_003.png"
  },
  {
   "id": "68768cefaffe07000225ad1d",
@@ -10879,16 +10949,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/680255aed0ab98000847e099/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6802516da3593d0008f50b25",
-  "title": "04/17/25 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2025-04-18T13:18:44.348Z",
-  "durationSeconds": 3197.916,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6802516da3593d0008f50b25/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6802516da3593d0008f50b25?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6802516da3593d0008f50b25/Default/Thumbnails/out_003.png"
- },
- {
   "id": "68025149a3593d0008f50b21",
   "title": "04/16/25 Committee on Policy",
   "category": "Board of School Committee meetings",
@@ -10917,6 +10977,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68025135a3593d0008f50b1d/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/68025135a3593d0008f50b1d?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68025135a3593d0008f50b1d/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6802516da3593d0008f50b25",
+  "title": "04/17/25 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2025-04-18T13:18:44.348Z",
+  "durationSeconds": 3197.916,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6802516da3593d0008f50b25/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6802516da3593d0008f50b25?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6802516da3593d0008f50b25/Default/Thumbnails/out_003.png"
  },
  {
   "id": "67ffcbe96825c10008983bd4",

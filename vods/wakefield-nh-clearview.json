@@ -1,5 +1,14 @@
 [
  {
+  "id": "6b21d10aa5d4178178ee8c23",
+  "title": "School Board December 3rd, 2026",
+  "publishedAt": "2026-12-15T23:34:59.476Z",
+  "durationSeconds": 3879.12,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b21d10aa5d4178178ee8c23/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6b21d10aa5d4178178ee8c23?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b21d10aa5d4178178ee8c23/Default/Thumbnails/out_003.png"
+ },
+ {
   "id": "6b20a4ba67c5300002edc387",
   "title": "Conservation Commission December 14th, 2026",
   "publishedAt": "2026-12-15T02:20:32.767Z",
@@ -311,12 +320,12 @@
  {
   "id": "6ab474b941c1560002542965",
   "title": "Selectmen September 23rd, 2026",
+  "category": "Selectmen",
   "publishedAt": "2026-09-24T00:54:16.200Z",
   "durationSeconds": 5728.667,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab474b941c1560002542965/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6ab474b941c1560002542965?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab474b941c1560002542965/Default/Thumbnails/out_003.png",
-  "category": "Selectmen"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab474b941c1560002542965/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6aabeef62c49fe00020bc00b",
