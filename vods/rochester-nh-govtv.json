@@ -1,10 +1,19 @@
 [
  {
+  "id": "telvue-1074161",
+  "title": "Public Safety Committee",
+  "publishedAt": "2026-12-16T23:55:12Z",
+  "durationSeconds": 3281,
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1074161/1797465983/master.m3u8",
+  "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1074161",
+  "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80YjM2YzY5Mi1kNzhlLTRlYWMtOWQxOC1hNGRkMzA0ODFkNzcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk3NDY1MzEyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=cdf032f4a154e49f"
+ },
+ {
   "id": "telvue-1073879",
-  "title": "City Council",
-  "publishedAt": "2026-12-16T02:02:13Z",
+  "title": "City Council - 12/15/26",
+  "publishedAt": "2026-12-15T12:00:00Z",
   "durationSeconds": 2376,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1073879/1797388571/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1073879/1797427780/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1073879",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82NzVjNDY1YS03YzZkLTRhMDEtOWY2Mi1kNzc1Y2E5MDYxMWYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk3Mzg2NTMzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=2029ecb477260014"
  },
@@ -121,7 +130,7 @@
   "title": "Public Safety Committee - 11/18/26",
   "publishedAt": "2026-11-18T12:00:00Z",
   "durationSeconds": 4940,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1069245/1795496729/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1069245/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1069245",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hM2M5ZDBiNS1kMDM3LTQ1OWYtYWE2NS1jMzk4M2NiNWQyY2EvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk1MDQ3ODEyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=887d9ec81d3fce66"
  },
@@ -202,7 +211,7 @@
   "title": "Public Safety Committee - 10/21/2026",
   "publishedAt": "2026-10-21T12:00:00Z",
   "durationSeconds": 4289,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1054306/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1054306/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1054306",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMmQxODM1YS01MzYyLTQxZTEtYmFkNS1jYmUxNzM5NjNiNWEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzkyNjI0Mzc3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0bf002043018bd35"
  },
@@ -319,7 +328,7 @@
   "title": "Public Safety Committee - 9/16/26",
   "publishedAt": "2026-09-16T12:00:00Z",
   "durationSeconds": 4559,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1046207/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1046207/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1046207",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8yODk1OGFlNy01NmNkLTQwOGQtOWU2Ny1mMDZkMDljYjMxMzkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg5NjAwNjk1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=39a460f074000644"
  },
@@ -490,7 +499,7 @@
   "title": "Public Safety Committee - 7/15/26",
   "publishedAt": "2026-07-15T12:00:00Z",
   "durationSeconds": 3603,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1035375/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1035375/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1035375",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iMWQ4Yzg3ZC1lOGU5LTQ2YWUtODEzNS05MDQ3MmI0YWJmNDAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg0MTU2NTIzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=837770d8636b5222"
  },
@@ -544,7 +553,7 @@
   "title": "Public Safety Committee - 6/17/26",
   "publishedAt": "2026-06-17T12:00:00Z",
   "durationSeconds": 3971,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1031086/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1031086/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1031086",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83NzFkYjk2NC04ZmU2LTRhY2EtYjJhNy01Zjc0NjdhNmU5YzgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzgxNzM3NzI1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=d4f7cdc73eefef16"
  },
@@ -652,7 +661,7 @@
   "title": "Public Safety Committee -5/20/26",
   "publishedAt": "2026-05-20T12:00:00Z",
   "durationSeconds": 2177,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1023899/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1023899/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1023899",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kMzZjZDJhMS1mMjk2LTQyNzQtYTRkYy0xN2NlMGNjZDMwYjUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc5MzE2NjAzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=9ab785e19b2f3f63"
  },
@@ -796,7 +805,7 @@
   "title": "Public Safety Committee - 4/15/26",
   "publishedAt": "2026-04-15T12:00:00Z",
   "durationSeconds": 2686,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1016154/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1016154/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1016154",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85NDgzNWY0ZS04YzY4LTQ1MDItOGU0YS1kYTM5ZGU1ZmYyMjgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc2MjkzMTQ4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1f966e4149062243"
  },
@@ -904,7 +913,7 @@
   "title": "Public Safety Committee - 3/18/26",
   "publishedAt": "2026-03-18T12:00:00Z",
   "durationSeconds": 1982,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1011122/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1011122/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1011122",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iZTFmNzJiYS02OGRjLTRjMjktOTAwYy03YWJiNTU1YzBjNTUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzczODczMjEwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=47660c718c46492a"
  },
@@ -1021,7 +1030,7 @@
   "title": "Public Safety Committee - 2/18/26",
   "publishedAt": "2026-02-18T12:00:00Z",
   "durationSeconds": 1401,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1005912/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1005912/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1005912",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81ODIzOTE5NS0zOGIyLTRiNTUtYThlNi0wNDk1NTFkYmE1OGMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzcxNDU2OTkwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=8a361ca53374641d"
  },
@@ -1237,7 +1246,7 @@
   "title": "Public Safety Committee - 12/17/25",
   "publishedAt": "2025-12-17T12:00:00Z",
   "durationSeconds": 2580,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/993370/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/993370/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/993370",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85YmI1ZmMxMy1hNzk1LTRjOWMtOWUzYy0zYWZjMTlhYTE2M2UvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY2MDE1MDQzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=41c4a69dadf1edaf"
  },
@@ -1462,7 +1471,7 @@
   "title": "Public Safety Committee - 10/15/25",
   "publishedAt": "2025-10-15T12:00:00Z",
   "durationSeconds": 3267,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/981054/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/981054/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/981054",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xM2E4NzY1OC0wZDQxLTQ0ODMtYWQ1My1mYmNhY2E2NjFjNDYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYwNTY4OTkzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=ebd821dc7e04c0d6"
  },
@@ -1552,7 +1561,7 @@
   "title": "Public Safety Committee - 9/17/25",
   "publishedAt": "2025-09-17T12:00:00Z",
   "durationSeconds": 2803,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/975684/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/975684/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/975684",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xYzE4MTliNS03OWU1LTQ2NzMtYmJmNi03MGNmNTdkMTg1YTAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU4MTQ5MjM2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=e10d4a6b5afd780d"
  },
@@ -1651,7 +1660,7 @@
   "title": "Public Safety Committee - 8/20/25",
   "publishedAt": "2025-08-20T12:00:00Z",
   "durationSeconds": 2642,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/970170/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/970170/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/970170",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9lNWQ2NDk1MC01ZmEyLTRiZGEtYjUwZS03ZjBmMTk5Y2JlYmUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU1NzI5ODE5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=60feeb141cb96593"
  },
@@ -1786,7 +1795,7 @@
   "title": "Public Safety Committee - 7/16/25",
   "publishedAt": "2025-07-16T12:00:00Z",
   "durationSeconds": 2144,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/964109/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/964109/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/964109",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85MzAxYWY0Yy0wNDFiLTQ2ODItOGYxZi1hYWJmM2ZlMTUxNWIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUyNzA1MzE0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=17b7774f92704327"
  },
@@ -1876,7 +1885,7 @@
   "title": "Public Safety Committee - 6/18/25",
   "publishedAt": "2025-06-18T12:00:00Z",
   "durationSeconds": 2008,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/958895/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/958895/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/958895",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wMjQwZjhlMy1kN2MwLTQxYzktYTlmYi01MTFmMDVhMmIxYjAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUwMjg1OTU0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=8535f782853266f1"
  },
@@ -1984,7 +1993,7 @@
   "title": "Public Safety Committee - 5/21/25",
   "publishedAt": "2025-05-21T12:00:00Z",
   "durationSeconds": 4787,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/953478/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/953478/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/953478",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mZWJkMjNhZS0wOGIxLTQ0NWUtOWY4Ni05MzQyNTgwZDhlZmMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ3ODY5NjE1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=67cc0c9eaac58093"
  },
@@ -2128,7 +2137,7 @@
   "title": "Public Safety Committee - 4/16/25",
   "publishedAt": "2025-04-16T12:00:00Z",
   "durationSeconds": 6533,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/946354/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/946354/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/946354",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83Nzg5YTA1MS00YzgzLTQ2MjgtYTE1Yi0yZDlhNzNjZTg1MDYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ0ODQ3Mzc4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c0a29230b13f308c"
  },
@@ -2227,7 +2236,7 @@
   "title": "Public Safety Committee - 3/19/25",
   "publishedAt": "2025-03-19T12:00:00Z",
   "durationSeconds": 2479,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940467/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940467/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/940467",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9lNThiZjM5ZS0xY2U2LTQ2YjItYTQwMS1iMjNiMDVmYjM1NjEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQyNDI0NDYwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=b138a3552d58b237"
  },
@@ -2335,7 +2344,7 @@
   "title": "Public Safety Committee - 2/19/25",
   "publishedAt": "2025-02-19T12:00:00Z",
   "durationSeconds": 5251,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/934363/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/934363/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/934363",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iMjVjNTA0NS01NmEwLTQxNjktYmVlZi1lZDRiMTI5MmE3OWYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQwMDEyNTI5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=aa2f9cdef8520c89"
  },
@@ -2506,7 +2515,7 @@
   "title": "Public Safety Committee - 12/18/24",
   "publishedAt": "2024-12-18T12:00:00Z",
   "durationSeconds": 3138,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/922254/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/922254/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/922254",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kNzQxYTk4Zi05NzdiLTRkNzctOWJjZS0yMGY1NjdiNjJjZGQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM0NTY3MTE1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=65a21fe4df7cac2e"
  },
@@ -2605,7 +2614,7 @@
   "title": "Public Safety Committee - 11/20/24",
   "publishedAt": "2024-11-20T12:00:00Z",
   "durationSeconds": 6563,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/916322/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/916322/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/916322",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80OTdmYmMyNS01ZmUwLTQ3MzktYTE1Ni02MDk3Y2FmZGEyZmIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzMyMTUxODMwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=2a6b1846ddcc03e0"
  },
@@ -2758,7 +2767,7 @@
   "title": "Public Safety Committee - 10/16/24",
   "publishedAt": "2024-10-16T12:00:00Z",
   "durationSeconds": 9893,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/907369/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/907369/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/907369",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82N2U0ZjE5Ny0xOWRjLTQ0ZTItYjg2OS0yZjcwY2FjOWQ4N2MvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI5MTI4MjM2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=135bde7607754f11"
  },
@@ -2848,7 +2857,7 @@
   "title": "Public Safety Committee - 9/18/24",
   "publishedAt": "2024-09-18T12:00:00Z",
   "durationSeconds": 8560,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/901155/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/901155/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/901155",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kYjhhZDgwYi1hZTJkLTRiY2ItOGU0Yi1mZWE1NGU4NDlkZDIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI2NzA2ODI2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=eaef8093fd731b12"
  },
@@ -2947,7 +2956,7 @@
   "title": "Public Safety Committee - 8/21/24",
   "publishedAt": "2024-08-21T12:00:00Z",
   "durationSeconds": 5452,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/894819/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/894819/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/894819",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8yOGZiYWE2My0wZmNkLTRkZWMtOWVmZS0wNzRkYzQzMDNkYTkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI0MzI3NTEwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=18497818c8df239c"
  },
@@ -3055,7 +3064,7 @@
   "title": "Public Safety Committee - 7/17/24",
   "publishedAt": "2024-07-17T12:00:00Z",
   "durationSeconds": 5383,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/888240/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/888240/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/888240",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jYThkZTRmYS00NmQwLTRhZDEtODAyOS0zYTI2ZmUyZDhmYzMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzIxMjYwMjYxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=dce851fd1b0b3a9f"
  },
@@ -3136,7 +3145,7 @@
   "title": "Public Safety Committee - 6/19/24",
   "publishedAt": "2024-06-19T12:00:00Z",
   "durationSeconds": 7243,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/882656/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/882656/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/882656",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mYTA0ZWQ1ZC05OWU3LTQyZjItYjYxNC04YWY4ZjFjMTUxZjEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE4ODQyMjc0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=004180d6b6541f04"
  },
@@ -3262,7 +3271,7 @@
   "title": "Public Safety Committee - 5/15/24",
   "publishedAt": "2024-05-15T12:00:00Z",
   "durationSeconds": 6312,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/874877/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/874877/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/874877",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83MTIwZDE1OC0yMmU3LTQ5NmYtYjAwNS1mMGExMzlhMTMyYmEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE1ODE3Njg0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=fa042f8b7f104b6e"
  },
@@ -3370,7 +3379,7 @@
   "title": "Public Safety Committee - 4/17/24",
   "publishedAt": "2024-04-17T12:00:00Z",
   "durationSeconds": 2274,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/869139/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/869139/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/869139",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81N2QzYmY2NC00YjcxLTQ1MjQtODBiZS02ZTZhZjI0ZjUzMmYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzEzMzkxOTM0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=29dbc20a6eb2c343"
  },
@@ -3469,7 +3478,7 @@
   "title": "Public Safety Committee - 3/20/24",
   "publishedAt": "2024-03-20T12:00:00Z",
   "durationSeconds": 5365,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/862964/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/862964/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/862964",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mY2U0MTJjMS00YTI3LTQ0MDUtOTI4Ny0xODExN2EyNTU0OWQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzEwOTc3OTkwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=702df707f7dd678e"
  },
@@ -3613,7 +3622,7 @@
   "title": "Public Safety Committee - 2/21/24",
   "publishedAt": "2024-02-21T12:00:00Z",
   "durationSeconds": 3989,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/856648/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/856648/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/856648",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82OGVhMDJhYS01NTUyLTQwZjAtYTczMC1jYmZhOGRlNTZjZDgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA4NjA3MjIwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=b6003373301790ed"
  },
@@ -3802,7 +3811,7 @@
   "title": "Public Safey Committee - 1/17/24",
   "publishedAt": "2024-01-17T12:00:00Z",
   "durationSeconds": 2875,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/848806/1795047808/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/848806/1797465310/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/848806",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kMjhhMTk0Ny0xMzdlLTRjMmMtYTJhMS04MGViOWFkOTQ0MGMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA1NTgyNzE2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=305e3eea700c858e"
  },

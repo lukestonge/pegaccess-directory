@@ -1,12 +1,22 @@
 [
  {
-  "id": "6b21d10aa5d4178178ee8c23",
-  "title": "School Board December 3rd, 2026",
-  "publishedAt": "2026-12-15T23:34:59.476Z",
-  "durationSeconds": 3879.12,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b21d10aa5d4178178ee8c23/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6b21d10aa5d4178178ee8c23?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b21d10aa5d4178178ee8c23/Default/Thumbnails/out_003.png"
+  "id": "6b2340394003b70002a9eb2c",
+  "title": "Budget December 16th, 2026",
+  "publishedAt": "2026-12-17T01:51:52.577Z",
+  "durationSeconds": 7457.088,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2340394003b70002a9eb2c/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6b2340394003b70002a9eb2c?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2340394003b70002a9eb2c/Default/Thumbnails/out_003.png",
+  "category": "Budget"
+ },
+ {
+  "id": "6b23179a793b2fe33640512c",
+  "title": "School Board December 15th, 2026",
+  "publishedAt": "2026-12-16T22:27:26.223Z",
+  "durationSeconds": 5720.88,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b23179a793b2fe33640512c/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6b23179a793b2fe33640512c?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b23179a793b2fe33640512c/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b20a4ba67c5300002edc387",
@@ -310,12 +320,12 @@
  {
   "id": "6ab53d3ee5ddd40002b8491e",
   "title": "Assessors September 24th 2026",
+  "category": "Assessors",
   "publishedAt": "2026-09-24T15:09:48.996Z",
   "durationSeconds": 1864.3,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab53d3ee5ddd40002b8491e/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6ab53d3ee5ddd40002b8491e?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab53d3ee5ddd40002b8491e/Default/Thumbnails/out_003.png",
-  "category": "Assessors"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ab53d3ee5ddd40002b8491e/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6ab474b941c1560002542965",
