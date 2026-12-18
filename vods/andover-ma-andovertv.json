@@ -1,5 +1,15 @@
 [
  {
+  "id": "6b2441138b7610b8c785d2d5",
+  "title": "There Is Something About Andover January 2027",
+  "publishedAt": "2026-12-17T19:34:05.306Z",
+  "durationSeconds": 2338.7,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2441138b7610b8c785d2d5/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/andover/video/6b2441138b7610b8c785d2d5?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2441138b7610b8c785d2d5/Default/Thumbnails/out_003.png",
+  "category": "Something About Andover"
+ },
+ {
   "id": "6b1eb4cec38c1d7b3ae63b29",
   "title": "Books! December 2026 Champa Bilwakesh",
   "publishedAt": "2026-12-13T14:42:22.378Z",
@@ -282,15 +292,6 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8e2c4e0ebdd6c1d0beed12/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/andover/video/6a8e2c4e0ebdd6c1d0beed12?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8e2c4e0ebdd6c1d0beed12/Default/Thumbnails/out_003.png"
- },
- {
-  "id": "6a8cee9b4e0f788d9103a8ca",
-  "title": "Select Board 08-24-2026",
-  "publishedAt": "2026-08-25T01:23:38.156Z",
-  "durationSeconds": 5599.16,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8cee9b4e0f788d9103a8ca/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/andover/video/6a8cee9b4e0f788d9103a8ca?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8cee9b4e0f788d9103a8ca/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a73cffd40e818587e8f2477",

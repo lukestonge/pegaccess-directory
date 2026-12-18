@@ -1,10 +1,28 @@
 [
  {
+  "id": "telvue-1074452",
+  "title": "Public Works & Buildings Committee",
+  "publishedAt": "2026-12-18T01:33:50Z",
+  "durationSeconds": 5528,
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1074452/1797559344/master.m3u8",
+  "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1074452",
+  "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81YzgwNTJiZS0zZjE2LTQyOGQtOTI3NC1lNDE5YmFlMzJhODIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk3NTU3NjMwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=e756b4550cff5e41"
+ },
+ {
+  "id": "telvue-1074419",
+  "title": "City Council Special Meeting - 12/17/26",
+  "publishedAt": "2026-12-17T12:00:00Z",
+  "durationSeconds": 1319,
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1074419/1797550130/master.m3u8",
+  "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1074419",
+  "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85ZmU4MWQ1ZS05N2JhLTRlNWUtYmMxMi0wOGNkMGVmZTY0ZTkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk3NTQ5Mzg1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=a8de62de4332ebc2"
+ },
+ {
   "id": "telvue-1074161",
-  "title": "Public Safety Committee",
-  "publishedAt": "2026-12-16T23:55:12Z",
+  "title": "Public Safety Committee - 12/16/26",
+  "publishedAt": "2026-12-16T12:00:00Z",
   "durationSeconds": 3281,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1074161/1797465983/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1074161/1797514235/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1074161",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80YjM2YzY5Mi1kNzhlLTRlYWMtOWQxOC1hNGRkMzA0ODFkNzcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk3NDY1MzEyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=cdf032f4a154e49f"
  },
@@ -13,7 +31,7 @@
   "title": "City Council - 12/15/26",
   "publishedAt": "2026-12-15T12:00:00Z",
   "durationSeconds": 2376,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1073879/1797427780/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1073879/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1073879",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82NzVjNDY1YS03YzZkLTRhMDEtOWY2Mi1kNzc1Y2E5MDYxMWYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk3Mzg2NTMzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=2029ecb477260014"
  },
@@ -85,7 +103,7 @@
   "title": "City Council - 12/01/26",
   "publishedAt": "2026-12-01T12:00:00Z",
   "durationSeconds": 6230,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1070968/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1070968/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1070968",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80N2YzNDRhMC0wYWE5LTQxNTQtOTA2Mi02ZmI3MDU5MjU1MDgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk2MTc3NjY2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1712dec38d14c475"
  },
@@ -121,7 +139,7 @@
   "title": "Public Works & Buildings Committee - 11/19/26",
   "publishedAt": "2026-11-19T12:00:00Z",
   "durationSeconds": 4447,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1069488/1795582848/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1069488/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1069488",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hNzViNTE4MS00ZmY5LTQ1MzYtYjZhYy1hYTQ0MzU4MTgzNTEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk1MTM3MzM5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=a4bd08d24c5bea67"
  },
@@ -139,7 +157,7 @@
   "title": "City Council - 11/17/26",
   "publishedAt": "2026-11-17T12:00:00Z",
   "durationSeconds": 4888,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1069014/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1069014/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1069014",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8yM2YxYjRiYS0wNTY3LTQ5NGUtOWM3OS1hYTFiNzkwNTQwMDUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk0OTY2MjU2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1a7b80ae1bd7e7b7"
  },
@@ -166,7 +184,7 @@
   "title": "City Council - 11/10/26",
   "publishedAt": "2026-11-10T12:00:00Z",
   "durationSeconds": 2803,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1068038/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1068038/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1068038",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81MWM0MGQ0NS1jOTEyLTQyMDYtOGM2OS05YjkxMzM5MmQ5ZTgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzk0MzYwNTQ5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1a23a1dac440e6a5"
  },
@@ -220,7 +238,7 @@
   "title": "City Council - 10/20/2026",
   "publishedAt": "2026-10-20T12:00:00Z",
   "durationSeconds": 7296,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1052863/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1052863/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1052863",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wNWU5YjBjZC01NGVmLTRmZTEtOTA5My02YzQwNjNmMDgxYzYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzkyNTQ0MzY5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=8d616c07cfeb77ff"
  },
@@ -283,7 +301,7 @@
   "title": "City Council - 10/06/26",
   "publishedAt": "2026-10-06T12:00:00Z",
   "durationSeconds": 1841,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1049864/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1049864/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1049864",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMWY2MTkwMS00NGE5LTRlMWUtOTYwNy01ZTBhZjdkM2QzYTAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzkxMzI1ODIyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0d435ce256c1d86e"
  },
@@ -319,7 +337,7 @@
   "title": "Public Works & Buildings Committee - 9/17/26",
   "publishedAt": "2026-09-17T12:00:00Z",
   "durationSeconds": 4436,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1046524/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1046524/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1046524",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82MTJkZGM2Yi1kMDFmLTQ4MTctODA4Yy1hN2RmNDhmMjNmMjcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg5Njg3MDQyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=24a6c9d9a21bc256"
  },
@@ -391,7 +409,7 @@
   "title": "City Council - 9/1/26",
   "publishedAt": "2026-09-01T12:00:00Z",
   "durationSeconds": 5135,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1043718/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1043718/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1043718",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iNTlhZWVlZS01N2VmLTQwOGYtODQxZS1lODAwOTZlYzk5ZDIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg4MzA5OTExLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=9f2a2ac3b40b4e3e"
  },
@@ -409,7 +427,7 @@
   "title": "City Council - 8/18/26",
   "publishedAt": "2026-08-18T12:00:00Z",
   "durationSeconds": 11040,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1041088/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1041088/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1041088",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85ZDM2ZDVlYy1mNDhkLTQxMjYtODUwMy00MjY2YTEzMjIxMTcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg3MTA2MzE3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=3482cea7b061ae29"
  },
@@ -463,7 +481,7 @@
   "title": "City Council - 8/4/26",
   "publishedAt": "2026-08-04T12:00:00Z",
   "durationSeconds": 3951,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1038763/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1038763/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1038763",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zN2RjMzc1Ny1lYjQ2LTQ0ZTMtYWY3Yi1mM2YyZjY5YjE3YWIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg1ODg1Njk1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=4f1aa9b2826fb8a9"
  },
@@ -481,7 +499,7 @@
   "title": "City Council - 7/21/26",
   "publishedAt": "2026-07-21T12:00:00Z",
   "durationSeconds": 5655,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1036383/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1036383/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1036383",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iZDVlMWE5MC01YjUzLTQyN2YtYTYxZC1lNTIwMjBjZjE0OGQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg0NzI1MDQ1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=6a9281f018518659"
  },
@@ -490,7 +508,7 @@
   "title": "Public Works & Buildings Committee - 7/16/26",
   "publishedAt": "2026-07-16T12:00:00Z",
   "durationSeconds": 3426,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1035574/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1035574/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1035574",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wMDAzMTU4NS01YTNkLTQwMzItYTI5OS0zNjQxNmVlNWJhOTUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzg0MjQyNzM5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1bc9ad4b75aee827"
  },
@@ -535,7 +553,7 @@
   "title": "City Council - 7/7/26",
   "publishedAt": "2026-07-07T12:00:00Z",
   "durationSeconds": 1630,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1033951/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1033951/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1033951",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wZDI1NzkxZC1hZGJhLTRiOTItYWE5Ni1mZDJjMjg3OGY2NzMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzgzNDY1NDE4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0d0a8fdb169c385e"
  },
@@ -562,7 +580,7 @@
   "title": "City Council - 6/16/26",
   "publishedAt": "2026-06-16T12:00:00Z",
   "durationSeconds": 7123,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1030875/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1030875/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1030875",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zMDAwZjM3My1mNzdjLTQ3NGYtYTA3Ny1iZjM0ODE3MDNjODEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzgxNjU0NTgxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=dc78fc769f79aff7"
  },
@@ -625,7 +643,7 @@
   "title": "City Council - 6/2/26",
   "publishedAt": "2026-06-02T12:00:00Z",
   "durationSeconds": 11320,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1026348/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1026348/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1026348",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jZGQzYTkxYy1hOTgxLTQ1NjUtODNlNy1hZjA2OTljYjg0MzUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzgwNDU0MDg0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0a21e7755c01f904"
  },
@@ -643,7 +661,7 @@
   "title": "City Council Budget Workshop - 5/26/26",
   "publishedAt": "2026-05-26T12:00:00Z",
   "durationSeconds": 8472,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1024850/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1024850/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1024850",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83MTkyYzA3OC03Y2JjLTQ1YjAtOTg5OC1mZGUzYjQxZDMxMjkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc5ODQyMjI2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=785a2eabaa3a1f42"
  },
@@ -652,7 +670,7 @@
   "title": "Public Works & Buildings Committee",
   "publishedAt": "2026-05-21T23:24:57Z",
   "durationSeconds": 4857,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1024190/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1024190/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1024190",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iODM0ZDU3ZS1iYzMzLTQ1YjAtYWExOS0zNzkwZmYwMjJjOGQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc5NDA1ODk3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f9f56b27cc4e5f76"
  },
@@ -670,7 +688,7 @@
   "title": "City Council - 5/19/26",
   "publishedAt": "2026-05-19T12:00:00Z",
   "durationSeconds": 10271,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1023652/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1023652/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1023652",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mZjRkM2NiMS1jZTlkLTQ2NGItYWQ1Yy01YWVhYjhmN2Q3NjYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc5MjQyNjA5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f9cec4703914415e"
  },
@@ -706,7 +724,7 @@
   "title": "City Council - 5/12/26",
   "publishedAt": "2026-05-12T12:00:00Z",
   "durationSeconds": 11895,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1022454/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1022454/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1022454",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82YTY2NzFjYy0zMjVhLTRlMjktYWFmZS04N2Y2YmNkZmY4NDYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc4NjM1NzAwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=04ada2679e82f64b"
  },
@@ -715,7 +733,7 @@
   "title": "FY27 Budget Retreat p2",
   "publishedAt": "2026-05-13T11:47:45Z",
   "durationSeconds": 10771,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1021794/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1021794/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1021794",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84NDg3ZmY1YS0wNmZkLTQyMDEtODNkNi1jMTVlNzk5Njk3MzcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc4NjcyODY1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c724c4531fa32c06"
  },
@@ -724,7 +742,7 @@
   "title": "FY27 Budget Retreat p1",
   "publishedAt": "2026-05-13T11:47:30Z",
   "durationSeconds": 11118,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1021788/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1021788/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1021788",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mMGYwOTdmOS04YmUzLTQzMzQtOGU4My0wN2QzMTkwMTZmMGYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc4NjcyODUwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=275c62a3c5415af5"
  },
@@ -751,7 +769,7 @@
   "title": "City Council - 5/5/26",
   "publishedAt": "2026-05-05T12:00:00Z",
   "durationSeconds": 10956,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1021218/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1021218/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1021218",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zMTVkNGRmZC1kY2RiLTQwODgtYTU2YS0zNTRlM2ExNTg0OWQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc4MDI5OTM3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=28c5ed80b77e54f4"
  },
@@ -769,7 +787,7 @@
   "title": "FY27 Proposed Budget Presentation",
   "publishedAt": "2026-04-29T18:29:25Z",
   "durationSeconds": 908,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1019271/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1019271/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1019271",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iZTc3ZjdkNi03MmZlLTRjMDktOWQ2MS05NWVkOWExMDg5MGIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc3NDg3MzY1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=d2b2ac52a37bb9b6"
  },
@@ -778,7 +796,7 @@
   "title": "City Council - 4/28/26",
   "publishedAt": "2026-04-28T12:00:00Z",
   "durationSeconds": 7674,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1019162/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1019162/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1019162",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83MDNhZDI5Zi01YTI3LTQxOWUtOTI5MC0yNjJlY2UzNTM5NzQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc3NDIxNjQ0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=b265f77bfe03bb40"
  },
@@ -787,7 +805,7 @@
   "title": "City Council - 4/21/26",
   "publishedAt": "2026-04-21T12:00:00Z",
   "durationSeconds": 12683,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1017253/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1017253/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1017253",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85NWQxYmRkMi01MzIxLTRkNWMtODBhYi03MjVmNGM1NDg1MWUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc2ODIyMjY3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=909093ced178e2a1"
  },
@@ -796,7 +814,7 @@
   "title": "Public Works & Buildings Committee",
   "publishedAt": "2026-04-16T23:22:50Z",
   "durationSeconds": 4604,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1016398/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1016398/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1016398",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jMTc4NDM0Mi1iYjc1LTQxNmEtYTU0Zi05OWE3Y2JkYjE3MWEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc2MzgxNzcwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=b861c4c4959d7e75"
  },
@@ -841,7 +859,7 @@
   "title": "City Council - 4/07/26",
   "publishedAt": "2026-04-07T12:00:00Z",
   "durationSeconds": 1887,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1014540/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1014540/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1014540",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zNmExYjlkOC0zNGNkLTQ5ZmYtYjVkMi0wYTBmZWViOTc5NjgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzc1NjA1NDkyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=e5542bc68d4a4c7b"
  },
@@ -904,7 +922,7 @@
   "title": "Public Works & Buildings Committee - 3/19/26",
   "publishedAt": "2026-03-19T12:00:00Z",
   "durationSeconds": 3629,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1011357/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1011357/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1011357",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80MDc1NGQ4ZS1iNzVjLTRmN2MtOGMyYy01NzdkNTUzYjM4NzgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzczOTYxMzUzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=cd8d3154eaf5cbf4"
  },
@@ -922,7 +940,7 @@
   "title": "City Council - 3/17/26",
   "publishedAt": "2026-03-17T12:00:00Z",
   "durationSeconds": 7697,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1010858/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1010858/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1010858",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82OWVjZTQyYy1iZjBmLTQyMzItYmM3OC0zYWU3NzJkYzcxOWEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzczNzkyODU1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=74558f502c2e70de"
  },
@@ -994,7 +1012,7 @@
   "title": "City Council - 3/3/26",
   "publishedAt": "2026-03-03T12:00:00Z",
   "durationSeconds": 1698,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1008362/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1008362/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1008362",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80ZDRlNDRlZS03YmE3LTQ3MjctODExYS04NTUwMDc3ODQ2MzkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzcyNTg0NzY2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=970d1131113e801a"
  },
@@ -1021,7 +1039,7 @@
   "title": "Public Works & Buildings Committee - 2/19/26",
   "publishedAt": "2026-02-19T12:00:00Z",
   "durationSeconds": 6134,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1006192/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1006192/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1006192",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8yZmNhZjE5Zi0zNjRiLTRiOTktYmZjNi0wYzA1YzBhNzBlMTkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzcxNTQ4NDM3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=10a7aaa0843963f1"
  },
@@ -1039,7 +1057,7 @@
   "title": "City Council - 2/17/26",
   "publishedAt": "2026-02-17T12:00:00Z",
   "durationSeconds": 6689,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1005680/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1005680/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1005680",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zMWJmYTBiNi1jMGM5LTRhODQtYjg3Mi02Zjg5OWYxYjc4N2UvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzcxMzc2MTc5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=ab92670db9b05cf5"
  },
@@ -1093,7 +1111,7 @@
   "title": "City Council - 2/3/26",
   "publishedAt": "2026-02-03T12:00:00Z",
   "durationSeconds": 2413,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1003135/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/1003135/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/1003135",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iMjNiNDI5ZS03ZjI3LTRlOWItODZiYy0xZTM1YWNhZjUyZmIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzcwMTYyMDgwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=3f0d142e11b1ce7c"
  },
@@ -1165,7 +1183,7 @@
   "title": "City Council - 1/20/26",
   "publishedAt": "2026-01-20T12:00:00Z",
   "durationSeconds": 7276,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/999719/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/999719/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/999719",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iMWNiZDRjNi1lNjhmLTRlMTgtYWM1Yi1mMzNhZDY3OGUxZjEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY4OTU3NjU3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0e76bd059c2a6873"
  },
@@ -1174,7 +1192,7 @@
   "title": "Public Works Committee - 1/15/26",
   "publishedAt": "2026-01-15T12:00:00Z",
   "durationSeconds": 4999,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/998707/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/998707/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/998707",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kN2Y3YjA4MS1lZjI4LTQ2ODUtYjY3Yi1kOGE4NGFhZWEyMzUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY4NTIzMjQ3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=5725d739cec22c8f"
  },
@@ -1183,7 +1201,7 @@
   "title": "City Council - 1/13/26",
   "publishedAt": "2026-01-13T12:00:00Z",
   "durationSeconds": 2806,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/997890/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/997890/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/997890",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9lYTEyOTQ3Ny0wYzQwLTRmMTEtYWY5Mi01MDU2ZTQ2YTY4Y2MvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY4MzQ4MDY1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=790a4f937912b650"
  },
@@ -1210,7 +1228,7 @@
   "title": "Inauguration 2026",
   "publishedAt": "2026-01-08T12:41:09Z",
   "durationSeconds": 2278,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/996920/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/996920/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/996920",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84NjVhM2U4OC1iMGE3LTRiMDMtYmMyMy1iOTcxZjYwZTM5OWYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY3ODc2MDY5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=3f7aad3af9064bda"
  },
@@ -1228,7 +1246,7 @@
   "title": "City of Rochester Inauguration - 1/06/26",
   "publishedAt": "2026-01-06T12:00:00Z",
   "durationSeconds": 2618,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/996471/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/996471/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/996471",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85YThlMWQ0Ni05ZTM3LTQwMmEtYmZhYi02ZmE1OWM2ZTJjYjgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY3NzQzMDc1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0dbdbd7d9596a4e1"
  },
@@ -1255,7 +1273,7 @@
   "title": "City Council - 12/16/25",
   "publishedAt": "2025-12-16T12:00:00Z",
   "durationSeconds": 14146,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/993103/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/993103/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/993103",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84NmFiZGEzNC1kNzg5LTQ0NTAtYmQ5Mi1lMzQxMThjYmI0NDkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY1OTQwODEzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f050bb23a2c5a378"
  },
@@ -1300,7 +1318,7 @@
   "title": "City Council - 12/02/25",
   "publishedAt": "2025-12-02T12:00:00Z",
   "durationSeconds": 6322,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/990458/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/990458/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/990458",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84NmY0YzI5My1lMTI1LTQ2NjctODAyOS04MjllMjIyNWIyYWUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzY0NzIzMDMzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f99b156835ac2147"
  },
@@ -1318,7 +1336,7 @@
   "title": "Public Works Committee - 11/20/25",
   "publishedAt": "2025-11-20T12:00:00Z",
   "durationSeconds": 3130,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/988709/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/988709/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/988709",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wYmY5MDAzOS1jZjJkLTQxMTYtOGQyMi0yODY3ZjYzNmQzNDUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYzNjgyODczLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=bb79968e3c7e325f"
  },
@@ -1327,7 +1345,7 @@
   "title": "City Council - 11/18/25",
   "publishedAt": "2025-11-18T12:00:00Z",
   "durationSeconds": 4779,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/988197/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/988197/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/988197",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85NWMzZGRhNy04NDYyLTQ3OTItOGM4Mi05ZjZiM2JhM2QxYTUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYzNTExNzUzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=e8a64ba91dfc5393"
  },
@@ -1372,7 +1390,7 @@
   "title": "City Council - 11/05/25",
   "publishedAt": "2025-11-05T12:00:00Z",
   "durationSeconds": 1732,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/985480/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/985480/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/985480",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mZGE5ZTk3NC1iMTI0LTQ1ZTktYmQzOS02MTczNDMzYTZhYTYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYyMzg5MjMyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f0d64aa7a4ad9eee"
  },
@@ -1426,7 +1444,7 @@
   "title": "Mayor & City Council Candidates Forum - 10/22/25",
   "publishedAt": "2025-10-22T12:00:00Z",
   "durationSeconds": 9649,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/982571/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/982571/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/982571",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83MWNhZWU3Ny05ZjE0LTQ0MjktODI4MC01N2U1ODAzNTVlMmYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYxMTgyNTc1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=8985802f95655469"
  },
@@ -1435,7 +1453,7 @@
   "title": "City Council - 10/21/25",
   "publishedAt": "2025-10-21T12:00:00Z",
   "durationSeconds": 5109,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/982316/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/982316/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/982316",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9lZjA1ODM2ZC0wYmY4LTRjMTQtYWEyZS1kM2Y1OWEwMDlmNDUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYxMDg5MjgyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f49b2fd7600d7b37"
  },
@@ -1462,7 +1480,7 @@
   "title": "Public Works & Buildings Comm. - 10/16/25",
   "publishedAt": "2025-10-16T12:00:00Z",
   "durationSeconds": 6930,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/981369/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/981369/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/981369",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMmJhYTZhYS04MDY5LTQzOGQtODBlNC01ZGNiNzAwMjJlZjYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYwNjU5ODMzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=161bd0a6efcb8901"
  },
@@ -1489,7 +1507,7 @@
   "title": "2025 State of the City - 10/3/25",
   "publishedAt": "2025-10-03T12:00:00Z",
   "durationSeconds": 2530,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/980072/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/980072/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/980072",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mMzU1YzQ2NC1mODJlLTQ2NmMtOGYzNi1lOGIzNGUyM2YwMDkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzYwMDk5NjMyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f8234b8d3239c33d"
  },
@@ -1516,7 +1534,7 @@
   "title": "City Council - 10/07/25",
   "publishedAt": "2025-10-07T12:00:00Z",
   "durationSeconds": 1570,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/979570/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/979570/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/979570",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wNmY5YTcyMS03NWEwLTQ4NGYtYmZiZC04MDlkMzE5MTc2MmMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU5ODc1OTIzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c5848f9463220e40"
  },
@@ -1552,7 +1570,7 @@
   "title": "Public Works Committee - 9/18/25",
   "publishedAt": "2025-09-18T12:00:00Z",
   "durationSeconds": 3435,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/975932/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/975932/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/975932",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jZGQxOTM2Zi0xZmI1LTQ0MjktOWEzMS0wN2U5ZGI3MzcyMTEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU4MjM2MjM2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=843f116d4393230e"
  },
@@ -1570,7 +1588,7 @@
   "title": "City Council - 9/16/25",
   "publishedAt": "2025-09-16T12:00:00Z",
   "durationSeconds": 2379,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/975429/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/975429/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/975429",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zM2Y3YzY1My1lNzk2LTRlNWEtODA1ZC0xNGJlNzFiYzA2ZDEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU4MDYzNjk0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=44a8e64de6edf338"
  },
@@ -1633,7 +1651,7 @@
   "title": "City Council - 9/02/25",
   "publishedAt": "2025-09-02T12:00:00Z",
   "durationSeconds": 3699,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/972434/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/972434/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/972434",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84ZWQ0OWM1Zi05NWFhLTQyZWEtODYxYi03NDNmZTQwYjJmZTEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU2ODU5MjIzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c1335d2858f7e626"
  },
@@ -1669,7 +1687,7 @@
   "title": "City Council - 8/19/25",
   "publishedAt": "2025-08-19T12:00:00Z",
   "durationSeconds": 5549,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/969956/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/969956/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/969956",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMDNiMGJiMi05MThiLTRkMDUtYWJhMC1kNDNkMjUxOTgwZDQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU1NjQ5MjA0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=3882c419fdb22cb9"
  },
@@ -1759,7 +1777,7 @@
   "title": "City Council - 8/05/25",
   "publishedAt": "2025-08-05T12:00:00Z",
   "durationSeconds": 1691,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/967583/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/967583/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/967583",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81MGIzNGY5OS1lNTFjLTRjYjYtOTZlMy0zMDVjYjY5NGYwMmYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzU0NDM0ODIwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=a1d08f891acec5fe"
  },
@@ -1786,7 +1804,7 @@
   "title": "Public Works Committee - 7/17/25",
   "publishedAt": "2025-07-17T12:00:00Z",
   "durationSeconds": 4542,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/964386/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/964386/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/964386",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zODEwNDRkYy0zMmE1LTRjNmMtOGZlYy1hODVmZmFlZGJjZGEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUyNzk1MDY5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1c8244dea01670a3"
  },
@@ -1804,7 +1822,7 @@
   "title": "City Council - 7/15/25",
   "publishedAt": "2025-07-15T12:00:00Z",
   "durationSeconds": 1915,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/963841/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/963841/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/963841",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83YmRhZTNlZC0yYWVlLTQyNGQtYWRlMi0zM2VmMzI3MzA3MDgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUyNjE4NjczLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=fd656be703169302"
  },
@@ -1858,7 +1876,7 @@
   "title": "City Council 7/01/25",
   "publishedAt": "2025-07-01T12:00:00Z",
   "durationSeconds": 3563,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/961572/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/961572/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/961572",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iMjM1OGZmNy0zNzQ4LTRjMzMtYWFhZi0yOTg4MDI4YjQxNGQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUxNDE0NzA3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=5afede7e4763ecf2"
  },
@@ -1876,7 +1894,7 @@
   "title": "Public Works & Buildings Comm. - 6/19/25",
   "publishedAt": "2025-06-19T12:00:00Z",
   "durationSeconds": 6084,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/959348/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/959348/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/959348",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82MmIwOTA1MC1hMmYzLTRmMzMtOWM5MS05NGJjNGEyZDU5ZTkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUwMzc3NzAzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=e61ba1d6e7943a1c"
  },
@@ -1894,7 +1912,7 @@
   "title": "City Council - 6/17/25",
   "publishedAt": "2025-06-17T12:00:00Z",
   "durationSeconds": 4657,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/958675/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/958675/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/958675",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85M2Y1NTk2Yy1kZWJmLTQ3NjEtODJhZC04NDM0Yzk1YmJlYzMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzUwMjA1MTczLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=bc231d1e184f9aca"
  },
@@ -1966,7 +1984,7 @@
   "title": "City Council - 6/03/25",
   "publishedAt": "2025-06-03T12:00:00Z",
   "durationSeconds": 1884,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/955888/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/955888/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/955888",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82MzA3OTNlZC1lZWRlLTQzNzItOWNkOS0yOTBiODQ5N2JiZDgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ4OTg5ODMzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1ee7dc687211e273"
  },
@@ -2002,7 +2020,7 @@
   "title": "City Council - 5/20/25",
   "publishedAt": "2025-05-20T12:00:00Z",
   "durationSeconds": 8004,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/953234/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/953234/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/953234",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMDU0MzhiMy0yYmYzLTRkM2MtODQxZC0wZDVjNmRjMWIyZWUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ3Nzg2NTAxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1f4a20ecb585aad7"
  },
@@ -2011,7 +2029,7 @@
   "title": "Public Works & Buildings Committee - 5/15/25",
   "publishedAt": "2025-05-15T12:00:00Z",
   "durationSeconds": 7055,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/952198/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/952198/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/952198",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83M2I1YTI0Zi1mMWYyLTQ2YWYtODY3Zi1lNmViNGYzNTU1MjEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ3MzUzNTI1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=621a046a86673558"
  },
@@ -2029,7 +2047,7 @@
   "title": "City Council - 5/13/25",
   "publishedAt": "2025-05-13T12:00:00Z",
   "durationSeconds": 7224,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/951681/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/951681/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/951681",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mNWYzOTk5NS1iMGI5LTQ0NzgtOTE1OS00NTdiODQ2OTIwNzAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ3MTgwODg2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=98519917dc4a445a"
  },
@@ -2047,7 +2065,7 @@
   "title": "City Council Budget Retreat p 2 - 5/9/25",
   "publishedAt": "2025-05-09T12:00:00Z",
   "durationSeconds": 4178,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/950947/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/950947/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/950947",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jNTg5NTI4My1kNTYwLTRmYmQtYTY1NS1kYzBjNDEwOGEwOWMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ2ODE0MzQ3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=657a20a7cce53e46"
  },
@@ -2056,7 +2074,7 @@
   "title": "FY26 Budget Retreat p1 - 5/09/25",
   "publishedAt": "2025-05-09T12:00:00Z",
   "durationSeconds": 10839,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/950932/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/950932/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/950932",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jNDQ2ODQxNy1kZTdkLTRjZWYtODc5MS05OGFjOGQwNTI4OGYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ2ODEwODk3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=b4e5d8d3eb08412d"
  },
@@ -2083,7 +2101,7 @@
   "title": "City Council - 5/06/25",
   "publishedAt": "2025-05-06T12:00:00Z",
   "durationSeconds": 6466,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/950347/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/950347/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/950347",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83NDA5OWVjYi00Zjc3LTQyODctYTlkNS0wZmNhODk3ZGJhOTgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ2NTc1MzI1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=052276206cb4ca47"
  },
@@ -2146,7 +2164,7 @@
   "title": "City Council - 4/15/25",
   "publishedAt": "2025-04-15T12:00:00Z",
   "durationSeconds": 14025,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/946129/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/946129/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/946129",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hNjc3ZjdkNy0yYmNiLTQyZTYtYjVjZS0zOWNlMjIwMzQzZTYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQ0NzczMjIxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=4ad6ae5c2c0a7ebf"
  },
@@ -2209,7 +2227,7 @@
   "title": "City Council - 4/01/25",
   "publishedAt": "2025-04-01T12:00:00Z",
   "durationSeconds": 5921,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/943474/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/943474/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/943474",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84OTM0Yzg1OC1mZTJhLTRiYzItYmY4MC03MzcyMDUyMjRkOGYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQzNTUwNzYzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=30a24cc4636fe563"
  },
@@ -2218,7 +2236,7 @@
   "title": "Rt11 Public Meeting - 3/20/25",
   "publishedAt": "2025-03-20T12:00:00Z",
   "durationSeconds": 2825,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940699/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940699/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/940699",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8yNjJlNjY1Ni1hM2EzLTRhM2MtOTNlMS0xZDY3MGIyMmJiZGEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQyNTE0Nzc5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=6bc88fbb2d08722e"
  },
@@ -2227,7 +2245,7 @@
   "title": "Public Works Committee - 3/20/25",
   "publishedAt": "2025-03-20T12:00:00Z",
   "durationSeconds": 2107,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940686/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940686/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/940686",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9lMDM2YTQwZS00YTRkLTRmMGMtYTkyYy0zZmQwNDczMzhhODYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQyNTEwMzUzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=80830d450543135d"
  },
@@ -2245,7 +2263,7 @@
   "title": "City Council - 3/18/25",
   "publishedAt": "2025-03-18T12:00:00Z",
   "durationSeconds": 3235,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940212/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/940212/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/940212",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zY2NiOTA5Yi0zZTE3LTRmYWItOGE2YS1lYjgyMmMzOTNkNWIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQyMzQ1NTA5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=66dc6cfe658784ba"
  },
@@ -2308,7 +2326,7 @@
   "title": "City Council - 3/04/25",
   "publishedAt": "2025-03-04T12:00:00Z",
   "durationSeconds": 1316,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/937159/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/937159/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/937159",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85YjkzZGJlOS01N2ExLTRkMDMtYTk4ZS0wZGE3NDZkZjU4MjkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQxMTMyODk1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f118baf10ac450d5"
  },
@@ -2326,7 +2344,7 @@
   "title": "Public Works Committee - 2/24/25",
   "publishedAt": "2025-02-24T12:00:00Z",
   "durationSeconds": 1324,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/935215/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/935215/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/935215",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS82ZGNhMjRjYS1iNDM0LTRlMTItYjUwNy05ZTFjMWZkOTFiNGIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQwNDQxODQ5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=ab83659234d30fec"
  },
@@ -2335,7 +2353,7 @@
   "title": "Wastewater Upgrade Advisory Committee - 2/20/25",
   "publishedAt": "2025-02-20T12:00:00Z",
   "durationSeconds": 2712,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/934666/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/934666/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/934666",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84ZTRmODQzOS0zY2E4LTQ3NTYtYTU4MS1jNjQwODAzZThmYTEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzQwMTQxNzM4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=81aff079f38ba240"
  },
@@ -2353,7 +2371,7 @@
   "title": "City Council - 2/18/25",
   "publishedAt": "2025-02-18T12:00:00Z",
   "durationSeconds": 1766,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/934073/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/934073/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/934073",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jN2JhZGI4ZC04YjBhLTQ5ODgtYjM0OS0wNTFhYmMyNThkMjgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM5OTIxNTQ5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c7d670d12e375d0d"
  },
@@ -2407,7 +2425,7 @@
   "title": "City Council - 2/4/25",
   "publishedAt": "2025-02-04T12:00:00Z",
   "durationSeconds": 1318,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/931421/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/931421/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/931421",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kNmU2MzdjNi0xYjJjLTRjYzYtOTc2My1hZjlhNGFlZmQ4YzMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM4NzEzOTE4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=a7f059a1e60bf6bb"
  },
@@ -2425,7 +2443,7 @@
   "title": "City Council - 01/21/25",
   "publishedAt": "2025-01-21T12:00:00Z",
   "durationSeconds": 9428,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/928504/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/928504/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/928504",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80MjYxMmUyNC00MWMwLTQ2ZjgtOGViMi01OWFmZWZiNzBmMGYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM3NTEyMTMyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=d4c2de7f45c14794"
  },
@@ -2434,7 +2452,7 @@
   "title": "Public Works Committee - 1/16/25",
   "publishedAt": "2025-01-16T12:00:00Z",
   "durationSeconds": 1489,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/927646/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/927646/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/927646",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zMWZiZjY5Yy0yYzAwLTQ2NTQtOWViOS02NWQzMGRkN2I2YTAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM3MDcwMTE5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=997852c9e3b27c4b"
  },
@@ -2470,7 +2488,7 @@
   "title": "City Council - 1/7/25",
   "publishedAt": "2025-01-07T12:00:00Z",
   "durationSeconds": 5027,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/925460/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/925460/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/925460",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hOTA5NTA0OC0xMzNmLTRmNmEtOWYzNC01OWRhZWZkNjJjY2QvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM2MzAwNDM1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=3fa394bc80de966f"
  },
@@ -2488,7 +2506,7 @@
   "title": "Public Works Committee - 12/19/24",
   "publishedAt": "2024-12-19T12:00:00Z",
   "durationSeconds": 2664,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/922642/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/922642/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/922642",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zNzRiNWE5ZS1iYzQzLTQ0NjAtOTQxYS0xMGI3NGI2YWU0NzgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM0NjU1ODEzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=4147228a6484d76c"
  },
@@ -2497,7 +2515,7 @@
   "title": "Wastewater Advisory Committee - 12/19/24",
   "publishedAt": "2024-12-19T12:00:00Z",
   "durationSeconds": 6647,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/922635/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/922635/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/922635",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84NzQ2MmU5MC0wNmZkLTQ2M2YtYTY1Yi1lYzNhZDA2Y2VhMzQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM0NjUzODEyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=d7abc380e3b201a0"
  },
@@ -2533,7 +2551,7 @@
   "title": "City Council - 12/17/24",
   "publishedAt": "2024-12-17T12:00:00Z",
   "durationSeconds": 10837,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/921925/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/921925/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/921925",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zMWRkMzEzNy0yMWMyLTQ4MWEtOTU2MC05ZGU2NmUwODNlOTQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzM0NDg5Mzk1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0b400569e647ab6a"
  },
@@ -2587,7 +2605,7 @@
   "title": "City Council - 12/03/24",
   "publishedAt": "2024-12-03T12:00:00Z",
   "durationSeconds": 2372,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/918676/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/918676/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/918676",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83NDJlYWExYS0wZDhmLTQxYWMtODc1Zi1mZGQ2MWJkNDUzMjcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzMzMjY5MzcyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=4aa8b556010c6b9d"
  },
@@ -2605,7 +2623,7 @@
   "title": "Wastewater Upgrade Advisory Committee - 11/21/24",
   "publishedAt": "2024-11-21T12:00:00Z",
   "durationSeconds": 5765,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/916606/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/916606/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/916606",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8yMGEyMmYwNy1iODRmLTRmZWUtYTAxMS04ZGY4N2IyYzJjMjQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzMyMjMzODIxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=e357d6634ba3cf1e"
  },
@@ -2623,7 +2641,7 @@
   "title": "City Council - 11/19/24",
   "publishedAt": "2024-11-19T12:00:00Z",
   "durationSeconds": 4217,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/916049/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/916049/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/916049",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84NWRiZTU1NS1kYTBhLTQwYTEtOTMwOC0yZmNlNTIxNDdiYWEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzMyMDYyMDAxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=90a6e81433b334e1"
  },
@@ -2677,7 +2695,7 @@
   "title": "Finance Committee & City Council - 11/12/24",
   "publishedAt": "2024-11-12T12:00:00Z",
   "durationSeconds": 2971,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/914393/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/914393/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/914393",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iNmUyOWVjMy00YzYyLTQzNWUtOTNmMC04NmY5YzJhMWFiN2IvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzMxNDUzODI4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=a4a69d20eaea103b"
  },
@@ -2722,7 +2740,7 @@
   "title": "City Council - 10/29/24",
   "publishedAt": "2024-10-29T12:00:00Z",
   "durationSeconds": 2474,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/910546/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/910546/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/910546",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMmUxNDBiMS04NTQ5LTQ5NmUtOTY5Ni0xNjlhN2IyMDRlMTQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzMwMjQxNzcwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c5ac77eee15e9e83"
  },
@@ -2731,7 +2749,7 @@
   "title": "Candidate Forum - State Rep. & State Senate - 10/22/24",
   "publishedAt": "2024-10-22T12:00:00Z",
   "durationSeconds": 9561,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/908643/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/908643/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/908643",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80ZWVlMWY2Yi1mOTQ4LTQ3MWMtODA0Zi1mNTlmOTE3MmFjNDAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI5NjQ1NTE3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f605f4097281a98a"
  },
@@ -2758,7 +2776,7 @@
   "title": "Public Works Committee - 10/17/24",
   "publishedAt": "2024-10-17T12:00:00Z",
   "durationSeconds": 2492,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/907600/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/907600/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/907600",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hNDk3ZTkyMy1hOTBjLTRhMGMtYjE2OC1kZmUxYjQ4OTBlNGEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI5MjA1MDExLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f62e542ab1f624e6"
  },
@@ -2776,7 +2794,7 @@
   "title": "City Council - 10/15/24",
   "publishedAt": "2024-10-15T12:00:00Z",
   "durationSeconds": 5131,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/907045/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/907045/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/907045",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85NzdkMDU3NS0zOGJiLTRjOTItOTMyMC0zZDAxM2FiNWQ2MzEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI5MDM1NDE1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=c2b519e849df98e9"
  },
@@ -2839,7 +2857,7 @@
   "title": "City Council - 10/01/24",
   "publishedAt": "2024-10-01T12:00:00Z",
   "durationSeconds": 5023,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/903819/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/903819/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/903819",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hN2RjNThhZS1iMTA2LTRjNGYtODdjYi02YzFkZDRmMjZjODcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI3ODI1NTcwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=09150d556f806499"
  },
@@ -2866,7 +2884,7 @@
   "title": "Finance Committee & City Council - 9/17/24",
   "publishedAt": "2024-09-17T12:00:00Z",
   "durationSeconds": 4538,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/900825/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/900825/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/900825",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iNjUzZDc1OS00NjhmLTQ0ZTgtODQwMi0wMzE2NjgyNGZiNmYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI2NjEzODA2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=719e803f64704dc2"
  },
@@ -2929,7 +2947,7 @@
   "title": "City Council - 9/3/24",
   "publishedAt": "2024-09-03T12:00:00Z",
   "durationSeconds": 3285,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/897880/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/897880/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/897880",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hNjAxMTYxZS1jOGFmLTQ2M2UtOTczMC1kZGFjMjg3NTc5ODUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI1NDUxOTQ1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=2cd0247461e6fe77"
  },
@@ -2965,7 +2983,7 @@
   "title": "City Council - 8/20/24",
   "publishedAt": "2024-08-20T12:00:00Z",
   "durationSeconds": 5595,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/894582/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/894582/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/894582",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS84ZDYwZDllZi01NzRmLTRiNzEtYTE5Ni05YzQ2ZGUzYjZmNjYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzI0MTk3NDM3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=76212a93dee49de9"
  },
@@ -2974,7 +2992,7 @@
   "title": "Public Works & Buildings Committee - 8/15/24",
   "publishedAt": "2024-08-15T12:00:00Z",
   "durationSeconds": 1578,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/893830/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/893830/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/893830",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81MjM5OTZiYi01ZDcyLTQyMzQtYmIwMy1jNTQ1ZWNlOThjNjEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzIzNzYwNzU2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=469ac6ffdaa2b479"
  },
@@ -3019,7 +3037,7 @@
   "title": "City Council - 8/06/24",
   "publishedAt": "2024-08-06T12:00:00Z",
   "durationSeconds": 1670,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/892098/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/892098/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/892098",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hZjIxMjI4OC0wNzYzLTQ5YzUtODg4MC0yMmVlOGI3MDZiMzkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzIyOTg1MDYyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=bc1aa2872822e843"
  },
@@ -3055,7 +3073,7 @@
   "title": "Public Works & Buildings Committee - 7/18/24",
   "publishedAt": "2024-07-18T12:00:00Z",
   "durationSeconds": 6426,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/888485/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/888485/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/888485",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83MzM2MzAyMS1iNTRhLTQ3ODctOTgyNS1jYjlkOGJiMWI1ZWQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzIxMzQ3Njg1LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=0900901eebc1a6de"
  },
@@ -3073,7 +3091,7 @@
   "title": "City Council - 7/16/24",
   "publishedAt": "2024-07-16T12:00:00Z",
   "durationSeconds": 7954,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/888017/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/888017/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/888017",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zMzFhNzUzZS1lNjhhLTQ3NzgtODc5ZC05YjdlMzU3ZTBiYzcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzIxMTc2MzI2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=72069148c122bdb7"
  },
@@ -3118,7 +3136,7 @@
   "title": "City Council - 7/02/24",
   "publishedAt": "2024-07-02T12:00:00Z",
   "durationSeconds": 1696,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/885252/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/885252/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/885252",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kNGM4ODMxZS1jNDY3LTQ2MTAtODk4NC1iYTk3MDhkYzlhY2YvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE5OTU5MjQxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=558afc2a52d99c2b"
  },
@@ -3136,7 +3154,7 @@
   "title": "Tebbets / PW Committee - 6/20/24",
   "publishedAt": "2024-06-20T12:00:00Z",
   "durationSeconds": 9090,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/882864/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/882864/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/882864",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mODk0YmQ4Ny03YjI5LTQyYTQtYjk5OS02ZTQ0ZDVjYjJjYTkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE4OTMwNjEwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=3488fdf3015c9fc2"
  },
@@ -3154,7 +3172,7 @@
   "title": "City Council - 6/18/24",
   "publishedAt": "2024-06-18T12:00:00Z",
   "durationSeconds": 8071,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/882411/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/882411/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/882411",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zZjRmODBjZi02OGI5LTQ5YmEtYTk4NS0wODYyYzM4MmU1MTAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE4NzU2NTg4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=652c52ae70ad7763"
  },
@@ -3217,7 +3235,7 @@
   "title": "City Council - 6/4/24",
   "publishedAt": "2024-06-04T12:00:00Z",
   "durationSeconds": 12507,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/879256/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/879256/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/879256",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9lMTBjZmYyMC0zY2YzLTRiZmEtYjZhOC1iNmM4ZTAxMGE5YzMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE3NTUxODc2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=d8cb5a7ef9e7d9fa"
  },
@@ -3235,7 +3253,7 @@
   "title": "Portland St & Public Works Comm. - 5/23/24",
   "publishedAt": "2024-05-23T12:00:00Z",
   "durationSeconds": 5973,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/876833/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/876833/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/876833",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9mY2M1Njg0ZC01ZDVmLTQyNTAtOTM5ZS1hYmU4NGU5NWNjNjkvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE2NTA4MjU5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=b20a7bd8479e2247"
  },
@@ -3244,7 +3262,7 @@
   "title": "City Council - 5/21/24",
   "publishedAt": "2024-05-21T12:00:00Z",
   "durationSeconds": 11406,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/876231/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/876231/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/876231",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81ZTRmZGVlNi1iZGM4LTQ1MjgtOGE5NC1jYThkNDkwMTg1OTgvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE2MzQxNDYyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=d6c05206fecbd884"
  },
@@ -3280,7 +3298,7 @@
   "title": "City Council - 5/14/24",
   "publishedAt": "2024-05-14T12:00:00Z",
   "durationSeconds": 1710,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/874559/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/874559/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/874559",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8xMDg3YmQ0Mi00M2Y1LTQyY2MtYTAyNS1iZmE4YWYyYTNiYWMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE1NzI1NjQzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=bf8b6c28b20f1ba5"
  },
@@ -3298,7 +3316,7 @@
   "title": "City Council Budget Retreat part 2 - 5/10/24",
   "publishedAt": "2024-05-10T12:00:00Z",
   "durationSeconds": 4646,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/873890/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/873890/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/873890",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9kMThmY2M1ZC0wZTUyLTQ0MzgtOTUwYy1iNzk5NDViN2U2MDcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE1MzY5NDM5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=12820007e57e85f4"
  },
@@ -3307,7 +3325,7 @@
   "title": "City Council Budget Retreat p.1 - 5/10/24",
   "publishedAt": "2024-05-10T12:00:00Z",
   "durationSeconds": 10043,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/873797/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/873797/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/873797",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80M2EwM2NiZi0yZDBhLTQwYWYtOTQ4YS05M2E3NmU3OWMwYjAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE1MzU4OTEyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=5b69a1f7873279a1"
  },
@@ -3334,7 +3352,7 @@
   "title": "City Council - 5/07/24",
   "publishedAt": "2024-05-07T12:00:00Z",
   "durationSeconds": 4799,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/872987/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/872987/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/872987",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hNWM1M2ZjMi0xNWI2LTQ2NmUtODlkZi0xZTAyZjQ5NjhlNmEvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE1MTI0NjU3LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=61232d782a87f72b"
  },
@@ -3352,7 +3370,7 @@
   "title": "FY25 Proposed Budget Presentation",
   "publishedAt": "2024-05-03T14:40:11Z",
   "durationSeconds": 1140,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/872201/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/872201/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/872201",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9hYzY2N2JjMy05MGRiLTQ2MzItYmQ5NS01MTM4ODIzODZhZDYvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzE0NzQ3MjExLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=7ca34d5d206356ec"
  },
@@ -3370,7 +3388,7 @@
   "title": "Public Works & Buildings Committee - 4/18/24",
   "publishedAt": "2024-04-18T12:00:00Z",
   "durationSeconds": 5025,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/869432/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/869432/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/869432",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83YWZmYWMyZC03YTZkLTRiNzAtYjQ2Yi04YzliZTVhOTAyNGQvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzEzNDgyOTUwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=8d529fa12d091127"
  },
@@ -3388,7 +3406,7 @@
   "title": "City Council - 4/16/24",
   "publishedAt": "2024-04-16T12:00:00Z",
   "durationSeconds": 5623,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/868867/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/868867/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/868867",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9iMTQzYzI5Yy03NTUzLTRhYTAtODE3Zi05NWNiMTU2NmRhMWMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzEzMzExMDMyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f5d2678ad45d8985"
  },
@@ -3433,7 +3451,7 @@
   "title": "City Council - 4/02/24",
   "publishedAt": "2024-04-02T12:00:00Z",
   "durationSeconds": 2140,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/865621/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/865621/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/865621",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wMmMzZjJlNC03OThiLTQ4YzItOTFmNC0xNTBjYjI0MTE1ZmIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzEyMzQ3NTg4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=7c748ae3af079a5e"
  },
@@ -3469,7 +3487,7 @@
   "title": "Public Works Committee - 3/21/24",
   "publishedAt": "2024-03-21T12:00:00Z",
   "durationSeconds": 5857,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/863272/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/863272/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/863272",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8wYzBhZTk4Yi05NjgyLTRmMGQtYTQwMi01MTM2ZDAzMWUzZDMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzExMDY0NzgwLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=141bff64d6036854"
  },
@@ -3487,7 +3505,7 @@
   "title": "City Council - 3/19/24",
   "publishedAt": "2024-03-19T12:00:00Z",
   "durationSeconds": 12847,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/862717/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/862717/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/862717",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS85OGMzNmY5ZS04Mjg2LTQ2MmItYWJmMS1lZWZlZjJlNTY2MjIvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzEwOTAwMzI2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=f1bb30cd8206a0e5"
  },
@@ -3559,7 +3577,7 @@
   "title": "City Council - 3/5/24",
   "publishedAt": "2024-03-05T12:00:00Z",
   "durationSeconds": 3543,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/859695/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/859695/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/859695",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zNjNjNzhjNS1iNGJhLTQwN2ItYmU3NS1lOWM1YzE3YmUzNDUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA5NjgzMTM2LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=ed87f827c3014763"
  },
@@ -3613,7 +3631,7 @@
   "title": "Public Works & Buildings - 2/22/24",
   "publishedAt": "2024-02-22T12:00:00Z",
   "durationSeconds": 3737,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/856856/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/856856/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/856856",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zZWY3MmY1MS1kNzJiLTRmMjItYjUwMi1mY2NiNDIxYWYxNmUvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA4NjQ2NjgzLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1bd10c2d728c6ae5"
  },
@@ -3631,7 +3649,7 @@
   "title": "City Council - 2/20/24",
   "publishedAt": "2024-02-20T12:00:00Z",
   "durationSeconds": 10631,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/856260/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/856260/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/856260",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS80MDMzNTM3MC02YjE5LTQ2YmQtYThhYS1jOTk1ZGNmODcwM2QvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA4NDgxNDQ5LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=a8936c2f8dd61018"
  },
@@ -3721,7 +3739,7 @@
   "title": "City Council - 2/6/24",
   "publishedAt": "2024-02-06T12:00:00Z",
   "durationSeconds": 9624,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/853120/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/853120/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/853120",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS83MzIzYjRiYy03Yjg2LTQ0NjMtOTEzMy1mZjAyZTM4ZDNhOTcvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA3MjcxMTA0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=cf6f64677551219c"
  },
@@ -3784,7 +3802,7 @@
   "title": "Public Works & Buildings Committee - 1/23/24",
   "publishedAt": "2024-01-23T12:00:00Z",
   "durationSeconds": 4892,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/849989/1795137338/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/849989/1797557620/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/849989",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS81MWY2ZDIxOC0yODRhLTRmYTUtYjJhNS0zOTNjOTg4MTdlZTMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA2MDU5NTQxLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=52ac0fcd51b1c921"
  },
@@ -3820,7 +3838,7 @@
   "title": "City Council - 1/16/24",
   "publishedAt": "2024-01-16T12:00:00Z",
   "durationSeconds": 7585,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/848426/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/848426/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/848426",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS8zNzM0ZThhNS00OGJjLTRjZDYtYWQ3ZS1mNDdjMDIwMzY2YWMvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA1NDUzOTk4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=28c853415e82ee35"
  },
@@ -3856,7 +3874,7 @@
   "title": "City Council - 1/9/24",
   "publishedAt": "2024-01-09T12:00:00Z",
   "durationSeconds": 661,
-  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/847200/1797386516/master.m3u8",
+  "streamURL": "https://telvuevod-secure.akamaized.net/vodhls/vod_player/457/media/847200/1797549358/master.m3u8",
   "watchURL": "https://videoplayer.telvue.com/player/dQtoDvlZYDOtqaf7eRn9z2lb1Nb6EZzu/media/847200",
   "thumbnailURL": "https://connect.telvue.com/dynamicthumb/W1siZiIsImU2NmJkMzEwLTg4MmYtMDEzMS0xNTAyLTUyNTQwMDQ3MTQ4ZS9jN2JhYzMyNy03MGZlLTQxY2YtYjJkNC0xZGU1YzAzZjRlMzAvZnJhbWVncmFiL2ZyYW1lZ3JhYi0xNzA0ODk3MzU4LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCJdXQ?sha=1167baba2535ace1"
  },

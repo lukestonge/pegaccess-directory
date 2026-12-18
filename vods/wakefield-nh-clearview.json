@@ -1,5 +1,15 @@
 [
  {
+  "id": "6b248c8373e5d60002b9663c",
+  "title": "Planning Board December 17th, 2026",
+  "publishedAt": "2026-12-18T01:29:38.073Z",
+  "durationSeconds": 4705.312,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b248c8373e5d60002b9663c/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6b248c8373e5d60002b9663c?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b248c8373e5d60002b9663c/Default/Thumbnails/out_003.png",
+  "category": "Planning Board"
+ },
+ {
   "id": "6b2340394003b70002a9eb2c",
   "title": "Budget December 16th, 2026",
   "publishedAt": "2026-12-17T01:51:52.577Z",
@@ -310,12 +320,12 @@
  {
   "id": "6abb085d5d2df30002fd3df3",
   "title": "Conservation Commission September 28th, 2026",
+  "category": "Conservation",
   "publishedAt": "2026-09-29T00:37:48.846Z",
   "durationSeconds": 4728.6,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6abb085d5d2df30002fd3df3/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6abb085d5d2df30002fd3df3?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6abb085d5d2df30002fd3df3/Default/Thumbnails/out_003.png",
-  "category": "Conservation"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6abb085d5d2df30002fd3df3/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6ab53d3ee5ddd40002b8491e",
@@ -568,16 +578,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a601d46beafcb3644f1d817/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6a596886bf1ab8fdaa68f71d",
-  "title": "Conservation Commission July 13th, 2026",
-  "category": "Conservation",
-  "publishedAt": "2026-07-16T23:20:52.766Z",
-  "durationSeconds": 5751.43,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a596886bf1ab8fdaa68f71d/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a596886bf1ab8fdaa68f71d?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a596886bf1ab8fdaa68f71d/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6a596875bf1ab8fdaa68f71b",
   "title": "Planning Board July 16th, 2026",
   "category": "Planning Board",
@@ -586,6 +586,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a596875bf1ab8fdaa68f71b/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a596875bf1ab8fdaa68f71b?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a596875bf1ab8fdaa68f71b/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6a596886bf1ab8fdaa68f71d",
+  "title": "Conservation Commission July 13th, 2026",
+  "category": "Conservation",
+  "publishedAt": "2026-07-16T23:20:52.766Z",
+  "durationSeconds": 5751.43,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a596886bf1ab8fdaa68f71d/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a596886bf1ab8fdaa68f71d?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a596886bf1ab8fdaa68f71d/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a4fd45ac830b2cfa253a233",
@@ -678,6 +688,16 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2caa647978f65e73429d16/Default/Thumbnails/out_003.png"
  },
  {
+  "id": "6a2ca8288b3225479443affe",
+  "title": "Planning Board June 4th 2026",
+  "category": "Planning Board",
+  "publishedAt": "2026-06-13T00:13:45.790Z",
+  "durationSeconds": 5823.29,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca8288b3225479443affe/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a2ca8288b3225479443affe?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca8288b3225479443affe/Default/Thumbnails/out_003.png"
+ },
+ {
   "id": "6a2ca83e8b3225479443b004",
   "title": "Conservation Commission June 8th 2026",
   "category": "Conservation",
@@ -696,16 +716,6 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca6ae8b3225479443af6a/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a2ca6ae8b3225479443af6a?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca6ae8b3225479443af6a/Default/Thumbnails/out_003.png"
- },
- {
-  "id": "6a2ca8288b3225479443affe",
-  "title": "Planning Board June 4th 2026",
-  "category": "Planning Board",
-  "publishedAt": "2026-06-13T00:13:45.790Z",
-  "durationSeconds": 5823.29,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca8288b3225479443affe/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/clearviewtv/video/6a2ca8288b3225479443affe?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a2ca8288b3225479443affe/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a21ae0be620513d30017e4b",
