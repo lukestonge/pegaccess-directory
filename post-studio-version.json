@@ -1,12 +1,12 @@
 {
   "product": "pegaccess-post-studio",
-  "version": "2.1.1",
-  "releasedAt": "2026-12-19T01:10:11Z",
-  "notes": "## PEGAccess Post Studio 2.1.1\n\n- **Fixes sign-in.** In 2.1.0 the sign-in screen cleared your username and password before sending them, so nobody could\n  sign in. The 6-digit code had the same problem.\n- A wrong password no longer clears the username.\n\nEverything new in 2.1.0 (smaller files, safer non-public sessions, ffmpeg 8.1.3 and Electron 45) is included. If you are\nstuck on the 2.1.0 sign-in screen, download this version in full.\n",
-  "releaseUrl": "https://github.com/lukestonge/clearview-post-studio/releases/tag/v2.1.1",
+  "version": "2.1.2",
+  "releasedAt": "2026-12-19T01:17:25Z",
+  "notes": "## PEGAccess Post Studio 2.1.2\n\n- **New icon.** Post Studio now matches PEGAccess Deck: the same chevrons, in green, ending in a cut line. Apps updated\n  with the in-app updater keep the old Dock or taskbar icon until you download this version in full.\n- **New sign-in, town and setup screens.** Simpler and easier to read, with a button to show your password.\n- **Update from the sign-in screen.** You no longer have to be signed in to install an update.\n",
+  "releaseUrl": "https://github.com/lukestonge/clearview-post-studio/releases/tag/v2.1.2",
   "asar": {
-    "url": "https://lukestonge.github.io/pegaccess-directory/updates/post-studio.asar.gz?v=2.1.1",
-    "sha256": "ae8434f1b5a5180167186e278407368e762a98035784ce3eb83eea61773f87c8",
-    "signature": "M9h6PHPg+i63HT5bs3+lKBFc8ymX65ym7FKaGrQbPL5GA8RVvt6jODHNtO1nhn0Mvnjk9Ew5UVaauASDQDhzCw=="
+    "url": "https://lukestonge.github.io/pegaccess-directory/updates/post-studio.asar.gz?v=2.1.2",
+    "sha256": "653d073606162ff1deae2087027525244e4051c54aa7d6cd77d555f8ecbc1403",
+    "signature": "kmT3lvpIPQvfmNB3aoXuGIfKzbsYCrhv4j7Thy7M8NUHAaTS4qD7XWUXxf6tMRkCs4e1yJx6cS88TemsMGaFBQ=="
   }
 }
