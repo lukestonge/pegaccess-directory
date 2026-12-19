@@ -1,5 +1,45 @@
 [
  {
+  "id": "6b25648800c00200022333a9",
+  "title": "Hillside Chorus and Orchestra  12/15/26",
+  "publishedAt": "2026-12-18T16:47:50.137Z",
+  "durationSeconds": 4189.632,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648800c00200022333a9/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b25648800c00200022333a9?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648800c00200022333a9/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b25647a00c00200022333a1",
+  "title": "Hillside Band, Jazz and Wind Instruments  12/16/26",
+  "publishedAt": "2026-12-18T16:47:50.137Z",
+  "durationSeconds": 3463.957333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25647a00c00200022333a1/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b25647a00c00200022333a1?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25647a00c00200022333a1/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b25648300c00200022333a5",
+  "title": "Central Holiday Concert  12/17/26",
+  "publishedAt": "2026-12-18T16:47:50.137Z",
+  "durationSeconds": 4140.224,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648300c00200022333a5/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b25648300c00200022333a5?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648300c00200022333a5/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2563f200c0020002233395",
+  "title": "12/17/26 NH House, JLCAR Meeting",
+  "publishedAt": "2026-12-18T16:47:50.137Z",
+  "durationSeconds": 4919.061333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2563f200c0020002233395/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2563f200c0020002233395?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2563f200c0020002233395/Default/Thumbnails/out_003.png",
+  "category": "City Commissions and other meetings"
+ },
+ {
   "id": "6b246d2ddb4d2d000211791e",
   "title": "12/17/23 Planning Board",
   "publishedAt": "2026-12-17T23:15:20.603Z",
@@ -60,6 +100,26 @@
   "category": "City Commissions and other meetings"
  },
  {
+  "id": "6b242df9ec783a0002efdf25",
+  "title": "12/15/26 Board of Mayor and Aldermen",
+  "publishedAt": "2026-12-17T18:37:30.296Z",
+  "durationSeconds": 10727.061333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242df9ec783a0002efdf25/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242df9ec783a0002efdf25?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242df9ec783a0002efdf25/Default/Thumbnails/out_003.png",
+  "category": "Board of Mayor & Aldermen meetings"
+ },
+ {
+  "id": "6b242bebec783a0002efdf0d",
+  "title": "12/16/26 Committee on Policy",
+  "publishedAt": "2026-12-17T18:37:30.296Z",
+  "durationSeconds": 2376.289,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242bebec783a0002efdf0d?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/Thumbnails/out_003.png",
+  "category": "Board of School Committee meetings"
+ },
+ {
   "id": "6b242c18ec783a0002efdf11",
   "title": "12/16/26 Committee on Student Conduct",
   "publishedAt": "2026-12-17T18:37:30.296Z",
@@ -100,26 +160,6 @@
   "category": "LOCAL SPORTS"
  },
  {
-  "id": "6b242df9ec783a0002efdf25",
-  "title": "12/15/26 Board of Mayor and Aldermen",
-  "publishedAt": "2026-12-17T18:37:30.296Z",
-  "durationSeconds": 10727.061333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242df9ec783a0002efdf25/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242df9ec783a0002efdf25?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242df9ec783a0002efdf25/Default/Thumbnails/out_003.png",
-  "category": "Board of Mayor & Aldermen meetings"
- },
- {
-  "id": "6b242bebec783a0002efdf0d",
-  "title": "12/16/26 Committee on Policy",
-  "publishedAt": "2026-12-17T18:37:30.296Z",
-  "durationSeconds": 2376.289,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242bebec783a0002efdf0d?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/Thumbnails/out_003.png",
-  "category": "Board of School Committee meetings"
- },
- {
   "id": "6b242aeb2ffb7b00027a0e26",
   "title": "12/15/26 Senior Services Commission",
   "publishedAt": "2026-12-17T18:33:14.337Z",
@@ -128,16 +168,6 @@
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242aeb2ffb7b00027a0e26?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242aeb2ffb7b00027a0e26/Default/Thumbnails/out_003.png",
   "category": "City Commissions and other meetings"
- },
- {
-  "id": "6b2308b641df35000224dac2",
-  "title": "12/15/26 Committee on Accounts and Revenue",
-  "publishedAt": "2026-12-16T21:51:30.406Z",
-  "durationSeconds": 1036.21,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2308b641df35000224dac2/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2308b641df35000224dac2?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2308b641df35000224dac2/Default/Thumbnails/out_003.png",
-  "category": "Board of Mayor & Aldermen meetings"
  },
  {
   "id": "6b23089141df35000224daba",
@@ -157,6 +187,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b23089f41df35000224dabe/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b23089f41df35000224dabe?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b23089f41df35000224dabe/Default/Thumbnails/out_003.png",
+  "category": "Board of Mayor & Aldermen meetings"
+ },
+ {
+  "id": "6b2308b641df35000224dac2",
+  "title": "12/15/26 Committee on Accounts and Revenue",
+  "publishedAt": "2026-12-16T21:51:30.406Z",
+  "durationSeconds": 1036.21,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2308b641df35000224dac2/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2308b641df35000224dac2?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2308b641df35000224dac2/Default/Thumbnails/out_003.png",
   "category": "Board of Mayor & Aldermen meetings"
  },
  {
@@ -282,42 +322,32 @@
  {
   "id": "6b19fd0878855500028b3b8a",
   "title": "12/09/26 Committee on Finance and Facilities",
+  "category": "Board of School Committee meetings",
   "publishedAt": "2026-12-10T01:14:47.270Z",
   "durationSeconds": 7575.585,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b19fd0878855500028b3b8a/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b19fd0878855500028b3b8a?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b19fd0878855500028b3b8a/Default/Thumbnails/out_003.png",
-  "category": "Board of School Committee meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b19fd0878855500028b3b8a/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b19f588e2c5a40002381d37",
   "title": "12/09/26 Committee on Education Legislation",
+  "category": "Board of School Committee meetings",
   "publishedAt": "2026-12-10T00:42:46.880Z",
   "durationSeconds": 1549.788,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b19f588e2c5a40002381d37/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b19f588e2c5a40002381d37?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b19f588e2c5a40002381d37/Default/Thumbnails/out_003.png",
-  "category": "Board of School Committee meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b19f588e2c5a40002381d37/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b198bc65bec0b0002bde15f",
   "title": "McLaughlin Band Concert  12/08/26",
+  "category": "SCHOOL EVENTS",
   "publishedAt": "2026-12-09T17:10:33.251Z",
   "durationSeconds": 2400.938667,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b198bc65bec0b0002bde15f/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b198bc65bec0b0002bde15f?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b198bc65bec0b0002bde15f/Default/Thumbnails/out_003.png",
-  "category": "SCHOOL EVENTS"
- },
- {
-  "id": "6b18998c2d9e1a000218999b",
-  "title": "12/08/26 Joint Committee on School Buildings",
-  "publishedAt": "2026-12-08T23:40:12.527Z",
-  "durationSeconds": 2031.713,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b18998c2d9e1a000218999b/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b18998c2d9e1a000218999b?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b18998c2d9e1a000218999b/Default/Thumbnails/out_003.png",
-  "category": "Board of Mayor & Aldermen meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b198bc65bec0b0002bde15f/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b1899cf2d9e1a00021899a3",
@@ -328,6 +358,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1899cf2d9e1a00021899a3/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b1899cf2d9e1a00021899a3?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1899cf2d9e1a00021899a3/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6b18998c2d9e1a000218999b",
+  "title": "12/08/26 Joint Committee on School Buildings",
+  "category": "Board of Mayor & Aldermen meetings",
+  "publishedAt": "2026-12-08T23:40:12.527Z",
+  "durationSeconds": 2031.713,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b18998c2d9e1a000218999b/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b18998c2d9e1a000218999b?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b18998c2d9e1a000218999b/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b16f6ca44f2990002071a2f",
@@ -740,16 +780,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afdcfa701d9d3000251dcc7/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6afc90e1092f120002185e48",
-  "title": "11/16/26 YDC Taskforce Meeting",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2026-11-17T17:32:52.816Z",
-  "durationSeconds": 3167.104,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afc90e1092f120002185e48/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6afc90e1092f120002185e48?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afc90e1092f120002185e48/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6afc902c092f120002185e44",
   "title": "NEW Beech Street School Groundbreaking  11/17/26",
   "category": "SCHOOL EVENTS",
@@ -758,6 +788,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afc902c092f120002185e44/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6afc902c092f120002185e44?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afc902c092f120002185e44/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6afc90e1092f120002185e48",
+  "title": "11/16/26 YDC Taskforce Meeting",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2026-11-17T17:32:52.816Z",
+  "durationSeconds": 3167.104,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afc90e1092f120002185e48/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6afc90e1092f120002185e48?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6afc90e1092f120002185e48/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6afc54d40de88a000249f07f",
@@ -970,16 +1010,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae8bfa53f406e0002595154/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6ae36cb5fc6b4b00029241d4",
-  "title": "10/28/26 Conservation Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2026-10-29T15:54:28.452Z",
-  "durationSeconds": 2552.490667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae36cb5fc6b4b00029241d4/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6ae36cb5fc6b4b00029241d4?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae36cb5fc6b4b00029241d4/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6ae36cb9fc6b4b00029241d8",
   "title": "Central Chorus & Orchestra Concert  10/27/26",
   "category": "SCHOOL EVENTS",
@@ -988,6 +1018,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae36cb9fc6b4b00029241d8/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6ae36cb9fc6b4b00029241d8?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae36cb9fc6b4b00029241d8/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6ae36cb5fc6b4b00029241d4",
+  "title": "10/28/26 Conservation Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2026-10-29T15:54:28.452Z",
+  "durationSeconds": 2552.490667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae36cb5fc6b4b00029241d4/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6ae36cb5fc6b4b00029241d4?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6ae36cb5fc6b4b00029241d4/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6ae36c55fc6b4b00029241cc",
@@ -2340,16 +2380,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f805727750f000299bbc5/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6a8f737fe21d530002894faf",
-  "title": "08/25/26 Heritage Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2026-08-26T23:11:26.191Z",
-  "durationSeconds": 3907.093333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f737fe21d530002894faf/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a8f737fe21d530002894faf?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f737fe21d530002894faf/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6a8f729fe21d530002894fab",
   "title": "CelebratED, Manchester Proud  08/20/26",
   "category": "SCHOOL EVENTS",
@@ -2358,6 +2388,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f729fe21d530002894fab/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a8f729fe21d530002894fab?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f729fe21d530002894fab/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6a8f737fe21d530002894faf",
+  "title": "08/25/26 Heritage Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2026-08-26T23:11:26.191Z",
+  "durationSeconds": 3907.093333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f737fe21d530002894faf/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6a8f737fe21d530002894faf?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6a8f737fe21d530002894faf/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6a8f725679802f00028fa5d5",
@@ -4610,16 +4650,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69d680ab324f0300023f37c2/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "69cfc1f61816e1000221baa8",
-  "title": "04/02/26 Planning Board",
-  "category": "Planning & Zoning Board meetings",
-  "publishedAt": "2026-04-03T13:33:12.696Z",
-  "durationSeconds": 9513.292,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69cfc1f61816e1000221baa8?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/Thumbnails/out_003.png"
- },
- {
   "id": "69cfc1a61816e1000221ba98",
   "title": "Middle School at Parkside, Topping-off Ceremony 04/02/26",
   "category": "SCHOOL EVENTS",
@@ -4628,6 +4658,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1a61816e1000221ba98/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69cfc1a61816e1000221ba98?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1a61816e1000221ba98/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "69cfc1f61816e1000221baa8",
+  "title": "04/02/26 Planning Board",
+  "category": "Planning & Zoning Board meetings",
+  "publishedAt": "2026-04-03T13:33:12.696Z",
+  "durationSeconds": 9513.292,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/69cfc1f61816e1000221baa8?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69cfc1f61816e1000221baa8/Default/Thumbnails/out_003.png"
  },
  {
   "id": "69cfc1f31816e1000221baa4",
@@ -6360,16 +6400,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/694acc1c39675a0002bda691/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6949726025d9530002f88af8",
-  "title": "12/18/25 Water Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2025-12-22T16:29:20.380Z",
-  "durationSeconds": 2216.170667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6949726025d9530002f88af8/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6949726025d9530002f88af8?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6949726025d9530002f88af8/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6949727225d9530002f88afc",
   "title": "McLaughlin Topping-off Event 12/22/25",
   "category": "SCHOOL EVENTS",
@@ -6378,6 +6408,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6949727225d9530002f88afc/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6949727225d9530002f88afc?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6949727225d9530002f88afc/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6949726025d9530002f88af8",
+  "title": "12/18/25 Water Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2025-12-22T16:29:20.380Z",
+  "durationSeconds": 2216.170667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6949726025d9530002f88af8/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6949726025d9530002f88af8?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6949726025d9530002f88af8/Default/Thumbnails/out_003.png"
  },
  {
   "id": "69455c6e9d1ac40002e8e172",
@@ -6590,16 +6630,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6940148afa0b2c0002510c4d/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "694011fcaec34c000228c4cc",
-  "title": "12/10/25  Housing Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2025-12-15T13:46:48.765Z",
-  "durationSeconds": 3550.72,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/694011fcaec34c000228c4cc/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/694011fcaec34c000228c4cc?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/694011fcaec34c000228c4cc/Default/Thumbnails/out_003.png"
- },
- {
   "id": "69401299aec34c000228c4d0",
   "title": "West Concert  12/11/25",
   "category": "SCHOOL EVENTS",
@@ -6628,6 +6658,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6940114aaec34c000228c4b8/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6940114aaec34c000228c4b8?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6940114aaec34c000228c4b8/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "694011fcaec34c000228c4cc",
+  "title": "12/10/25  Housing Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2025-12-15T13:46:48.765Z",
+  "durationSeconds": 3550.72,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/694011fcaec34c000228c4cc/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/694011fcaec34c000228c4cc?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/694011fcaec34c000228c4cc/Default/Thumbnails/out_003.png"
  },
  {
   "id": "69401187aec34c000228c4c4",
@@ -6970,16 +7010,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/69233047c47bf20002a15812/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "691f68ee8f5f230002c99279",
-  "title": "11/19/25 Conservation Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2025-11-20T19:15:57.593Z",
-  "durationSeconds": 8518.570667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/691f68ee8f5f230002c99279/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/691f68ee8f5f230002c99279?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/691f68ee8f5f230002c99279/Default/Thumbnails/out_003.png"
- },
- {
   "id": "691f69498f5f230002c99281",
   "title": "Southside Middle School / Groundbreaking Ceremony",
   "category": "SCHOOL EVENTS",
@@ -6998,6 +7028,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/691f690d8f5f230002c9927d/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/691f690d8f5f230002c9927d?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/691f690d8f5f230002c9927d/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "691f68ee8f5f230002c99279",
+  "title": "11/19/25 Conservation Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2025-11-20T19:15:57.593Z",
+  "durationSeconds": 8518.570667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/691f68ee8f5f230002c99279/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/691f68ee8f5f230002c99279?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/691f68ee8f5f230002c99279/Default/Thumbnails/out_003.png"
  },
  {
   "id": "691f53f402d48000028122ea",
@@ -7420,16 +7460,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6904e80d3b4c270002a2ccb5/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6903a15a4060e000027ef84b",
-  "title": "10/28/25  Senior Services Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2025-10-30T17:33:13.636Z",
-  "durationSeconds": 2760.682667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6903a15a4060e000027ef84b/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6903a15a4060e000027ef84b?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6903a15a4060e000027ef84b/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6903a1684060e000027ef84f",
   "title": "Central High Concert  10/28/25",
   "category": "SCHOOL EVENTS",
@@ -7438,6 +7468,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6903a1684060e000027ef84f/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6903a1684060e000027ef84f?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6903a1684060e000027ef84f/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6903a15a4060e000027ef84b",
+  "title": "10/28/25  Senior Services Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2025-10-30T17:33:13.636Z",
+  "durationSeconds": 2760.682667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6903a15a4060e000027ef84b/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6903a15a4060e000027ef84b?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6903a15a4060e000027ef84b/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6902bc6919f55e0002c19390",
@@ -10309,16 +10349,6 @@
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/68331f80762f430008b2f32d/Default/Thumbnails/out_003.png"
  },
  {
-  "id": "6830a65d9903ff00081daa1e",
-  "title": "05/22/25 Conservation Commission",
-  "category": "City Commissions and other meetings",
-  "publishedAt": "2025-05-23T16:44:47.015Z",
-  "durationSeconds": 5288.054,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6830a65d9903ff00081daa1e/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6830a65d9903ff00081daa1e?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6830a65d9903ff00081daa1e/Default/Thumbnails/out_003.png"
- },
- {
   "id": "6830a65a9903ff00081daa1a",
   "title": "West High School, Spring Concert  05/22/25",
   "category": "SCHOOL EVENTS",
@@ -10327,6 +10357,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6830a65a9903ff00081daa1a/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6830a65a9903ff00081daa1a?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6830a65a9903ff00081daa1a/Default/Thumbnails/out_003.png"
+ },
+ {
+  "id": "6830a65d9903ff00081daa1e",
+  "title": "05/22/25 Conservation Commission",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2025-05-23T16:44:47.015Z",
+  "durationSeconds": 5288.054,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6830a65d9903ff00081daa1e/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6830a65d9903ff00081daa1e?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6830a65d9903ff00081daa1e/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6830a65e9903ff00081daa22",
