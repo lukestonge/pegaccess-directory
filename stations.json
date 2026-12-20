@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T22:39:38Z",
+  "updatedAt": "2026-12-20T19:57:34Z",
   "stations": [
     {
       "id": "wakefield-nh-clearview",
@@ -1346,6 +1346,120 @@
         {
           "type": "rss",
           "url": "https://www.rutlandcity.org/feed/",
+          "defaultCategory": "Town News"
+        }
+      ]
+    },
+    {
+      "id": "raymond-nh-rctv-raymond-community-tv",
+      "stationName": "RCTV — Raymond Community TV",
+      "shortBrandName": "RCTV — Raymond Community TV",
+      "municipality": "Raymond",
+      "state": "NH",
+      "zipCode": "03077",
+      "groupType": "municipal",
+      "tagline": "Raymond, NH Community Media",
+      "websiteURL": "https://www.raymondnh.gov",
+      "municipalWebsiteURL": "https://www.raymondnh.gov",
+      "branding": {
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/raymond-nh-rctv-raymond-community-tv.png",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/raymond-nh-rctv-raymond-community-tv.png",
+        "symbolName": "tv",
+        "primaryHex": "#339898",
+        "secondaryHex": "#769AB8",
+        "ambientTopHex": "#1B4A4F",
+        "ambientMidHex": "#212C3A",
+        "ambientBottomHex": "#0D1B23"
+      },
+      "liveChannels": [
+        {
+          "id": "castus-60b92e127c609f0008d3b4d1",
+          "name": "RCTV CH. 8 Public Access",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/rctv/live/ch1/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "RCTV CH. 8 Public Access",
+          "subtitle": "Live Broadcast"
+        },
+        {
+          "id": "castus-60b92e4595147d0007164a9d",
+          "name": "RCTV CH. 22 Gov. Access",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/rctv/live/ch2/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "RCTV CH. 22 Gov. Access",
+          "subtitle": "Live Broadcast"
+        },
+        {
+          "id": "castus-60b92e9fe40f680008b7efe6",
+          "name": "RCTV HD Channel",
+          "hlsURL": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/rctv/live/ch3/video.m3u8",
+          "requestHeaders": {
+            "Referer": "https://cloud.castus.tv/",
+            "Origin": "https://cloud.castus.tv"
+          },
+          "shortLabel": "RCTV HD Channel",
+          "subtitle": "Live Broadcast"
+        }
+      ],
+      "vodProvider": {
+        "type": "castus",
+        "tenantSlug": "rctv",
+        "recentFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/60a5b7b93c11010008df67e0/home/recent",
+        "featuredFeedURL": "https://2kbyogxrg4.execute-api.us-west-2.amazonaws.com/60a5b7b93c11010008df67e0/home/featured",
+        "hlsBaseURL": "https://dlttx48mxf9m3.cloudfront.net/outputs",
+        "archiveWebURL": "https://cloud.castus.tv/vod/rctv?page=HOME",
+        "requestHeaders": {
+          "Referer": "https://cloud.castus.tv/",
+          "Origin": "https://cloud.castus.tv"
+        }
+      },
+      "calendarSources": [],
+      "weather": {
+        "displayName": "Raymond, NH",
+        "latitude": 43.0362,
+        "longitude": -71.1834,
+        "timeZone": "America/New_York"
+      },
+      "boardKeywords": {
+        "Selectmen": [
+          "selectmen",
+          "select board",
+          "bos"
+        ],
+        "Planning": [
+          "planning"
+        ],
+        "Zoning": [
+          "zoning",
+          "zba",
+          "appeals"
+        ],
+        "Budget": [
+          "budget",
+          "finance"
+        ],
+        "School": [
+          "school",
+          "sau"
+        ]
+      },
+      "boardOrder": [
+        "Selectmen",
+        "Planning",
+        "Zoning",
+        "Budget",
+        "School",
+        "Community"
+      ],
+      "bulletinSources": [
+        {
+          "type": "rss",
+          "url": "https://www.raymondnh.gov/rss.xml",
           "defaultCategory": "Town News"
         }
       ]
