@@ -35,22 +35,40 @@ CHAPTERS_DIR = ROOT / "chapters"
 
 # Curated municipal meeting chapter detectors: (Chapter Label, regex pattern, min_gap_seconds)
 CHAPTER_RULES: list[tuple[str, re.Pattern[str], int]] = [
-    ("Call to Order", re.compile(r"\b(call\s+(this\s+|the\s+)?meeting\s+to\s+order|come\s+to\s+order|meeting\s+is\s+called\s+to\s+order)\b", re.I), 600),
-    ("Pledge of Allegiance", re.compile(r"\b(pledge\s+of\s+allegiance|i\s+pledge\s+allegiance)\b", re.I), 600),
-    ("Roll Call", re.compile(r"\b(roll\s+call|take\s+(the\s+)?roll|attendance\s+roll)\b", re.I), 600),
-    ("Approval of Minutes", re.compile(r"\b(approval\s+of\s+(the\s+)?minutes|approve\s+(the\s+)?minutes|review\s+(of\s+)?(the\s+)?minutes)\b", re.I), 300),
-    ("Public Comment", re.compile(r"\b(public\s+comment|public\s+input|citizen\s+comment|open\s+to\s+the\s+public|audience\s+of\s+citizens)\b", re.I), 300),
-    ("Public Hearing", re.compile(r"\b(open\s+(the\s+)?public\s+hearing|public\s+hearing\s+(on|for|is\s+now\s+open)|close\s+(the\s+)?public\s+hearing)\b", re.I), 240),
-    ("Appointments", re.compile(r"\b(appointments?\s+and\s+resignations?|scheduled\s+appointments?|first\s+appointment)\b", re.I), 300),
-    ("Correspondence", re.compile(r"\b(correspondence|communications\s+and\s+correspondence)\b", re.I), 300),
-    ("Old Business", re.compile(r"\b(old\s+business|unfinished\s+business)\b", re.I), 300),
-    ("New Business", re.compile(r"\b(new\s+business|next\s+item\s+(under|on)\s+new\s+business)\b", re.I), 300),
-    ("Budget & Finance", re.compile(r"\b(budget\s+(review|update|hearing|discussion)|financial\s+report|treasurer'?s?\s+report|warrant\s+articles?)\b", re.I), 300),
-    ("Administrator Report", re.compile(r"\b(town\s+administrator'?s?\s+report|town\s+manager'?s?\s+report|city\s+manager'?s?\s+report|superintendent'?s?\s+report)\b", re.I), 300),
-    ("Committee Reports", re.compile(r"\b(committee\s+reports?|department\s+reports?|board\s+reports?|selectmen'?s?\s+reports?)\b", re.I), 300),
-    ("Non-Public Session", re.compile(r"\b(non[\s-]?public\s+session|executive\s+session|enter\s+into\s+non[\s-]?public|rsa\s+91[\s-]?a)\b", re.I), 300),
-    ("Adjournment", re.compile(r"\b(motion\s+to\s+adjourn|meeting\s+(is\s+)?adjourned|we\s+are\s+adjourned|stand\s+adjourned)\b", re.I), 300),
+    ("Call to Order", re.compile(r"\b(call\s+(this\s+|the\s+)?meeting\s+to\s+order|come\s+to\s+order|meeting\s+is\s+called\s+to\s+order|welcome\s+to\s+(the\s+)?(tonight'?s\s+)?(planning|zoning|select|school|budget|conservation)\s+(board|committee|commission))\b", re.I), 900),
+    ("Pledge of Allegiance", re.compile(r"\b(pledge\s+of\s+allegiance|i\s+pledge\s+allegiance)\b", re.I), 900),
+    ("Roll Call", re.compile(r"\b(roll\s+call|take\s+(the\s+)?roll|attendance\s+roll|seat(ing)?\s+(the\s+)?alternates?)\b", re.I), 900),
+    ("Approval of Agenda", re.compile(r"\b(approv(e|al\s+of)\s+(the\s+|tonight'?s\s+)?agenda|adopt\s+(the\s+)?agenda|changes?\s+to\s+(the\s+)?agenda)\b", re.I), 600),
+    ("Consent Agenda", re.compile(r"\b(consent\s+agenda|consent\s+calendar)\b", re.I), 600),
+    ("Approval of Minutes", re.compile(r"\b(approval\s+of\s+(the\s+)?minutes|approve\s+(the\s+)?minutes|review\s+(of\s+)?(the\s+)?minutes|motion\s+to\s+approve\s+(the\s+)?(meeting\s+)?minutes)\b", re.I), 480),
+    ("Public Comment", re.compile(r"\b(open\s+(up\s+)?(the\s+)?(floor\s+for\s+|to\s+)?public\s+(comment|input)|time\s+for\s+public\s+(comment|input)|public\s+comment\s+(period|session|is\s+now\s+open)|citizen\s+comment|audience\s+of\s+citizens|anyone\s+from\s+the\s+public\s+(wish|like)\s+to\s+speak)\b", re.I), 600),
+    ("Public Hearing", re.compile(r"\b(open\s+(the\s+)?public\s+hearing|public\s+hearing\s+(on|for|is\s+now\s+open)|continu(ed|ing)\s+public\s+hearing)\b", re.I), 300),
+    ("Site Plan Review", re.compile(r"\b(site\s+plan\s+(review|application|approval)|minor\s+site\s+plan|major\s+site\s+plan)\b", re.I), 480),
+    ("Subdivision & Lot Line", re.compile(r"\b(subdivision\s+(application|review|plan|hearing)|boundary\s+line\s+adjustment|lot\s+line\s+adjustment|lot\s+merger)\b", re.I), 480),
+    ("Conditional Use Permit", re.compile(r"\b(conditional\s+use\s+permit|special\s+use\s+permit)\b", re.I), 480),
+    ("Variance & Special Exception", re.compile(r"\b(application\s+for\s+(a\s+)?variance|variance\s+(request|application|hearing)|special\s+exception|equitable\s+waiver|administrative\s+appeal)\b", re.I), 480),
+    ("Zoning & Ordinances", re.compile(r"\b(zoning\s+(amendments?|ordinances?|changes?|articles?)|ordinance\s+(amendment|review|revision)|land\s+use\s+regulations?)\b", re.I), 480),
+    ("Master Plan & CIP", re.compile(r"\b(master\s+plan|capital\s+improvements?\s+(plan|program|committee)|cip\s+(update|review|report))\b", re.I), 480),
+    ("Appointments", re.compile(r"\b(appointments?\s+and\s+resignations?|scheduled\s+appointments?|first\s+appointment|reappointment)\b", re.I), 480),
+    ("Correspondence", re.compile(r"\b(correspondence|communications\s+and\s+correspondence|mail\s+and\s+correspondence)\b", re.I), 480),
+    ("Old Business", re.compile(r"\b(old\s+business|unfinished\s+business|continued\s+business)\b", re.I), 480),
+    ("New Business", re.compile(r"\b(new\s+business|next\s+item\s+(under|on)\s+new\s+business|other\s+business)\b", re.I), 480),
+    ("Budget & Finance", re.compile(r"\b(budget\s+(review|update|hearing|discussion|presentation)|financial\s+report|treasurer'?s?\s+report|operating\s+budget|tax\s+rate)\b", re.I), 480),
+    ("Warrant Articles", re.compile(r"\b(warrant\s+articles?|petitioned\s+warrant|town\s+meeting\s+warrant)\b", re.I), 480),
+    ("Roads & Public Works", re.compile(r"\b(public\s+works\s+(report|update|director)|highway\s+(department|report|garage)|road\s+(paving|maintenance|project|bond)|transfer\s+station)\b", re.I), 480),
+    ("Police, Fire & Safety", re.compile(r"\b(police\s+(chief|department)\s+(report|update)|fire\s+(chief|department)\s+(report|update)|emergency\s+management)\b", re.I), 480),
+    ("Conservation & Wetlands", re.compile(r"\b(wetlands?\s+(permit|application|buffer)|shoreland\s+(permit|protection)|dredge\s+and\s+fill|conservation\s+(easement|land))\b", re.I), 480),
+    ("School & Curriculum", re.compile(r"\b(superintendent'?s?\s+report|principal'?s?\s+report|curriculum\s+(update|report)|student\s+(enrollment|representative)|facilities\s+report)\b", re.I), 480),
+    ("Administrator Report", re.compile(r"\b(town\s+administrator'?s?\s+report|town\s+manager'?s?\s+report|city\s+manager'?s?\s+report|land\s+use\s+clerk'?s?\s+report|planner'?s?\s+report)\b", re.I), 480),
+    ("Committee Reports", re.compile(r"\b(committee\s+reports?|department\s+reports?|board\s+reports?|selectmen'?s?\s+reports?|member\s+updates?|board\s+updates?)\b", re.I), 480),
+    ("Non-Public Session", re.compile(r"\b(non[\s-]?public\s+session|executive\s+session|enter\s+into\s+non[\s-]?public|rsa\s+91[\s-]?a)\b", re.I), 480),
+    ("Adjournment", re.compile(r"\b(motion\s+to\s+adjourn|meeting\s+(is\s+)?adjourned|we\s+are\s+adjourned|stand\s+adjourned)\b", re.I), 480),
 ]
+
+PUBLIC_HEARING_TOPIC_RE = re.compile(
+    r"\bpublic\s+hearing\s+(?:on|for)\s+(?:the\s+)?([A-Za-z0-9][A-Za-z0-9\s\-&'/]{3,48})",
+    re.I,
+)
 
 
 def http_get_json(url: str, headers: dict[str, str] | None = None, timeout: int = 20) -> Any:
@@ -167,26 +185,73 @@ def extract_audio(stream_url: str, headers: dict[str, str], out_wav: Path, max_s
         return False
 
 
+def _clean_topic_phrase(raw: str) -> str:
+    # Stop at sentence punctuation or filler conjunctions
+    trimmed = re.split(r"[.,;?!]|\b(?:and\s+we|so\s+we|at\s+this\s+time|is\s+now|please)\b", raw, maxsplit=1, flags=re.I)[0]
+    words = [w for w in trimmed.strip().split() if w]
+    if len(words) < 2:
+        return ""
+    phrase = " ".join(words[:6]).strip(" -–—:;,.")
+    if len(phrase) < 4:
+        return ""
+    return phrase[0].upper() + phrase[1:]
+
+
 def detect_chapters_from_segments(segments: list[tuple[float, str]]) -> list[dict[str, Any]]:
     chapters: list[dict[str, Any]] = []
     last_seen: dict[str, float] = {}
 
-    for start_sec, text in segments:
-        clean = text.strip()
-        if not clean:
-            continue
+    cleaned_segments = [(start_sec, text.strip()) for start_sec, text in segments if text.strip()]
+
+    for idx, (start_sec, clean) in enumerate(cleaned_segments):
+        # Match against both the current segment and a 2-segment sliding window
+        # so phrases split across Whisper chunk boundaries are still caught.
+        window = clean
+        if idx + 1 < len(cleaned_segments) and (cleaned_segments[idx + 1][0] - start_sec) <= 8.0:
+            window = f"{clean} {cleaned_segments[idx + 1][1]}"
+
         for label, pattern, min_gap in CHAPTER_RULES:
-            if pattern.search(clean):
+            if pattern.search(clean) or pattern.search(window):
                 prev = last_seen.get(label)
                 if prev is not None and (start_sec - prev) < min_gap:
                     continue
+
+                title = label
+                if label == "Public Hearing":
+                    m = PUBLIC_HEARING_TOPIC_RE.search(window)
+                    if m:
+                        topic = _clean_topic_phrase(m.group(1))
+                        if topic:
+                            title = f"Public Hearing: {topic}"
+
                 # Nudge start 2 seconds earlier so viewer hears the full transition
                 chapter_start = max(0, int(round(start_sec)) - 2)
-                chapters.append({"title": label, "startSeconds": chapter_start})
+                # Avoid stacking two different chapters within 15 seconds unless one is Call to Order/Pledge
+                if chapters and (chapter_start - chapters[-1]["startSeconds"]) < 15 and label not in {"Pledge of Allegiance", "Roll Call"}:
+                    continue
+
+                chapters.append({"title": title, "startSeconds": chapter_start})
                 last_seen[label] = start_sec
                 break
 
     chapters.sort(key=lambda c: c["startSeconds"])
+
+    # If the first detected chapter starts well into the meeting (>90s) and isn't already Call to Order,
+    # add a 0:00 opening anchor so the beginning of the broadcast is always reachable from the chapter list.
+    if chapters and chapters[0]["startSeconds"] > 90 and chapters[0]["title"] != "Call to Order":
+        chapters.insert(0, {"title": "Opening & Call to Order", "startSeconds": 0})
+
+    # Disambiguate any legitimate repeated titles (e.g., opening & closing Public Comment)
+    counts: dict[str, int] = {}
+    for ch in chapters:
+        counts[ch["title"]] = counts.get(ch["title"], 0) + 1
+    seen_counts: dict[str, int] = {}
+    for ch in chapters:
+        t = ch["title"]
+        if counts[t] > 1:
+            seen_counts[t] = seen_counts.get(t, 0) + 1
+            ch["title"] = f"{t} ({seen_counts[t]})"
+
     return chapters
 
 
