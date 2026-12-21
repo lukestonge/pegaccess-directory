@@ -275,11 +275,208 @@ def save_station_chapters(station_id: str, doc: dict[str, Any]) -> None:
     path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def extract_audio_mp3_chunks(
+    stream_url: str,
+    headers: dict[str, str],
+    out_dir: Path,
+    chunk_seconds: int = 1800,
+) -> list[tuple[float, Path]]:
+    """Extracts 16 kHz mono 32 kbps MP3 chunks (~7 MB per 30 min) for fast Groq Whisper API uploads."""
+    pattern = out_dir / "chunk_%03d.mp3"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    if headers:
+        header_lines = "".join(f"{k}: {v}\r\n" for k, v in headers.items())
+        cmd += ["-headers", header_lines]
+    cmd += [
+        "-i", stream_url,
+        "-vn",
+        "-ac", "1",
+        "-ar", "16000",
+        "-b:a", "32k",
+        "-f", "segment",
+        "-segment_time", str(chunk_seconds),
+        str(pattern),
+    ]
+    try:
+        res = subprocess.run(cmd, timeout=360, check=False)
+        if res.returncode != 0:
+            return []
+        files = sorted(out_dir.glob("chunk_*.mp3"))
+        return [(idx * float(chunk_seconds), f) for idx, f in enumerate(files) if f.stat().st_size > 2000]
+    except Exception as exc:
+        print(f"  [warn] ffmpeg mp3 chunking failed: {exc}")
+        return []
+
+
+def _multipart_post_json(
+    url: str,
+    headers: dict[str, str],
+    fields: dict[str, str],
+    file_field: str,
+    file_path: Path,
+    mime_type: str = "audio/mpeg",
+    timeout: int = 180,
+) -> Any:
+    boundary = f"----PEGAccessBoundary{os.urandom(8).hex()}"
+    parts: list[bytes] = []
+    for k, v in fields.items():
+        if not v:
+            continue
+        parts.append(
+            f"--{boundary}\r\n"
+            f'Content-Disposition: form-data; name="{k}"\r\n\r\n'
+            f"{v}\r\n".encode("utf-8")
+        )
+    parts.append(
+        f"--{boundary}\r\n"
+        f'Content-Disposition: form-data; name="{file_field}"; filename="{file_path.name}"\r\n'
+        f"Content-Type: {mime_type}\r\n\r\n".encode("utf-8")
+    )
+    parts.append(file_path.read_bytes())
+    parts.append(f"\r\n--{boundary}--\r\n".encode("utf-8"))
+    body = b"".join(parts)
+
+    req_headers = {
+        "User-Agent": "PEGAccess-Transcriber/2.0",
+        "Content-Type": f"multipart/form-data; boundary={boundary}",
+        "Content-Length": str(len(body)),
+    }
+    req_headers.update(headers)
+    req = urllib.request.Request(url, data=body, headers=req_headers, method="POST")
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8", errors="replace"))
+
+
+def transcribe_with_groq(
+    stream_url: str,
+    headers: dict[str, str],
+    tmpdir: Path,
+    api_key: str,
+    model: str = "whisper-large-v3-turbo",
+    vocab_prompt: str = "",
+) -> list[dict[str, Any]]:
+    chunks = extract_audio_mp3_chunks(stream_url, headers, tmpdir)
+    if not chunks:
+        return []
+    all_segments: list[dict[str, Any]] = []
+    api_url = os.environ.get("GROQ_WHISPER_URL", "https://api.groq.com/openai/v1/audio/transcriptions")
+    for offset_sec, chunk_path in chunks:
+        payload = _multipart_post_json(
+            api_url,
+            headers={"Authorization": f"Bearer {api_key}"},
+            fields={
+                "model": model,
+                "language": "en",
+                "response_format": "verbose_json",
+                "prompt": vocab_prompt,
+            },
+            file_field="file",
+            file_path=chunk_path,
+        )
+        for seg in payload.get("segments") or []:
+            text = str(seg.get("text") or "").strip()
+            if not text:
+                continue
+            start = round(offset_sec + float(seg.get("start") or 0.0), 2)
+            end = round(offset_sec + float(seg.get("end") or (start + 2.0)), 2)
+            all_segments.append({"start": start, "end": max(start + 0.25, end), "text": text})
+    return all_segments
+
+
+def transcribe_with_mlx(
+    wav_path: Path,
+    model_repo: str = "mlx-community/whisper-large-v3-turbo",
+    vocab_prompt: str = "",
+) -> list[dict[str, Any]]:
+    import mlx_whisper  # type: ignore
+
+    kwargs: dict[str, Any] = {"path_or_hf_repo": model_repo, "language": "en"}
+    if vocab_prompt:
+        kwargs["initial_prompt"] = vocab_prompt
+    result = mlx_whisper.transcribe(str(wav_path), **kwargs)
+    out: list[dict[str, Any]] = []
+    for seg in result.get("segments") or []:
+        text = str(seg.get("text") or "").strip()
+        if not text:
+            continue
+        start = round(float(seg.get("start") or 0.0), 2)
+        end = round(float(seg.get("end") or (start + 2.0)), 2)
+        out.append({"start": start, "end": max(start + 0.25, end), "text": text})
+    return out
+
+
+def fetch_remote_transcript_ids(media_base: str, station_id: str) -> set[str]:
+    url = f"{media_base.rstrip('/')}/media/transcripts/{station_id}/index.json"
+    try:
+        data = http_get_json(url, timeout=10)
+        videos = data.get("videos") if isinstance(data, dict) else None
+        if isinstance(videos, dict):
+            return set(videos.keys())
+    except Exception:
+        pass
+    return set()
+
+
+def upload_transcript_to_r2(
+    upload_url: str,
+    token: str,
+    station_id: str,
+    video: dict[str, Any],
+    segments: list[dict[str, Any]],
+    chapters: list[dict[str, Any]],
+    engine_label: str,
+) -> dict[str, Any]:
+    body = json.dumps({
+        "stationId": station_id,
+        "videoId": video["id"],
+        "title": video["title"],
+        "language": "en",
+        "source": f"mac-{engine_label}",
+        "segments": segments,
+        "chapters": chapters,
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        upload_url,
+        data=body,
+        headers={
+            "User-Agent": "PEGAccess-Transcriber/2.0",
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {token}",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8", errors="replace"))
+
+
+def resolve_engine(requested: str) -> str:
+    if requested != "auto":
+        return requested
+    if os.environ.get("GROQ_API_KEY", "").strip():
+        return "groq"
+    try:
+        import mlx_whisper  # type: ignore  # noqa: F401
+        return "mlx"
+    except Exception:
+        return "faster-whisper"
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Auto-generate PEGAccess meeting chapters using faster-whisper.")
+    parser = argparse.ArgumentParser(
+        description="Auto-generate PEGAccess meeting transcripts & chapters (Groq / Apple Silicon MLX / faster-whisper) and upload to Cloudflare R2."
+    )
     parser.add_argument("--station", default="", help="Optional station ID to process (blank = all supported stations)")
     parser.add_argument("--max-videos", type=int, default=2, help="Max new videos to transcribe per station per run")
-    parser.add_argument("--model", default="tiny.en", help="Whisper model name (default: tiny.en)")
+    parser.add_argument("--model", default="", help="Whisper model name (defaults per engine: whisper-large-v3-turbo for groq/mlx, tiny.en for faster-whisper)")
+    parser.add_argument("--engine", choices=["auto", "groq", "mlx", "faster-whisper"], default="auto", help="Transcription engine")
+    parser.add_argument("--vocab", default="", help="Optional custom town vocabulary prompt (roads, boards, RSA citations)")
+    parser.add_argument(
+        "--upload-url",
+        default=os.environ.get("PEGACCESS_UPLOAD_URL", "https://pegaccess.com/api/transcripts/upload"),
+        help="Studio-Web R2 upload endpoint (used when TRANSCRIPT_INGEST_TOKEN is set)",
+    )
+    parser.add_argument("--no-local-chapters", action="store_true", help="Do not modify local chapters/*.json files (R2 only)")
+    parser.add_argument("--force", action="store_true", help="Re-transcribe videos even if already present in chapters or R2")
     args = parser.parse_args()
 
     if not STATIONS_PATH.exists():
@@ -295,10 +492,33 @@ def main() -> int:
             print(f"No station matching '{args.station}' found in stations.json.", file=sys.stderr)
             return 1
 
-    from faster_whisper import WhisperModel
+    engine = resolve_engine(args.engine)
+    groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    ingest_token = os.environ.get("TRANSCRIPT_INGEST_TOKEN", "").strip()
+    media_base = re.sub(r"/api/transcripts/upload/?$", "", args.upload_url)
 
-    print(f"Loading faster-whisper model '{args.model}' (CPU int8)...")
-    model = WhisperModel(args.model, device="cpu", compute_type="int8")
+    if engine == "groq" and not groq_api_key:
+        print("GROQ_API_KEY is required when --engine groq is selected.", file=sys.stderr)
+        return 1
+
+    fw_model = None
+    if engine == "faster-whisper":
+        from faster_whisper import WhisperModel
+
+        model_name = args.model or "tiny.en"
+        print(f"Loading faster-whisper model '{model_name}' (CPU int8)...")
+        fw_model = WhisperModel(model_name, device="cpu", compute_type="int8")
+    elif engine == "groq":
+        model_name = args.model or "whisper-large-v3-turbo"
+        print(f"Using Groq Whisper API ({model_name})...")
+    else:
+        model_name = args.model or "mlx-community/whisper-large-v3-turbo"
+        print(f"Using Apple Silicon MLX Whisper ({model_name})...")
+
+    if ingest_token:
+        print(f"R2 upload enabled -> {args.upload_url}")
+    else:
+        print("Note: TRANSCRIPT_INGEST_TOKEN not set; saving local chapters only (skipping R2 upload).")
 
     total_generated = 0
 
@@ -312,57 +532,113 @@ def main() -> int:
 
         doc = load_station_chapters(station_id)
         existing_videos: dict[str, Any] = doc.setdefault("videos", {})
+        remote_ids = fetch_remote_transcript_ids(media_base, station_id) if ingest_token else set()
 
-        pending = [v for v in videos if v["id"] not in existing_videos and v["title"] not in existing_videos]
+        if args.force:
+            pending = videos
+        elif ingest_token:
+            pending = [v for v in videos if v["id"] not in remote_ids]
+        else:
+            pending = [v for v in videos if v["id"] not in existing_videos and v["title"] not in existing_videos]
+
         if not pending:
-            print(f"[{station_id}] All recent videos already have chapters.")
+            print(f"[{station_id}] All recent videos already processed.")
             continue
 
-        print(f"[{station_id}] Processing up to {args.max_videos} of {len(pending)} unchaptered videos...")
+        town_vocab = args.vocab.strip()
+        if not town_vocab:
+            muni = str(station.get("municipality") or "").strip()
+            state = str(station.get("state") or "").strip()
+            if muni:
+                town_vocab = f"{muni}, {state}, Selectboard, Planning Board, Zoning Board, Warrant Article, Public Hearing, Non-Public Session."
+
+        print(f"[{station_id}] Processing up to {args.max_videos} of {len(pending)} pending videos...")
         station_changed = False
 
         for video in pending[: max(1, args.max_videos)]:
             print(f"  -> {video['title']} ({video['id']})")
-            with tempfile.TemporaryDirectory() as tmpdir:
-                wav_path = Path(tmpdir) / "audio.wav"
-                if not extract_audio(video["stream_url"], video.get("headers") or {}, wav_path):
-                    print("     Skipped (could not extract audio stream).")
-                    continue
+            with tempfile.TemporaryDirectory() as tmpdir_str:
+                tmpdir = Path(tmpdir_str)
+                rich_segments: list[dict[str, Any]] = []
 
                 try:
-                    import wave
-                    import numpy as np
+                    if engine == "groq":
+                        rich_segments = transcribe_with_groq(
+                            video["stream_url"],
+                            video.get("headers") or {},
+                            tmpdir,
+                            api_key=groq_api_key,
+                            model=model_name,
+                            vocab_prompt=town_vocab,
+                        )
+                    else:
+                        wav_path = tmpdir / "audio.wav"
+                        if not extract_audio(video["stream_url"], video.get("headers") or {}, wav_path):
+                            print("     Skipped (could not extract audio stream).")
+                            continue
+                        if engine == "mlx":
+                            rich_segments = transcribe_with_mlx(wav_path, model_repo=model_name, vocab_prompt=town_vocab)
+                        else:
+                            import wave
+                            import numpy as np
 
-                    with wave.open(str(wav_path), "rb") as wf:
-                        pcm = wf.readframes(wf.getnframes())
-                    audio_f32 = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768.0
-
-                    raw_segments, _info = model.transcribe(
-                        audio_f32,
-                        beam_size=1,
-                        vad_filter=True,
-                        vad_parameters={"min_silence_duration_ms": 600},
-                    )
-                    segments = [(float(seg.start), str(seg.text)) for seg in raw_segments]
+                            with wave.open(str(wav_path), "rb") as wf:
+                                pcm = wf.readframes(wf.getnframes())
+                            audio_f32 = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768.0
+                            raw_segments, _info = fw_model.transcribe(
+                                audio_f32,
+                                beam_size=1,
+                                vad_filter=True,
+                                vad_parameters={"min_silence_duration_ms": 600},
+                                initial_prompt=town_vocab or None,
+                            )
+                            rich_segments = [
+                                {
+                                    "start": round(float(seg.start), 2),
+                                    "end": round(max(float(seg.start) + 0.25, float(seg.end)), 2),
+                                    "text": str(seg.text).strip(),
+                                }
+                                for seg in raw_segments
+                                if str(seg.text).strip()
+                            ]
                 except Exception as exc:
                     print(f"     [warn] Transcription failed for {video['id']}: {exc}")
                     continue
 
-                chapters = detect_chapters_from_segments(segments)
+                if not rich_segments:
+                    print("     Skipped (no transcript segments produced).")
+                    continue
 
-                if len(chapters) >= 2:
+                chapters = detect_chapters_from_segments([(s["start"], s["text"]) for s in rich_segments])
+                print(f"     Transcribed {len(rich_segments)} cues; detected {len(chapters)} chapters.")
+
+                if ingest_token:
+                    try:
+                        res = upload_transcript_to_r2(
+                            args.upload_url,
+                            ingest_token,
+                            station_id,
+                            video,
+                            rich_segments,
+                            chapters if len(chapters) >= 2 else [],
+                            engine,
+                        )
+                        print(f"     Uploaded to R2: {res.get('jsonPath')} (chaptersSaved={res.get('chaptersSaved')})")
+                        total_generated += 1
+                    except Exception as exc:
+                        print(f"     [warn] R2 upload failed for {video['id']}: {exc}")
+
+                if not args.no_local_chapters and len(chapters) >= 2 and (args.force or video["id"] not in existing_videos):
                     existing_videos[video["id"]] = chapters
                     station_changed = True
-                    total_generated += 1
-                    print(f"     Found {len(chapters)} chapters: {[c['title'] for c in chapters]}")
-                else:
-                    print(f"     Only {len(chapters)} chapter markers detected; skipping save.")
+                    if not ingest_token:
+                        total_generated += 1
 
-        if station_changed:
+        if station_changed and not args.no_local_chapters:
             save_station_chapters(station_id, doc)
             print(f"[{station_id}] Saved chapters/{station_id}.json")
 
-    print(f"Done. Generated chapters for {total_generated} video(s).")
+    print(f"Done. Processed {total_generated} video(s).")
     return 0
 
 
