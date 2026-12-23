@@ -69,7 +69,7 @@
         }
       ],
       "weather": {
-        "displayName": "Wakefield, NH • 03872",
+        "displayName": "Wakefield, NH \u2022 03872",
         "latitude": 43.572,
         "longitude": -71.0306,
         "timeZone": "America/New_York"
@@ -120,9 +120,9 @@
             {
               "id": "wakefield-transfer-station",
               "title": "Wakefield Transfer Station Winter Hours",
-              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM – 3:00 PM. Facility stickers are required.",
+              "summary": "Open Wednesday, Friday, Saturday, and Sunday 8:00 AM \u2013 3:00 PM. Facility stickers are required.",
               "category": "Town Notice",
-              "dateLabel": "Wed, Fri–Sun • 8:00 AM – 3:00 PM",
+              "dateLabel": "Wed, Fri\u2013Sun \u2022 8:00 AM \u2013 3:00 PM",
               "location": "Wakefield Transfer Station",
               "linkURL": "https://www.wakefieldnh.gov",
               "isPinned": true
@@ -222,7 +222,7 @@
         }
       ],
       "weather": {
-        "displayName": "Laconia, NH • 03246",
+        "displayName": "Laconia, NH \u2022 03246",
         "latitude": 43.5279,
         "longitude": -71.4704,
         "timeZone": "America/New_York"
@@ -291,8 +291,8 @@
       "tagline": "Concord's Community Media",
       "websiteURL": "https://www.yourconcordtv.org/",
       "branding": {
-        "remoteLogoURL": "http://www.yourconcordtv.org/wp-content/uploads/2022/05/ConcordTV-Logo-No-Channels.png",
-        "logoURL": "http://www.yourconcordtv.org/wp-content/uploads/2022/05/ConcordTV-Logo-No-Channels.png",
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/concord-nh-concordtv.png",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/concord-nh-concordtv.png",
         "symbolName": "building.columns.fill",
         "primaryHex": "#054468",
         "secondaryHex": "#E8C71B",
@@ -423,14 +423,15 @@
       "tagline": "Rochester Government Channel",
       "websiteURL": "https://rochesternh.gov/govtv",
       "branding": {
-        "remoteLogoURL": "https://www.rochesternh.gov/sites/all/themes/custom/sites/rochesternh/vts_rochesternh/logo.png",
-        "logoURL": "https://www.rochesternh.gov/sites/all/themes/custom/sites/rochesternh/vts_rochesternh/logo.png",
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/rochester-nh-govtv.png",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/rochester-nh-govtv.png",
         "symbolName": "tv.fill",
         "primaryHex": "#0A74B8",
         "secondaryHex": "#47A146",
         "ambientTopHex": "#093A5D",
         "ambientMidHex": "#172E21",
-        "ambientBottomHex": "#091726"
+        "ambientBottomHex": "#091726",
+        "logoBackdrop": "dark"
       },
       "liveChannels": [
         {
@@ -506,8 +507,8 @@
     },
     {
       "id": "gorham-me-gocat-gorham-community-acc",
-      "stationName": "GoCAT — Gorham Community Access TV",
-      "shortBrandName": "GoCAT — Gorham Community Access TV",
+      "stationName": "GoCAT \u2014 Gorham Community Access TV",
+      "shortBrandName": "GoCAT \u2014 Gorham Community Access TV",
       "municipality": "Gorham",
       "state": "ME",
       "zipCode": "04038",
@@ -516,8 +517,8 @@
       "websiteURL": "https://gocat.org/About/",
       "municipalWebsiteURL": "https://www.gorham-me.org",
       "branding": {
-        "remoteLogoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
-        "logoURL": "https://gocat.org/About/wp-content/uploads/2024/04/gocat-live-logo-2.png",
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/gorham-me-gocat-gorham-community-acc.png",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/gorham-me-gocat-gorham-community-acc.png",
         "symbolName": "tv",
         "primaryHex": "#69839A",
         "secondaryHex": "#9A0B0D",
@@ -625,8 +626,8 @@
       "municipalWebsiteURL": "https://www.manchesternh.gov",
       "agendaCenterURL": "https://manchesternh.portal.civicclerk.com/",
       "branding": {
-        "remoteLogoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
-        "logoURL": "https://www.manchesternh.gov/Portals/2/M_logo.png?ver=2020-06-17-084650-373",
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/manchester-nh-manchester-public-tv-m.png",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/manchester-nh-manchester-public-tv-m.png",
         "symbolName": "tv",
         "primaryHex": "#154898",
         "secondaryHex": "#0D86CB",
@@ -769,14 +770,15 @@
       "municipalWebsiteURL": "https://andoverma.gov",
       "agendaCenterURL": "https://andoverma.gov/agendacenter",
       "branding": {
-        "remoteLogoURL": "https://andover46.com/Andover46_primary-logo_rgb_reverse.webp",
-        "logoURL": "https://andover46.com/Andover46_primary-logo_rgb_reverse.webp",
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/andover-ma-andovertv.webp",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/andover-ma-andovertv.webp",
         "symbolName": "tv",
         "primaryHex": "#F9E305",
         "secondaryHex": "#272305",
         "ambientTopHex": "#736B0F",
         "ambientMidHex": "#101212",
-        "ambientBottomHex": "#212214"
+        "ambientBottomHex": "#212214",
+        "logoBackdrop": "dark"
       },
       "liveChannels": [
         {
@@ -1008,14 +1010,15 @@
       "websiteURL": "https://play.champds.com/sacome/archive/1",
       "municipalWebsiteURL": "https://www.sacomaine.org",
       "branding": {
-        "remoteLogoURL": "https://www.sacomaine.org/_assets_/images/logo.png",
-        "logoURL": "https://www.sacomaine.org/_assets_/images/logo.png",
+        "remoteLogoURL": "https://lukestonge.github.io/pegaccess-directory/logos/saco-me-saco-community-tv.png",
+        "logoURL": "https://lukestonge.github.io/pegaccess-directory/logos/saco-me-saco-community-tv.png",
         "symbolName": "tv",
         "primaryHex": "#2B5B84",
         "secondaryHex": "#1A3954",
         "ambientTopHex": "#1A3A57",
         "ambientMidHex": "#0F1722",
-        "ambientBottomHex": "#0C1119"
+        "ambientBottomHex": "#0C1119",
+        "logoBackdrop": "dark"
       },
       "liveChannels": [
         {
@@ -1195,8 +1198,8 @@
     },
     {
       "id": "sanford-me-wssrtv-sanford-springvale",
-      "stationName": "WSSRTV — Sanford Springvale",
-      "shortBrandName": "WSSRTV — Sanford Springvale",
+      "stationName": "WSSRTV \u2014 Sanford Springvale",
+      "shortBrandName": "WSSRTV \u2014 Sanford Springvale",
       "municipality": "Sanford",
       "state": "ME",
       "zipCode": "04073",
@@ -1271,8 +1274,8 @@
     },
     {
       "id": "rutland-vt-pegtv-rutland-county",
-      "stationName": "PEGTV — Rutland County",
-      "shortBrandName": "PEGTV — Rutland County",
+      "stationName": "PEGTV \u2014 Rutland County",
+      "shortBrandName": "PEGTV \u2014 Rutland County",
       "municipality": "Rutland",
       "state": "VT",
       "zipCode": "05701",
@@ -1352,8 +1355,8 @@
     },
     {
       "id": "raymond-nh-rctv-raymond-community-tv",
-      "stationName": "RCTV — Raymond Community TV",
-      "shortBrandName": "RCTV — Raymond Community TV",
+      "stationName": "RCTV \u2014 Raymond Community TV",
+      "shortBrandName": "RCTV \u2014 Raymond Community TV",
       "municipality": "Raymond",
       "state": "NH",
       "zipCode": "03077",
