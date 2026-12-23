@@ -1,13 +1,23 @@
 [
  {
-  "id": "6b295a67ac10940002a14078",
-  "title": "12/17/26 Water Commission",
-  "publishedAt": "2026-12-21T16:55:09.745Z",
-  "durationSeconds": 2894.890667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b295a67ac10940002a14078/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b295a67ac10940002a14078?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b295a67ac10940002a14078/Default/Thumbnails/out_003.png",
-  "category": "City Commissions and other meetings"
+  "id": "6b2af0ee1cf24e000266bfa6",
+  "title": "Boys Ice Hockey, Manchester vs Windham  12/21/26",
+  "publishedAt": "2026-12-22T21:45:29.220Z",
+  "durationSeconds": 4277.504,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2af0ee1cf24e000266bfa6/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2af0ee1cf24e000266bfa6?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2af0ee1cf24e000266bfa6/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
+ },
+ {
+  "id": "6b2af1091cf24e000266bfaa",
+  "title": "Boys Ice Hockey, Trinity vs St. Thomas  12/21/26",
+  "publishedAt": "2026-12-22T21:45:29.220Z",
+  "durationSeconds": 5945.258667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2af1091cf24e000266bfaa/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2af1091cf24e000266bfaa?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2af1091cf24e000266bfaa/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
  },
  {
   "id": "6b295a0fac10940002a14074",
@@ -17,6 +27,16 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b295a0fac10940002a14074/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b295a0fac10940002a14074?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b295a0fac10940002a14074/Default/Thumbnails/out_003.png",
+  "category": "City Commissions and other meetings"
+ },
+ {
+  "id": "6b295a67ac10940002a14078",
+  "title": "12/17/26 Water Commission",
+  "publishedAt": "2026-12-21T16:55:09.745Z",
+  "durationSeconds": 2894.890667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b295a67ac10940002a14078/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b295a67ac10940002a14078?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b295a67ac10940002a14078/Default/Thumbnails/out_003.png",
   "category": "City Commissions and other meetings"
  },
  {
@@ -40,26 +60,6 @@
   "category": "LOCAL SPORTS"
  },
  {
-  "id": "6b25648800c00200022333a9",
-  "title": "Hillside Chorus and Orchestra  12/15/26",
-  "publishedAt": "2026-12-18T16:47:50.137Z",
-  "durationSeconds": 4189.632,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648800c00200022333a9/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b25648800c00200022333a9?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648800c00200022333a9/Default/Thumbnails/out_003.png",
-  "category": "SCHOOL EVENTS"
- },
- {
-  "id": "6b2563f200c0020002233395",
-  "title": "12/17/26 NH House, JLCAR Meeting",
-  "publishedAt": "2026-12-18T16:47:50.137Z",
-  "durationSeconds": 4919.061333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2563f200c0020002233395/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2563f200c0020002233395?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2563f200c0020002233395/Default/Thumbnails/out_003.png",
-  "category": "City Commissions and other meetings"
- },
- {
   "id": "6b25647a00c00200022333a1",
   "title": "Hillside Band, Jazz and Wind Instruments  12/16/26",
   "publishedAt": "2026-12-18T16:47:50.137Z",
@@ -78,6 +78,26 @@
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b25648300c00200022333a5?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648300c00200022333a5/Default/Thumbnails/out_003.png",
   "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b25648800c00200022333a9",
+  "title": "Hillside Chorus and Orchestra  12/15/26",
+  "publishedAt": "2026-12-18T16:47:50.137Z",
+  "durationSeconds": 4189.632,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648800c00200022333a9/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b25648800c00200022333a9?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b25648800c00200022333a9/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
+ },
+ {
+  "id": "6b2563f200c0020002233395",
+  "title": "12/17/26 NH House, JLCAR Meeting",
+  "publishedAt": "2026-12-18T16:47:50.137Z",
+  "durationSeconds": 4919.061333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2563f200c0020002233395/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2563f200c0020002233395?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2563f200c0020002233395/Default/Thumbnails/out_003.png",
+  "category": "City Commissions and other meetings"
  },
  {
   "id": "6b246d2ddb4d2d000211791e",
@@ -140,6 +160,16 @@
   "category": "City Commissions and other meetings"
  },
  {
+  "id": "6b242bebec783a0002efdf0d",
+  "title": "12/16/26 Committee on Policy",
+  "publishedAt": "2026-12-17T18:37:30.296Z",
+  "durationSeconds": 2376.289,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242bebec783a0002efdf0d?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/Thumbnails/out_003.png",
+  "category": "Board of School Committee meetings"
+ },
+ {
   "id": "6b242c18ec783a0002efdf11",
   "title": "12/16/26 Committee on Student Conduct",
   "publishedAt": "2026-12-17T18:37:30.296Z",
@@ -190,16 +220,6 @@
   "category": "Board of Mayor & Aldermen meetings"
  },
  {
-  "id": "6b242bebec783a0002efdf0d",
-  "title": "12/16/26 Committee on Policy",
-  "publishedAt": "2026-12-17T18:37:30.296Z",
-  "durationSeconds": 2376.289,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b242bebec783a0002efdf0d?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b242bebec783a0002efdf0d/Default/Thumbnails/out_003.png",
-  "category": "Board of School Committee meetings"
- },
- {
   "id": "6b242aeb2ffb7b00027a0e26",
   "title": "12/15/26 Senior Services Commission",
   "publishedAt": "2026-12-17T18:33:14.337Z",
@@ -238,6 +258,16 @@
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2308b641df35000224dac2?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2308b641df35000224dac2/Default/Thumbnails/out_003.png",
   "category": "Board of Mayor & Aldermen meetings"
+ },
+ {
+  "id": "6b2170c76ec9590002692cf5",
+  "title": "Southside Winter Concert Pt.3  12/12/26",
+  "publishedAt": "2026-12-15T16:52:52.253Z",
+  "durationSeconds": 3210.730667,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c76ec9590002692cf5/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170c76ec9590002692cf5?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c76ec9590002692cf5/Default/Thumbnails/out_003.png",
+  "category": "SCHOOL EVENTS"
  },
  {
   "id": "6b2170656ec9590002692ce1",
@@ -290,34 +320,24 @@
   "category": "SCHOOL EVENTS"
  },
  {
-  "id": "6b2170c76ec9590002692cf5",
-  "title": "Southside Winter Concert Pt.3  12/12/26",
-  "publishedAt": "2026-12-15T16:52:52.253Z",
-  "durationSeconds": 3210.730667,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c76ec9590002692cf5/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2170c76ec9590002692cf5?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2170c76ec9590002692cf5/Default/Thumbnails/out_003.png",
-  "category": "SCHOOL EVENTS"
- },
- {
   "id": "6b216de54c502c000243fcbd",
   "title": "12/14/26 Board of School Committee",
+  "category": "Board of School Committee meetings",
   "publishedAt": "2026-12-15T16:41:27.124Z",
   "durationSeconds": 3145.386667,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b216de54c502c000243fcbd/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b216de54c502c000243fcbd?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b216de54c502c000243fcbd/Default/Thumbnails/out_003.png",
-  "category": "Board of School Committee meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b216de54c502c000243fcbd/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b1b6275189a9400028458c5",
   "title": "12/10/26 Zoning Board",
+  "category": "Planning & Zoning Board meetings",
   "publishedAt": "2026-12-11T02:39:48.682Z",
   "durationSeconds": 6436.428,
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1b6275189a9400028458c5/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b1b6275189a9400028458c5?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1b6275189a9400028458c5/Default/Thumbnails/out_003.png",
-  "category": "Planning & Zoning Board meetings"
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b1b6275189a9400028458c5/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b1b60de779f8d0002f57fa5",
