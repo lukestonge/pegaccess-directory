@@ -3,15 +3,38 @@
  * check-feeds.mjs — daily feed health check for every town in ./stations.json (runs in the pegaccess-directory job).
  *
  * Checks each live channel (must answer with an HLS playlist) and each town's on-demand feed (must answer and contain
- * videos). Writes a table to the job summary and exits 1 if anything is broken, so GitHub emails the repo owner.
+ * videos). Writes a table to the job summary. It exits 1 (so GitHub emails the repo owner) only when a feed is NEWLY
+ * broken compared with the last run (--state=<file>, kept between runs by the workflow's cache): a feed that stays
+ * down is listed every day but emails once. Without a previous state file every broken feed counts as new.
+ * --strict exits 1 whenever anything is broken (the old behaviour).
  *
- * Run: node check-feeds.mjs [--dir=.]
+ * Run: node check-feeds.mjs [--dir=.] [--state=feed-status.json] [--strict]
  */
 import fs from 'node:fs';
 import path from 'node:path';
 
 const argv = process.argv.slice(2);
 const DIR = path.resolve((argv.find(a => a.startsWith('--dir=')) || '--dir=.').slice(6));
+const STATE = (argv.find(a => a.startsWith('--state=')) || '').slice(8);
+const STRICT = argv.includes('--strict');
+
+/** Compares this run's broken feeds (keys) with the last run's: { added, still, fixed }. */
+export function compareBroken(previous, current) {
+  const prev = new Set(previous || []);
+  const cur = new Set(current || []);
+  return {
+    added: [...cur].filter(k => !prev.has(k)),
+    still: [...cur].filter(k => prev.has(k)),
+    fixed: [...prev].filter(k => !cur.has(k)),
+  };
+}
+
+function readState(file) {
+  try {
+    const d = JSON.parse(fs.readFileSync(file, 'utf8'));
+    return Array.isArray(d.broken) ? d.broken.map(String) : null;
+  } catch { return null; }
+}
 
 async function get(url, headers = {}) {
   for (let attempt = 1; attempt <= 2; attempt++) {
@@ -101,15 +124,27 @@ const runAsScript = (() => { try { return Boolean(process.argv[1]) && fs.realpat
 if (runAsScript) {
   const directory = JSON.parse(fs.readFileSync(path.join(DIR, 'stations.json'), 'utf8'));
   const lines = ['## Feed health', '', '| Town | Feed | Result |', '|---|---|---|'];
-  let broken = 0;
+  const brokenKeys = [];
+  const label = {};
   for (const st of directory.stations || []) {
     for (const r of await checkStation(st)) {
-      if (!r.ok) broken++;
+      const key = `${st.id} :: ${r.what}`;
+      label[key] = `${st.municipality || st.id}: ${r.what} (${r.detail})`;
+      if (!r.ok) brokenKeys.push(key);
       lines.push(`| ${st.municipality || st.id} | ${r.what} | ${r.ok ? '✅' : '❌'} ${r.detail} |`);
       console.log(`${r.ok ? 'ok  ' : 'FAIL'} ${st.id} ${r.what}: ${r.detail}`);
     }
   }
-  lines.push('', broken ? `**${broken} broken feed${broken === 1 ? '' : 's'}.**` : 'All feeds answered.');
+  const previous = STATE ? readState(STATE) : null;
+  const { added, still, fixed } = compareBroken(previous || [], brokenKeys);
+  const list = (title, keys) => keys.length ? ['', `**${title}:**`, ...keys.map(k => `- ${label[k] || k}`)] : [];
+  lines.push('', brokenKeys.length ? `**${brokenKeys.length} broken feed${brokenKeys.length === 1 ? '' : 's'}.**` : 'All feeds answered.');
+  if (previous) {
+    lines.push(...list('Newly broken since the last check', added), ...list('Still broken', still), ...list('Working again', fixed));
+  }
+  if (STATE) fs.writeFileSync(STATE, JSON.stringify({ checkedAt: new Date().toISOString(), broken: brokenKeys }, null, 1) + '\n');
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
-  process.exit(broken ? 1 : 0);
+  const fail = STRICT ? brokenKeys.length > 0 : added.length > 0;
+  if (!fail && brokenKeys.length) console.log(`${brokenKeys.length} feed(s) still broken since an earlier run (already reported); not failing the job.`);
+  process.exit(fail ? 1 : 0);
 }

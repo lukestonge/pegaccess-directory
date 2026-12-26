@@ -20,8 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -42,8 +42,24 @@ jobs:
             echo "No archive changes."
           fi
 
-      - name: Check every feed
-        run: node scripts/check-feeds.mjs
+      # The last run's broken feeds, so a feed that stays down emails once (on the day it broke), not every day.
+      - name: Last run's feed results
+        uses: actions/cache/restore@v5
+        with:
+          path: feed-status.json
+          key: feed-status-${{ github.run_id }}
+          restore-keys: feed-status-
+
+      - name: Check every feed (fails only for newly broken feeds)
+        run: node scripts/check-feeds.mjs --state=feed-status.json
+
+      - name: Keep this run's feed results
+        if: always()
+        continue-on-error: true      # a re-run of the same run already saved its results
+        uses: actions/cache/save@v5
+        with:
+          path: feed-status.json
+          key: feed-status-${{ github.run_id }}
 
       - name: Report a refresh problem
         if: steps.refresh.outcome == 'failure'
