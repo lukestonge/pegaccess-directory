@@ -1,5 +1,15 @@
 [
  {
+  "id": "6b35427ccf414b0002844d7e",
+  "title": "Boys Basketball, Central vs Bedford 12/29/26",
+  "publishedAt": "2026-12-30T17:42:19.502Z",
+  "durationSeconds": 4800.512,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b35427ccf414b0002844d7e/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b35427ccf414b0002844d7e?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b35427ccf414b0002844d7e/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
+ },
+ {
   "id": "6b33e95c3dc38e00023b3be2",
   "title": "Boys Basketball, Trinity vs West  12/28/26",
   "publishedAt": "2026-12-29T17:09:47.231Z",
@@ -30,16 +40,6 @@
   "category": "LOCAL SPORTS"
  },
  {
-  "id": "6b33e5511e29870002268102",
-  "title": "Boys Basketball, West vs Central  12/27/26",
-  "publishedAt": "2026-12-29T16:51:57.687Z",
-  "durationSeconds": 4312.768,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5511e29870002268102/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e5511e29870002268102?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5511e29870002268102/Default/Thumbnails/out_003.png",
-  "category": "LOCAL SPORTS"
- },
- {
   "id": "6b33e53c1e298700022680fe",
   "title": "Boys Basketball, Memorial vs Trinity  12/27/26",
   "publishedAt": "2026-12-29T16:51:57.687Z",
@@ -47,26 +47,6 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e53c1e298700022680fe/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e53c1e298700022680fe?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e53c1e298700022680fe/Default/Thumbnails/out_003.png",
-  "category": "LOCAL SPORTS"
- },
- {
-  "id": "6b33e58f1e29870002268116",
-  "title": "Girls Basketball, Memorial vs Merrimack  12/28/26",
-  "publishedAt": "2026-12-29T16:51:57.687Z",
-  "durationSeconds": 3367.893333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e58f1e29870002268116/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e58f1e29870002268116?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e58f1e29870002268116/Default/Thumbnails/out_003.png",
-  "category": "LOCAL SPORTS"
- },
- {
-  "id": "6b33e5591e29870002268106",
-  "title": "Girls Basketball, West vs Goffstown  12/28/26",
-  "publishedAt": "2026-12-29T16:51:57.687Z",
-  "durationSeconds": 3963.989333,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5591e29870002268106/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e5591e29870002268106?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5591e29870002268106/Default/Thumbnails/out_003.png",
   "category": "LOCAL SPORTS"
  },
  {
@@ -87,6 +67,36 @@
   "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e55d1e2987000226810a/Default/HLS/out.m3u8",
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e55d1e2987000226810a?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e55d1e2987000226810a/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
+ },
+ {
+  "id": "6b33e5511e29870002268102",
+  "title": "Boys Basketball, West vs Central  12/27/26",
+  "publishedAt": "2026-12-29T16:51:57.687Z",
+  "durationSeconds": 4312.768,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5511e29870002268102/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e5511e29870002268102?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5511e29870002268102/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
+ },
+ {
+  "id": "6b33e58f1e29870002268116",
+  "title": "Girls Basketball, Memorial vs Merrimack  12/28/26",
+  "publishedAt": "2026-12-29T16:51:57.687Z",
+  "durationSeconds": 3367.893333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e58f1e29870002268116/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e58f1e29870002268116?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e58f1e29870002268116/Default/Thumbnails/out_003.png",
+  "category": "LOCAL SPORTS"
+ },
+ {
+  "id": "6b33e5591e29870002268106",
+  "title": "Girls Basketball, West vs Goffstown  12/28/26",
+  "publishedAt": "2026-12-29T16:51:57.687Z",
+  "durationSeconds": 3963.989333,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5591e29870002268106/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b33e5591e29870002268106?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b33e5591e29870002268106/Default/Thumbnails/out_003.png",
   "category": "LOCAL SPORTS"
  },
  {
@@ -300,16 +310,6 @@
   "category": "Planning & Zoning Board meetings"
  },
  {
-  "id": "6b2443fe56d50e00028f555e",
-  "title": "12/15/26 NH House, Rules Committee Meeting",
-  "publishedAt": "2026-12-17T20:15:17.570Z",
-  "durationSeconds": 5288.192,
-  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2443fe56d50e00028f555e/Default/HLS/out.m3u8",
-  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2443fe56d50e00028f555e?page=HOME",
-  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2443fe56d50e00028f555e/Default/Thumbnails/out_003.png",
-  "category": "City Commissions and other meetings"
- },
- {
   "id": "6b2442d656d50e00028f5556",
   "title": "12/02/26 NH Senate Session (Organizational)",
   "publishedAt": "2026-12-17T20:15:17.570Z",
@@ -318,6 +318,16 @@
   "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2442d656d50e00028f5556?page=HOME",
   "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2442d656d50e00028f5556/Default/Thumbnails/out_003.png",
   "category": "City Commissions and other meetings"
+ },
+ {
+  "id": "6b2443fe56d50e00028f555e",
+  "title": "12/15/26 NH House, Rules Committee Meeting",
+  "category": "City Commissions and other meetings",
+  "publishedAt": "2026-12-17T20:15:17.570Z",
+  "durationSeconds": 5288.192,
+  "streamURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2443fe56d50e00028f555e/Default/HLS/out.m3u8",
+  "watchURL": "https://cloud.castus.tv/vod/manchestertv/video/6b2443fe56d50e00028f555e?page=HOME",
+  "thumbnailURL": "https://dlttx48mxf9m3.cloudfront.net/outputs/6b2443fe56d50e00028f555e/Default/Thumbnails/out_003.png"
  },
  {
   "id": "6b243feed78ec500020b9875",
